@@ -3,6 +3,7 @@ set -euo pipefail
 
 base=${1:-http://127.0.0.1:8080}
 root=${2:-/var/www/otus-static}
+redirect_base=${3-$base}
 tmp=$(mktemp -d)
 trap 'rm -rf -- "$tmp"' EXIT
 
@@ -53,7 +54,7 @@ file_matches images/pic01.jpg
 for redirect in 'old-home 301' 'temporary-home 302'; do
     read -r route code <<< "$redirect"
     request "/$route?from=check&n=1" "$code"
-    header Location "$base/?from=check&n=1"
+    header Location "$redirect_base/?from=check&n=1"
     request "/$route?from=check&n=1" 200 -L --max-redirs 1
     file_matches index.html
 done

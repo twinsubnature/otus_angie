@@ -1,0 +1,7 @@
+name: otus-angie-homework-03
+
+services:
+  angie:
+    build: .
+    ports:
+      - "${ANGIE_HTTP_PORT:-8081}:8080"
