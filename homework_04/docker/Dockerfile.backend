@@ -1,0 +1,7 @@
+FROM python:3.14-alpine
+
+RUN mkdir /data && chown 10001:10001 /data
+COPY backend.py /app/backend.py
+USER 10001:10001
+
+CMD ["python", "-u", "/app/backend.py", "--database", "/data/posts.db", "serve", "--bind", "0.0.0.0"]

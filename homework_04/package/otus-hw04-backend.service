@@ -1,0 +1,16 @@
+[Unit]
+Description=OTUS Homework 04 Python publication site
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+StateDirectory=otus-hw04
+ExecStart=/usr/bin/python3 -u /opt/otus-homework-04/backend.py --database /var/lib/otus-hw04/posts.db serve
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
