@@ -1,0 +1,6 @@
+FROM docker.angie.software/angie:1.12.6-minimal
+
+COPY docker/angie.conf /etc/angie/angie.conf
+COPY proxy-locations.conf /opt/otus-homework-04/proxy-locations.conf
+COPY static/ /opt/otus-homework-04/static/
+CMD ["angie", "-g", "daemon off;"]

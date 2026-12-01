@@ -1,0 +1,26 @@
+name: otus-angie-homework-04
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    volumes:
+      - posts:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; assert urlopen('http://127.0.0.1:9082/health', timeout=2).read().strip() == b'ok'"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+  angie:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.angie
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "8083:8080"
+
+volumes:
+  posts:
