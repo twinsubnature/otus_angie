@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 variant=${1:?package or docker}
 host=${2:-192.168.50.20}
-case $variant in package) port=8084 ;; docker) port=8085 ;; *) exit 2 ;; esac
+case $variant in package) port=8080 ;; docker) port=8081 ;; *) exit 2 ;; esac
 # One warmed HTML cache entry, same body/concurrency/duration; only encoding varies.
 curl -fsS -H "Host: $host:$port" "http://127.0.0.1:$port/performance/" -o /dev/null
 for round in 1 2 3; do

@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-09T13:20:32.331291+00:00",
+  "historical_results_unchanged": 338,
+  "materials_unchanged": 41,
+  "prior_homework_sources_unchanged": 118,
+  "old_hw04_database_unchanged": true,
+  "hw05_posts_preserved_in_both_databases": true,
+  "docker_volumes_and_images_preserved": true,
+  "old_containers_preserved_stopped_restart_no": true,
+  "ssh_samba_mariadb_units_and_pids_unchanged": true,
+  "old_units_disabled_inactive": [
+    "angie",
+    "otus-hw04-backend"
+  ],
+  "tcp_listening_ports": [
+    22,
+    53,
+    139,
+    445,
+    3306,
+    8080,
+    8081,
+    9084,
+    18084,
+    18085,
+    34753
+  ]
+}

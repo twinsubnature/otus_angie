@@ -25,7 +25,7 @@ def workers(master):
     return limits
 
 variant = sys.argv[1]
-port = {'package': 8084, 'docker': 8085}[variant]
+port = {'package': 8080, 'docker': 8081}[variant]
 if variant == 'package':
     master = int(command('systemctl', 'show', '-p', 'MainPID', '--value', 'otus-hw05-angie'))
     assert command('systemctl', 'show', '-p', 'LimitNOFILE', '--value', 'otus-hw05-angie') == '16384'

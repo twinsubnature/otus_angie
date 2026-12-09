@@ -19,7 +19,7 @@ def probe(port, host, encoding):
     return result
 
 def warm(variant,encoding,host='192.168.50.20'):
-    port={'package':8084,'docker':8085}[variant]
+    port={'package':8080,'docker':8081}[variant]
     key=hashlib.md5(f'http|{host}:{port}|/performance/'.encode()).hexdigest()
     path=f'/var/cache/otus-hw05/{key[-1]}/{key[-3:-1]}/{key}'
     start=time.monotonic();probes=[]

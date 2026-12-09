@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 variant=${1:?package or docker}
-case $variant in package) port=19084; original=8084; baseline=18084 ;; docker) port=19085; original=8085; baseline=18085 ;; *) exit 2 ;; esac
+case $variant in package) port=19084; original=8080; baseline=18084 ;; docker) port=19085; original=8085; baseline=18085 ;; *) exit 2 ;; esac
 mkdir -p runtime
 running=0
 cleanup() {

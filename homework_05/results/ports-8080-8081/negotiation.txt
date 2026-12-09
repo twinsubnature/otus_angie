@@ -1,0 +1,27 @@
+package None -> (absent/identity)
+package '' -> (absent/identity)
+package 'identity' -> (absent/identity)
+package 'deflate' -> (absent/identity)
+package 'gzip' -> gzip
+package 'br' -> br
+package 'zstd' -> zstd
+package 'gzip, br, zstd' -> zstd
+package 'br;q=1, zstd;q=0.1, gzip;q=0.9' -> zstd
+package 'gzip;q=1, br;q=0.1, zstd;q=0' -> br
+package 'zstd;q=0, br;q=0, gzip' -> gzip
+package 'br;q=0, gzip;q=0, zstd;q=0' -> (absent/identity)
+package 'zstd;q=0.000, br;q=0.5, gzip;q=1' -> br
+docker None -> (absent/identity)
+docker '' -> (absent/identity)
+docker 'identity' -> (absent/identity)
+docker 'deflate' -> (absent/identity)
+docker 'gzip' -> gzip
+docker 'br' -> br
+docker 'zstd' -> zstd
+docker 'gzip, br, zstd' -> zstd
+docker 'br;q=1, zstd;q=0.1, gzip;q=0.9' -> zstd
+docker 'gzip;q=1, br;q=0.1, zstd;q=0' -> br
+docker 'zstd;q=0, br;q=0, gzip' -> gzip
+docker 'br;q=0, gzip;q=0, zstd;q=0' -> (absent/identity)
+docker 'zstd;q=0.000, br;q=0.5, gzip;q=1' -> br
+ALL 26 NEGOTIATION REVIEW CHECKS PASSED

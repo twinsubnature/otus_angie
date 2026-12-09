@@ -22,7 +22,7 @@ services:
     env_file: .env
     environment:
       WP_DB_HOST: db
-      WP_URL: http://${LAB_HOST}:8085
+      WP_URL: http://${LAB_HOST}:8081
     depends_on:
       db:
         condition: service_healthy
@@ -37,7 +37,7 @@ services:
       context: .
       dockerfile: docker/Dockerfile.angie
     ports:
-      - "8085:8085"
+      - "8081:8085"
       - "127.0.0.1:18085:18085"
     ulimits:
       nofile:

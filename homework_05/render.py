@@ -6,7 +6,7 @@ parser.add_argument('mode', choices=['package', 'docker'])
 parser.add_argument('output')
 parser.add_argument('--profile', choices=['current', 'initial'], default='current')
 a = parser.parse_args()
-port, baseline, upstream = (8084, 18084, '127.0.0.1:9084') if a.mode == 'package' else (8085, 18085, 'wordpress:9000')
+port, baseline, upstream = (8080, 18084, '127.0.0.1:9084') if a.mode == 'package' else (8085, 18085, 'wordpress:9000')
 log = '/var/log/otus-hw05' if a.mode == 'package' else '/var/log/angie'
 root = '/var/www/html' if a.mode == 'docker' else '/var/www/otus-hw05/wordpress'
 config = f'''load_module /usr/lib/angie/modules/ngx_http_brotli_filter_module.so;

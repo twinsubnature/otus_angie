@@ -10,7 +10,7 @@ parser.add_argument('variant', choices=['package', 'docker'])
 parser.add_argument('--host', default='192.168.50.20')
 parser.add_argument('--expiry', action='store_true')
 a = parser.parse_args()
-port, baseline = (8084, 18084) if a.variant == 'package' else (8085, 18085)
+port, baseline = (8080, 18084) if a.variant == 'package' else (8081, 18085)
 
 def request(path='/performance/', extra=None, method='GET', target=port):
     c = http.client.HTTPConnection('127.0.0.1', target, timeout=30)

@@ -16,10 +16,12 @@ from PIL import Image
 parser = argparse.ArgumentParser()
 parser.add_argument('variant', choices=['package', 'docker'])
 parser.add_argument('--host', default='192.168.50.20')
+parser.add_argument('--output-dir', type=Path, default=Path(__file__).parent / 'results')
 a = parser.parse_args()
-port = {'package': 8084, 'docker': 8085}[a.variant]
+a.output_dir.mkdir(parents=True, exist_ok=True)
+port = {'package': 8080, 'docker': 8081}[a.variant]
 base = f'http://{a.host}:{port}'
-report = {'variant': a.variant, 'compression': [], 'negotiation': [], 'images': [], 'errors': []}
+report = {'variant': a.variant, 'base_url': base, 'http': '1.1', 'repeats': 1, 'compression': [], 'negotiation': [], 'images': [], 'errors': []}
 
 def req(path, encoding='identity', cookie=None, target=port, extra=None):
     c = http.client.HTTPConnection('127.0.0.1', target, timeout=30)
@@ -81,7 +83,7 @@ assert s == 200
 original = Image.open(io.BytesIO(source))
 assert original.size == (1600, 1000)
 report['source_image'] = {'size': list(original.size), 'bytes': len(source)}
-image_dir = Path(__file__).parent / 'results/images'
+image_dir = a.output_dir / 'images'
 image_dir.mkdir(exist_ok=True)
 for width in [320, 640, 960, 1280]:
     path = f'/images/{width}/scene.v1.jpg'
@@ -131,5 +133,5 @@ assert b'hw05-personal' not in final
 report['privacy'] = {'real_wordpress_login': True, 'private_requests_bypass': True,
                      'private_executions': 2, 'anonymous_cache_unchanged': True}
 print('PASS real WordPress login: private body BYPASS, repeated PHP execution; anonymous cache unchanged')
-(Path(__file__).parent / 'results' / f'extended-{a.variant}.json').write_text(json.dumps(report, indent=2) + '\n')
+(a.output_dir / f'extended-{a.variant}.json').write_text(json.dumps(report, indent=2) + '\n')
 print('ALL EXTENDED CHECKS PASSED')

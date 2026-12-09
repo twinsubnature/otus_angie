@@ -1,0 +1,112 @@
+{
+  "checked_utc": "2026-12-09T13:19:53.397813+00:00",
+  "source": "ubuntu-main",
+  "http": "1.1",
+  "repeats": 1,
+  "checks": [
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/performance/",
+      "status": 200,
+      "bytes": 24921,
+      "content_encoding": null,
+      "cache": "EXPIRED"
+    },
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/assets/style.v2.css",
+      "status": 200,
+      "bytes": 1417,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/images/320/scene.v1.jpg",
+      "status": 200,
+      "bytes": 13460,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/images/640/scene.v1.jpg",
+      "status": 200,
+      "bytes": 35636,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/images/960/scene.v1.jpg",
+      "status": 200,
+      "bytes": 60533,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "package",
+      "url": "http://192.168.50.20:8080/images/1280/scene.v1.jpg",
+      "status": 200,
+      "bytes": 85550,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/performance/",
+      "status": 200,
+      "bytes": 24921,
+      "content_encoding": null,
+      "cache": "HIT"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/assets/style.v2.css",
+      "status": 200,
+      "bytes": 1417,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/images/320/scene.v1.jpg",
+      "status": 200,
+      "bytes": 13460,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/images/640/scene.v1.jpg",
+      "status": 200,
+      "bytes": 35636,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/images/960/scene.v1.jpg",
+      "status": 200,
+      "bytes": 60533,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    },
+    {
+      "variant": "docker",
+      "url": "http://192.168.50.20:8081/images/1280/scene.v1.jpg",
+      "status": 200,
+      "bytes": 85550,
+      "content_encoding": null,
+      "cache": "static file; dynamic cache not involved"
+    }
+  ],
+  "closed_legacy_ports": [
+    80,
+    8082,
+    8083,
+    8084,
+    8085
+  ],
+  "manual_laptop_check": "pending user confirmation on new ports 8080/8081"
+}

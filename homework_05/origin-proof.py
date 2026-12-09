@@ -5,7 +5,7 @@ import json
 import sys
 variant = sys.argv[1]
 host = sys.argv[2] if len(sys.argv) > 2 else '192.168.50.20'
-optimized, baseline = {'package': (8084, 18084), 'docker': (8085, 18085)}[variant]
+optimized, baseline = {'package': (8080, 18084), 'docker': (8081, 18085)}[variant]
 report = {'variant': variant, 'requests_per_endpoint': 20}
 bodies = []
 for label, port in [('before', baseline), ('after', optimized)]:

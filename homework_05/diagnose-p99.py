@@ -172,7 +172,9 @@ manifest = {'started_utc': stamp(), 'parameters': {'threads': 2, 'connections': 
               'cache': ('no deletion; file age<40s and 20 consecutive stable HIT' if a.stable_warmup else 'file deletion and one preflight; observed state retained'), 'legacy_warm_probes': a.warm_probes, 'settle_ms': a.settle_ms, 'stable_warmup':a.stable_warmup, 'telemetry_interval_s': .05},
             'wrk_version': cmd('dpkg-query', '-W', '-f=${Version}', 'wrk'), 'runs': []}
 for variant in a.variants:
-    port = {'package': 8084, 'docker': 8085}[variant]
+    port = {'package': 8080, 'docker': 8081}[variant]
+    # Access logs contain the container listener, not its published host port.
+    server_port = port if variant == 'package' else 8085
     access = Path('/var/log/otus-hw05/access.log') if variant == 'package' else Path(cmd('docker', 'inspect', '--format', '{{.LogPath}}', 'otus-angie-homework-05-angie-1'))
     error_path = Path('/var/log/otus-hw05/error.log') if variant == 'package' else access
     for repeat in range(1, a.repeats+1):
@@ -197,7 +199,7 @@ for variant in a.variants:
             end = stamp()
             elapsed = time.monotonic()-start_mono
             time.sleep(.2)
-            log_summary = logs(access, offset, access.stat().st_size, port, variant == 'docker')
+            log_summary = logs(access, offset, access.stat().st_size, server_port, variant == 'docker')
             with error_path.open('rb') as f:
                 f.seek(error_offset)
                 error_lines=[]
@@ -220,6 +222,7 @@ for variant in a.variants:
             m = re.search(r'99%\s+([\d.]+)(us|ms|s)', text)
             p99 = float(m[1])*{'us':.001,'ms':1,'s':1000}[m[2]]
             run = {'name': name, 'variant': variant, 'mode': mode, 'repeat': repeat,
+                   'public_port': port, 'server_port': server_port,
                    'command': args, 'start_utc': start, 'end_utc': end, 'elapsed_monotonic_s': elapsed,
                    'preflight': warm, 'after': after, 'process_groups': groups,
                    'origin_unchanged': after['origin'] == warm['probes'][-1]['origin'],

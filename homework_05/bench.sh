@@ -4,8 +4,8 @@ cd "$(dirname "$0")"
 variant=${1:?package or docker}
 host=${2:-192.168.50.20}
 case $variant in
-    package) optimized=8084; baseline=18084 ;;
-    docker) optimized=8085; baseline=18085 ;;
+    package) optimized=8080; baseline=18084 ;;
+    docker) optimized=8081; baseline=18085 ;;
     *) exit 2 ;;
 esac
 mkdir -p results

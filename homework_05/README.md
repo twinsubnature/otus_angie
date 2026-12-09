@@ -4,7 +4,7 @@
 
 В проверяем клиентский кэш, валидаторы/304 и серверный кэш одной страницы. Для полного охвата используем gzip, brotli, zstd, image_filter, адаптивное изображение, настройку лимитов и сетевого/файлового ввода-вывода. 
 Прежние результаты сохраняем в [results/initial/](results/initial/README.md); 
-актуальные измерения — в [results/README.md](results/README.md).
+последние сохранённые измерения — в [results/README.md](results/README.md).
 
 | Требование | Реализация в пакетном варианте | Реализация в Docker | Проверка и результат |
 |---|---|---|---|
@@ -24,15 +24,34 @@
 - `theme/`, `assets/`, `make-image.py`, `mu-plugins/` — тема, исходный JPEG, версии CSS, генератор тестового рисунка и наблюдаемость PHP.
 - `check*.py`, `browser-check.py`, `origin-proof.py`, `lifecycle.sh`, `bench*.sh`, `summarize*.py` — проверки и измерения; `results/` — отчёты, JSON, JPEG и скриншоты.
 
-Для проверки открываем пакетный вариант <http://192.168.50.20:8084/performance/> и Docker <http://192.168.50.20:8085/performance/>. 
+Для проверки открываем пакетный вариант <http://192.168.50.20:8080/performance/> и Docker <http://192.168.50.20:8081/performance/>.
 Исходные серверы без сжатия/кэша доступны только на VM: `127.0.0.1:18084/18085`. 
 Порты 19084/19085 используются временно только в тестах настройки. 
-Общий `/etc/angie/angie.conf` 
-предыдущие домашние работы не изменяем.
+На стенде активна только ДЗ №5. Предыдущие лабораторные остановлены, их автозапуск отключён; исходники, БД, образы и тома сохранены. Старые конфигурации общего Angie выведены из `/etc/angie/http.d/`, сам `angie.service` и `otus-hw04-backend.service` отключены. ДЗ №5 использует отдельные `otus-hw05-angie` и `otus-hw05-php`.
+В Docker меняем только публикацию `8081:8085` и `WP_URL` на внешний адрес; listener и healthcheck внутри контейнера остаются на 8085.
+Исторические `results/` сохраняют фактические порты 8084/8085 и условия прошлых прогонов. Новые порты в текущих скриптах не меняют эти результаты.
+
+## Освобождение стенда
+
+На `ubuntu-angie` перед переносом останавливаем старые пакетные службы и отключаем их автозапуск:
+
+```bash
+sudo systemctl disable --now angie otus-hw04-backend
+retired=/etc/angie/disabled-http.d/hw01-04-20261209
+sudo install -d -m 755 "$retired"
+for name in default.conf otus-static.conf otus-hw04.conf; do
+    if sudo test -f "/etc/angie/http.d/$name"; then
+        sudo mv -n "/etc/angie/http.d/$name" "$retired/"
+    fi
+done
+sudo angie -t
+```
+
+Контейнеры ДЗ №3–4 уже остановлены, имеют `restart=no` и не занимают порты. При повторении на запущенном стенде выполняем `sudo docker update --restart=no ИМЯ` и `sudo docker stop ИМЯ` только для контейнеров `otus-angie-homework-03-angie-1`, `otus-angie-homework-04-angie-1`, `otus-angie-homework-04-backend-1`. ДЗ №1–2 отдельных запущенных компонентов не имеют. SSH, Samba, Docker и общую MariaDB сохраняем работающими.
 
 ## Подготовка и пакетный запуск
 
-Используем Ubuntu 26.04, sudo и Docker Engine с Compose. Проверяем свободные порты командой `sudo ss -ltnp`. 
+Используем Ubuntu 26.04, sudo и Docker Engine с Compose. Работаем из `homework_05` на `ubuntu-angie`. Проверяем свободные порты 8080/8081 командой `sudo ss -ltnp`.
 На стенде официальный APT-репозиторий Angie уже настроен; на чистой Ubuntu 26.04 сначала добавляем его:
 
 ```bash
@@ -52,7 +71,7 @@ sudo systemctl enable --now mariadb
 sudo bash package/install.sh
 sudo angie -t -c /etc/otus-hw05/angie.conf
 systemctl is-active otus-hw05-php otus-hw05-angie
-curl -I http://192.168.50.20:8084/performance/
+curl -I http://192.168.50.20:8080/performance/
 ```
 
 `prepare.sh` скачивает WordPress, проверяет SHA-256, добавляет тему/исходники и создаёт `.env` с правами 600 и случайными паролями. 
@@ -64,7 +83,7 @@ Bootstrap использует правильную сигнатуру `wp_insta
 Окружение службы — `/etc/otus-hw05/package.env` с правами 600. 
 PHP-FPM слушает только `127.0.0.1:9084`, до пяти PHP workers. 
 У Angie отдельные PID, логи и кэш: `/var/log/otus-hw05/`, `/var/cache/otus-hw05/`. 
-Повторная установка сохраняет БД и существующее окружение.
+Повторная установка сохраняет БД и существующее окружение. В уже установленном варианте отдельно обновляем `WP_URL=http://192.168.50.20:8080` в `/etc/otus-hw05/package.env` через `sudoedit`, сохраняем права 600 и перезапускаем `otus-hw05-php` перед запуском Angie. Остальные значения окружения сохраняем.
 
 При изменении конфигурации генерируем и проверяем её перед reload. 
 При изменении RLIMIT/systemd требуется restart, чтобы обновить лимиты master-процесса:
@@ -86,7 +105,7 @@ sudo docker compose build
 sudo docker compose up -d --wait
 sudo docker compose exec -T wordpress php /opt/hw05/bootstrap.php
 sudo docker compose exec -T angie angie -t
-curl -I http://192.168.50.20:8085/performance/
+curl -I http://192.168.50.20:8081/performance/
 sudo docker compose ps
 ```
 
@@ -114,7 +133,7 @@ Healthcheck Angie запрашивает CSS через HTTP, поэтому up 
 - `sendfile on`, `tcp_nopush on`, `tcp_nodelay on` настраивают отдачу файлов и работу TCP. `pcre_jit on` ускоряет повторные регулярные выражения. Таймауты заголовка/тела/отправки по 10 s и сброс timed-out соединений подходят для небольшой учебной страницы.
 - `open_file_cache max=512 inactive=30s`, `valid=10s`, `min_uses=2` уменьшают повторные открытия/проверки горячей статики. Ошибки файлов не кэшируем. CSS обновляем новым именем, что согласуется с браузерным immutable.
 
-Размеры лимитов выбираем для общей VM с другими лабораторными. Изолированные замеры статики оценивают пакет этих изменений; отдельным директивам прирост не приписываем. 
+Размеры лимитов выбраны с запасом для этой VM; предыдущие лабораторные сейчас остановлены. Изолированные замеры статики оценивают пакет этих изменений; отдельным директивам прирост не приписываем.
 Замер при малом количестве параллельных запросов не доказывает предельную ёмкость сервера.
 
 ## Сжатие и согласование
@@ -130,7 +149,7 @@ static-модули не загружаем: даже HIT HTML проходит 
 Запрещённый q=0 алгоритм не используется. 
 Это политика штатных фильтров; она отражена в тестовой матрице, не обещаем выбор максимального положительного q.
 
-Проверенные примеры для обоих вариантов (`results/negotiation-review.json`):
+Проверенные примеры для обоих вариантов (`results/ports-8080-8081/negotiation-review.json`):
 
 | Accept-Encoding | Фактический Content-Encoding |
 |---|---|
@@ -145,9 +164,11 @@ static-модули не загружаем: даже HIT HTML проходит 
 На ubuntu-angie из homework_05 повторяем матрицу с распаковкой ответов и проверкой Vary:
 
 ```bash
-python3 check-negotiation.py > results/negotiation-review.txt
-curl -sS -o /dev/null -D - -H 'Accept-Encoding: br;q=1, zstd;q=0.1' http://192.168.50.20:8084/assets/style.v2.css
-curl -sS -o /dev/null -D - -H 'Accept-Encoding: zstd;q=0, br;q=0, gzip' http://192.168.50.20:8085/assets/style.v2.css
+out="results/negotiation-$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$out"
+python3 check-negotiation.py --output-dir "$out" > "$out/negotiation.txt"
+curl -sS -o /dev/null -D - -H 'Accept-Encoding: br;q=1, zstd;q=0.1' http://192.168.50.20:8080/assets/style.v2.css
+curl -sS -o /dev/null -D - -H 'Accept-Encoding: zstd;q=0, br;q=0, gzip' http://192.168.50.20:8081/assets/style.v2.css
 ```
 
 Первый curl даёт `Content-Encoding: zstd`, второй — `gzip`; Vary содержит Accept-Encoding. В скрипте также проверены `q=0.000`. 
@@ -199,12 +220,13 @@ sudo find /var/cache/otus-hw05 -type f -delete
 sudo systemctl start otus-hw05-angie
 # Пересоздаём только frontend: его кэш эфемерный, БД/PHP не затрагиваем.
 sudo docker compose up -d --no-deps --force-recreate --wait angie
-python3 -u check.py package --expiry > results/check-package.txt
-python3 -u check.py docker --expiry > results/check-docker.txt
-python3 check-extended.py package > results/extended-package.txt
-python3 check-extended.py docker > results/extended-docker.txt
-python3 check-resources.py package > results/resources-package.txt
-python3 check-resources.py docker > results/resources-docker.txt
+out="results/check-$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$out"
+python3 -u check.py package --expiry > "$out/check-package.txt"
+python3 -u check.py docker --expiry > "$out/check-docker.txt"
+python3 check-extended.py package --output-dir "$out" > "$out/extended-package.txt"
+python3 check-extended.py docker --output-dir "$out" > "$out/extended-docker.txt"
+python3 check-negotiation.py --output-dir "$out" > "$out/negotiation.txt"
 ```
 
 TTL-сценарий ждёт 62 секунды. Расширенные тесты требуют brotli, zstd и Pillow; приватность проверяется с паролем из локального `.env`, без записи паролей/cookie в отчёты. 
@@ -214,12 +236,15 @@ TTL-сценарий ждёт 62 секунды. Расширенные тест
 
 ```bash
 sudo docker build -f docker/Dockerfile.tests -t otus-hw05-tests .
-sudo docker run --rm --network host --ipc host -v "$PWD:/work" otus-hw05-tests > results/browser.txt
-sudo chown -R "$(id -u):$(id -g)" results
+out="results/browser-$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$out"
+sudo docker run --rm --network host --ipc host -v "$PWD:/work" otus-hw05-tests \
+    --output-dir "/work/$out" > "$out/browser.txt"
+sudo chown -R "$(id -u):$(id -g)" "$out"
 ```
 
 Скриншоты и `browser.json` фиксируют выбранные URL, DPR, натуральные и отображаемые размеры. С `ubuntu-main` проверяем оба публичных адреса через curl. 
-Доступ с ноутбука, стоящего отдельно от ubuntu-angie, к обоим адресам `/performance/` на портах 8084 и 8085: информация по обоим адресам получена.
+После переноса проверяем оба новых адреса с `ubuntu-main`. Ручная проверка с ноутбука на портах 8080/8081 ожидает подтверждения пользователя.
 
 ## Нагрузочные измерения
 
@@ -279,13 +304,21 @@ sudo docker compose down
 ```bash
 sudo systemctl start otus-hw05-php otus-hw05-angie
 sudo docker compose up -d --wait
-curl -I http://192.168.50.20:8084/performance/
-curl -I http://192.168.50.20:8085/performance/
+curl -I http://192.168.50.20:8080/performance/
+curl -I http://192.168.50.20:8081/performance/
 ```
 
-Для автоматической проверки выполняем `bash lifecycle.sh > results/lifecycle.txt 2>&1`: порты действительно перестают отвечать, прежние 80/8080/8082 остаются доступны, после старта HTML совпадает без повторного bootstrap. БД сохраняются; контейнерный дисковый кэш после пересоздания прогревается заново. Службы включены в автозагрузку, контейнеры используют `restart: unless-stopped`.
+Для автоматической проверки выполняем `bash lifecycle.sh > "$out/lifecycle.txt" 2>&1` (каталог `$out` создаём как в общей проверке): порты 8080/8081 перестают отвечать, слушатели прежних работ остаются закрыты, после старта HTML совпадает без повторного bootstrap. БД сохраняются; контейнерный дисковый кэш после пересоздания прогревается заново. Службы включены в автозагрузку, контейнеры используют `restart: unless-stopped`.
 
 `.env`, `runtime/`, Python bytecode и все `STATUS.md` в Git не добавляем. Статусы сохраняем только на `ubuntu-angie`; результаты тестов секретов не содержат.
+
+## Проверка текущего запуска
+
+Новые функциональные отчёты сохраняем отдельно в [results/ports-8080-8081/](results/ports-8080-8081/README.md). Оба варианта прошли проверку конфигурации, HTTP 200, MISS→HIT/TTL, трёх кодировок, 304, изображений и персонализации. Chromium прошёл 10 сценариев viewport/DPR. После остановки/старта HTML совпал, старые порты остались закрыты; записи страниц в обеих БД сохранились. Команды общей и браузерной проверки выше создают каталог с временем запуска, чтобы не переписать прошлые результаты. `lifecycle.sh` проверяет остановку и повторный запуск; отчёт также направляем в новый каталог.
+
+При переносе проверяем gzip/br/zstd и распаковку, q=0/Vary, 304, JPEG всех размеров и ошибки, настоящий вход WordPress и изоляцию персональных ответов, MISS→HIT и TTL. Это функциональные запросы; нагрузочные замеры и `check-resources.py` с 1200 соединениями не запускаем. Скрипты `audit-measurements.py` и `report-p99.py` описывают архивные серии: указанные там старые порты относятся к сохранённым данным.
+
+Для возврата ДЗ №3 сначала освобождаем 8080/8081 остановкой ДЗ №5. Возвращаем `otus-static.conf` из `/etc/angie/disabled-http.d/hw01-04-20261209/` в `/etc/angie/http.d/`, проверяем `sudo angie -t` и включаем `sudo systemctl enable --now angie`. Для ДЗ №4 также возвращаем `otus-hw04.conf` и включаем `sudo systemctl enable --now otus-hw04-backend`; после изменения конфигурации перезагружаем общий Angie. Контейнерные варианты прежних работ запускаем из соответствующего каталога через `sudo docker compose up -d`. `default.conf` на порту 80 возвращаем только при необходимости. При одновременной работе снова выбираем свободные порты.
 
 ## Официальные источники
 

@@ -1,0 +1,9 @@
+PASS compression + roundtrip {'path': '/performance/', 'identity': 24921, 'sha256': '46ef9faf2a44121cf2e2271a888af9629a1d8846fa4c16d00e520a97a1daae01', 'gzip': 6667, 'br': 6169, 'zstd': 7189}
+PASS compression + roundtrip {'path': '/assets/style.v2.css', 'identity': 1417, 'sha256': '8474ee8466c56be1f17083dac6512e2539a25404d4a28657e8e9773fa6c83358', 'gzip': 635, 'br': 561, 'zstd': 671}
+PASS compression + roundtrip {'path': '/wp-includes/css/dashicons.min.css', 'identity': 59004, 'sha256': '26a7e7b9d4bb9948771c126085b99fba6546af4399e6263e8a69a3e33f6271cb', 'gzip': 35745, 'br': 35101, 'zstd': 35585}
+PASS CSS v2: immutable, ETag 304 and Last-Modified 304 with empty bodies
+PASS negotiation: absent, empty, unsupported, q=0, positive q, combined algorithms
+PASS image_filter: 320x200, 640x400, 960x600, 1280x800, aspect ratio 8:5
+PASS images: invalid dimensions, missing file, non-image, buffer limit
+PASS real WordPress login: private body BYPASS, repeated PHP execution; anonymous cache unchanged
+ALL EXTENDED CHECKS PASSED

@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 variant=${1:?package or docker}
 host=${2:-192.168.50.20}
-case $variant in package) port=8084 ;; docker) port=8085 ;; *) exit 2 ;; esac
+case $variant in package) port=8080 ;; docker) port=8081 ;; *) exit 2 ;; esac
 mkdir -p runtime results
 sudo python3 warm-cache.py "$variant" identity --host "$host" --output "runtime/cache-warm-$variant.json"
 # One server, same URI/content and config. A harmless cookie changes only cache eligibility.
