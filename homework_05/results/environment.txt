@@ -1,0 +1,64 @@
+Tue Dec  8 10:41:47 AM UTC 2026
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+4
+               total        used        free      shared  buff/cache   available
+Mem:           7.2Gi       1.3Gi       600Mi        59Mi       5.8Gi       6.0Gi
+Swap:          4.0Gi        35Mi       4.0Gi
+angie	1.12.6-1~resolute
+angie-module-brotli	1.12.6-1~resolute
+angie-module-image-filter	1.12.6-1~resolute
+angie-module-zstd	1.12.6-1~resolute
+apache2-utils	2.4.66-2ubuntu2.9
+libgd3:amd64	2.3.3-13ubuntu2
+libzstd1:amd64	1.5.7+dfsg-3ubuntu0.1
+python3-pil:amd64	12.1.1-2ubuntu1.6
+wrk	4.1.0-4build3
+PHP 8.5.4 (cli) (built: Nov 19 2026 00:22:49) (NTS)
+Copyright (c) The PHP Group
+Built by Ubuntu
+Zend Engine v4.5.4, Copyright (c) Zend Technologies
+    with Zend OPcache v8.5.4, Copyright (c), by Zend Technologies
+mariadb from 11.8.6-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+angie	1.12.6-1~resolute
+angie-module-brotli	1.12.6-1~resolute
+angie-module-image-filter	1.12.6-1~resolute
+angie-module-zstd	1.12.6-1~resolute
+libgd3:amd64	2.3.3-13ubuntu2
+libzstd1:amd64	1.5.7+dfsg-3
+PHP 8.3.37 (cli) (built: Nov 24 2026 04:27:25) (NTS)
+Copyright (c) The PHP Group
+Zend Engine v4.3.37, Copyright (c) Zend Technologies
+    with Zend OPcache v8.3.37, Copyright (c), by Zend Technologies
+mariadb from 11.4.14-MariaDB, client 15.2 for debian-linux-gnu (x86_64) using  EditLine wrapper
+docker.angie.software/angie@sha256:3373404762ea9724c027e95c0969aa795f85ba929397dcd902f33b831a3ffe9f
+php@sha256:ad13a726ec26a35fef5a1a0e0002ebf37dae4f2a9c51f9744ebc046581e1f7c3
+mariadb@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476
+mcr.microsoft.com/playwright/python@sha256:a7f6cf3ae520c9d670ad956572c13747ed5abdbba5123a01526f873ed1662528
+LimitNOFILE=16384
+[{"Name":"nofile","Hard":16384,"Soft":16384}]
+32768	60999

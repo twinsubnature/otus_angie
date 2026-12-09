@@ -1,0 +1,45 @@
+ Container otus-angie-homework-05-angie-1  Stopping
+ Container otus-angie-homework-05-angie-1  Stopped
+ Container otus-angie-homework-05-angie-1  Removing
+ Container otus-angie-homework-05-angie-1  Removed
+ Container otus-angie-homework-05-wordpress-1  Stopping
+ Container otus-angie-homework-05-wordpress-1  Stopped
+ Container otus-angie-homework-05-wordpress-1  Removing
+ Container otus-angie-homework-05-wordpress-1  Removed
+ Container otus-angie-homework-05-db-1  Stopping
+ Container otus-angie-homework-05-db-1  Stopped
+ Container otus-angie-homework-05-db-1  Removing
+ Container otus-angie-homework-05-db-1  Removed
+ Network otus-angie-homework-05_default  Removing
+ Network otus-angie-homework-05_default  Removed
+PASS stopped port 8084
+PASS stopped port 8085
+PASS previous lab port 80: 200
+PASS previous lab port 8080: 200
+PASS previous lab port 8082: 200
+ Network otus-angie-homework-05_default  Creating
+ Network otus-angie-homework-05_default  Created
+ Container otus-angie-homework-05-db-1  Creating
+ Container otus-angie-homework-05-db-1  Created
+ Container otus-angie-homework-05-wordpress-1  Creating
+ Container otus-angie-homework-05-wordpress-1  Created
+ Container otus-angie-homework-05-angie-1  Creating
+ Container otus-angie-homework-05-angie-1  Created
+ Container otus-angie-homework-05-db-1  Starting
+ Container otus-angie-homework-05-db-1  Started
+ Container otus-angie-homework-05-db-1  Waiting
+ Container otus-angie-homework-05-db-1  Healthy
+ Container otus-angie-homework-05-wordpress-1  Starting
+ Container otus-angie-homework-05-wordpress-1  Started
+ Container otus-angie-homework-05-wordpress-1  Waiting
+ Container otus-angie-homework-05-wordpress-1  Healthy
+ Container otus-angie-homework-05-angie-1  Starting
+ Container otus-angie-homework-05-angie-1  Started
+ Container otus-angie-homework-05-wordpress-1  Waiting
+ Container otus-angie-homework-05-angie-1  Waiting
+ Container otus-angie-homework-05-db-1  Waiting
+ Container otus-angie-homework-05-db-1  Healthy
+ Container otus-angie-homework-05-angie-1  Healthy
+ Container otus-angie-homework-05-wordpress-1  Healthy
+PASS restarted port 8084: 200, identical WordPress HTML without bootstrap
+PASS restarted port 8085: 200, identical WordPress HTML without bootstrap

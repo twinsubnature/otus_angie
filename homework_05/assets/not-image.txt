@@ -1,0 +1,1 @@
+Deliberately not an image: image_filter must return HTTP 415.

@@ -1,0 +1,1 @@
+AUDIT PASSED: 48 monitored repeats validated in addition to 48 current wrk + 12 current ab + 12 historical ab; JSON medians exactly match raw reports. Functional result conditions indexed.

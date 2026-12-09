@@ -1,0 +1,31 @@
+PASS baseline status: 200
+PASS baseline cache: BYPASS
+PASS optimized status: 200
+PASS cold cache: MISS
+PASS warm cache: HIT
+PASS HIT reuses origin response: eb24c6392d41a11c9ae84692
+PASS personal request Cookie: BYPASS
+PASS personal request Authorization: BYPASS
+PASS GET /performance/?probe=1: BYPASS
+PASS POST /performance/: BYPASS
+PASS GET /: BYPASS
+PASS GET /wp-login.php: BYPASS
+PASS HEAD uses GET cache: HIT
+PASS gzip /performance/: gzip
+PASS bytes /performance/: identity=24259 gzip=6374 saving=73.7%
+PASS gzip /assets/style.v1.css: gzip
+PASS bytes /assets/style.v1.css: identity=1000 gzip=471 saving=52.9%
+PASS versioned CSS browser cache: public, max-age=31536000, immutable
+PASS If-None-Match: 304
+PASS 304 body size: 0
+PASS If-Modified-Since: 304
+PASS 304 body size: 0
+PASS WordPress static CSS: 200
+PASS non-versioned static TTL: 3600
+PASS blocked /wp-config.php: 403
+PASS blocked /.env: 403
+PASS blocked /wp-content/uploads/probe.php: 403
+Waiting 62s for TTL...
+PASS 60s TTL: EXPIRED
+PASS HIT after refresh: HIT
+ALL CHECKS PASSED

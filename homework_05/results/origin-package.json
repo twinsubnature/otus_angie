@@ -1,0 +1,18 @@
+{
+  "variant": "package",
+  "requests_per_endpoint": 20,
+  "before": {
+    "distinct_origin_ids": 20,
+    "cache_statuses": [
+      "BYPASS"
+    ]
+  },
+  "after": {
+    "distinct_origin_ids": 1,
+    "cache_statuses": [
+      "HIT"
+    ]
+  },
+  "html_identical": true,
+  "html_bytes": 24921
+}

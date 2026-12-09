@@ -1,0 +1,1806 @@
+{
+  "note": "Historical conditions are reconstructed from scripts/names; old reports lack per-run headers/cache/CPU. Reproduction means repeating the method, not bit-identical RPS.",
+  "measurements": [
+    {
+      "id": "cache-package-before",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8084,
+        "cache": "BYPASS via Cookie: hw05_cache_probe=1",
+        "cookie": "hw05_cache_probe=1"
+      },
+      "runs": [
+        {
+          "file": "results/cache-package-before-1.txt",
+          "sha256": "3f0e9526ce84e4741422cea69fbd8ff1770bfa28e75009f71cb0a32fa207e66e",
+          "rps": 296.68,
+          "p99_ms": 75.46
+        },
+        {
+          "file": "results/cache-package-before-2.txt",
+          "sha256": "a0fe590df0495c344113fc040a0c1b0cb9df5f2e23c507c1125fdebb2c27c6d1",
+          "rps": 297.15,
+          "p99_ms": 76.94
+        },
+        {
+          "file": "results/cache-package-before-3.txt",
+          "sha256": "4fc9251b9f3334d38e1ec692b909608b5b570a029cec0ff889faaeb1640d210f",
+          "rps": 298.84,
+          "p99_ms": 70.71
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "cache-package-after",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8084,
+        "cache": "enabled, primed by GET; original script did not prove remaining TTL",
+        "cookie": null
+      },
+      "runs": [
+        {
+          "file": "results/cache-package-after-1.txt",
+          "sha256": "1b57f524837f6a851d80589ff1336b034f76cc50970f66420cb2ec007f90da64",
+          "rps": 146728.55,
+          "p99_ms": 1.17
+        },
+        {
+          "file": "results/cache-package-after-2.txt",
+          "sha256": "200858cb478771b1d4fb6571d0f3f91e8a3ceffd45019f09c5ab7e663d485b78",
+          "rps": 150333.12,
+          "p99_ms": 1.18
+        },
+        {
+          "file": "results/cache-package-after-3.txt",
+          "sha256": "5192e9a8cd7a21968c0487d505e7fd17e135973bc60025256fd998dab7b6664c",
+          "rps": 150342.03,
+          "p99_ms": 1.01
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "cache-docker-before",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8085,
+        "cache": "BYPASS via Cookie: hw05_cache_probe=1",
+        "cookie": "hw05_cache_probe=1"
+      },
+      "runs": [
+        {
+          "file": "results/cache-docker-before-1.txt",
+          "sha256": "e2901108f616e34b9c91b734184865b18a477a24d98387094279ebb933410a0d",
+          "rps": 266.85,
+          "p99_ms": 86.35
+        },
+        {
+          "file": "results/cache-docker-before-2.txt",
+          "sha256": "1f57903dabc90721d7c6a751a429b380127b8c118844a31cc2533aea15b52eff",
+          "rps": 266.13,
+          "p99_ms": 85.56
+        },
+        {
+          "file": "results/cache-docker-before-3.txt",
+          "sha256": "dad3f663f46b5b20f63ce05a93312b88e0646d228614555b5faf82adb7718da0",
+          "rps": 277.34,
+          "p99_ms": 78.31
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "cache-docker-after",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8085,
+        "cache": "enabled, primed by GET; original script did not prove remaining TTL",
+        "cookie": null
+      },
+      "runs": [
+        {
+          "file": "results/cache-docker-after-1.txt",
+          "sha256": "85f07fe1faf106be86da337c45ff2905145674dffb05a0da0e9aaa47823eab50",
+          "rps": 37956.09,
+          "p99_ms": 1.53
+        },
+        {
+          "file": "results/cache-docker-after-2.txt",
+          "sha256": "2accc4d06818b99c280c0da693a83909c88459e00ac3e67afd64260d372246d1",
+          "rps": 38753.26,
+          "p99_ms": 1.37
+        },
+        {
+          "file": "results/cache-docker-after-3.txt",
+          "sha256": "4cb8233cd6962eb309e987f9375ce4278e55362f24c6c9e051954e30e5f11de4",
+          "rps": 36950.59,
+          "p99_ms": 1.59
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-package-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8084,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-package-identity-1.txt",
+          "sha256": "05d211e2fc9a67068a1e942e34da6d5985779f98c5c2b27e32bcea05533ce9cf",
+          "rps": 149957.52,
+          "p99_ms": 1.12
+        },
+        {
+          "file": "results/compression-package-identity-2.txt",
+          "sha256": "4d48e6e7aebb1220d9157ed79675e2b650e2ea7c4c1b1bc9a07151c74ba4c807",
+          "rps": 122311.33,
+          "p99_ms": 435.75
+        },
+        {
+          "file": "results/compression-package-identity-3.txt",
+          "sha256": "b8be5b7aec2e67edca5132a2bbc46d676b04bb91a2ef582fc3d4d46f1c34c539",
+          "rps": 127284.88,
+          "p99_ms": 435.3
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-package-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "gzip",
+        "port": 8084,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-package-gzip-1.txt",
+          "sha256": "930ff9f5e231e51c1bfe99b39e7da4b32bf7b60df2cce7af3419019df3869a80",
+          "rps": 17532.19,
+          "p99_ms": 436.06
+        },
+        {
+          "file": "results/compression-package-gzip-2.txt",
+          "sha256": "cf1c35559c1aa0392420d209adbd03e587f821422a97c476f7021963d30cdcb4",
+          "rps": 19780.02,
+          "p99_ms": 2.04
+        },
+        {
+          "file": "results/compression-package-gzip-3.txt",
+          "sha256": "9ef02efb1eb1168469d96abac4e560b3fd8c2a6abb467b2b249a1932a2b4c01c",
+          "rps": 19349.8,
+          "p99_ms": 439.86
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-package-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "br",
+        "port": 8084,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-package-br-1.txt",
+          "sha256": "8c795ed7ffc1fc5985161b6de732d40794a52d949079956f1d294d6a5d4f8d9c",
+          "rps": 10144.68,
+          "p99_ms": 3.86
+        },
+        {
+          "file": "results/compression-package-br-2.txt",
+          "sha256": "a5c4367e9509476f77331208396bab0772a3af475793617cf342f08a67e12849",
+          "rps": 10883.23,
+          "p99_ms": 444.31
+        },
+        {
+          "file": "results/compression-package-br-3.txt",
+          "sha256": "d88e56a71721249a65ae0ac87ba94b690de6e0c03429b894c90f7434bacff0f8",
+          "rps": 11672.51,
+          "p99_ms": 3.87
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-package-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "zstd",
+        "port": 8084,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-package-zstd-1.txt",
+          "sha256": "6f166047be940460cb3d6647ba9a14f0f12ef402bff3fc3efb50eecd7a4071c2",
+          "rps": 55733.8,
+          "p99_ms": 438.43
+        },
+        {
+          "file": "results/compression-package-zstd-2.txt",
+          "sha256": "46d98c2360801164955fabc2575c52d42e4b7e9c5286b225f0ef43e50ebdbd64",
+          "rps": 58457.46,
+          "p99_ms": 0.93
+        },
+        {
+          "file": "results/compression-package-zstd-3.txt",
+          "sha256": "483927a41b882aab4df9c6660d85e45ac69208b08e9a1759d5e8705cf8443e92",
+          "rps": 60889.84,
+          "p99_ms": 0.91
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-docker-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "identity",
+        "port": 8085,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-docker-identity-1.txt",
+          "sha256": "0526a25c767f8d684ce3b31f8a64d54ca6a6997d9471cd1aea6407970da32183",
+          "rps": 35455.15,
+          "p99_ms": 438.48
+        },
+        {
+          "file": "results/compression-docker-identity-2.txt",
+          "sha256": "a29c316ecc35d25ab1276d52b86a2f5436fb4b9d758e7f79d8dff0a03373097f",
+          "rps": 37995.2,
+          "p99_ms": 1.53
+        },
+        {
+          "file": "results/compression-docker-identity-3.txt",
+          "sha256": "0c9a52aa506015313d76f0c554c90e68e9254447101ad9fdfb82c1e7eedb1df6",
+          "rps": 36803.37,
+          "p99_ms": 1.6
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-docker-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "gzip",
+        "port": 8085,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-docker-gzip-1.txt",
+          "sha256": "d1d0bd4edd44699ea9f583d84d590521c35e192f9373ab3f2db7dabda0c8c2b9",
+          "rps": 13562.26,
+          "p99_ms": 2.75
+        },
+        {
+          "file": "results/compression-docker-gzip-2.txt",
+          "sha256": "d8de6dfb39a42ad50de68ad94252f5472b7ec2364a3c891c10397e90475e325e",
+          "rps": 12178.35,
+          "p99_ms": 443.12
+        },
+        {
+          "file": "results/compression-docker-gzip-3.txt",
+          "sha256": "7dd52eee1bd4837d17bfb2c5e91835027caac811f332ba686d055c3bed253f8a",
+          "rps": 13050.23,
+          "p99_ms": 3.12
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-docker-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "br",
+        "port": 8085,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-docker-br-1.txt",
+          "sha256": "b693c6177358f6a5e214bb053d33799377e0c8017e1252c85a6c85b0ee601994",
+          "rps": 7681.68,
+          "p99_ms": 439.72
+        },
+        {
+          "file": "results/compression-docker-br-2.txt",
+          "sha256": "f93dfd6d8cedec74eb5397405834d6114f88d6b33542536a2345331d1141d23a",
+          "rps": 8323.02,
+          "p99_ms": 4.64
+        },
+        {
+          "file": "results/compression-docker-br-3.txt",
+          "sha256": "fe5577dd62097589a0130dc8555b065b1929b02f5eb179da571c4313e308a26c",
+          "rps": 8058.73,
+          "p99_ms": 444.92
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "compression-docker-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/performance/",
+        "accept_encoding": "zstd",
+        "port": 8085,
+        "cache": "cache files deleted then ONE GET; old reports did not verify HIT or origin; warmup boundary is under review"
+      },
+      "runs": [
+        {
+          "file": "results/compression-docker-zstd-1.txt",
+          "sha256": "8298434cb79ecf56fbd665ff13e6f647ac0eb8184099af51fca9bcfe136264af",
+          "rps": 25053.07,
+          "p99_ms": 2.06
+        },
+        {
+          "file": "results/compression-docker-zstd-2.txt",
+          "sha256": "9d240983918a96c768f4ed071df6b66b70dd98bf1dc73008bd08e91099da1347",
+          "rps": 23187.34,
+          "p99_ms": 439.65
+        },
+        {
+          "file": "results/compression-docker-zstd-3.txt",
+          "sha256": "f20f19ecb8205a2618ab2590c20e6cf133238387c1e1c9912bfab888e41c8bc3",
+          "rps": 23139.65,
+          "p99_ms": 438.91
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "tuning-package-initial",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 128,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "port": 19084,
+        "cache": "dynamic cache not involved; browser cache not simulated; OS page cache not dropped; one curl prewarm; current file cache enabled, initial disabled",
+        "profile": "initial"
+      },
+      "runs": [
+        {
+          "file": "results/tuning-package-initial-1.txt",
+          "sha256": "cc5467110a8149820567b112066a2983ea66cc2000ddcb3b915ddc2c6ba213c2",
+          "rps": 297596.03,
+          "p99_ms": 1.79
+        },
+        {
+          "file": "results/tuning-package-initial-2.txt",
+          "sha256": "0a6d1f365596ce526cac3aab96499193cfb3a40d25a8516b181feda6fa9ced01",
+          "rps": 293612.03,
+          "p99_ms": 1.67
+        },
+        {
+          "file": "results/tuning-package-initial-3.txt",
+          "sha256": "d90c8596f37a1dd8309e8d231acc385a5b7270849382618efd7d5829dde60011",
+          "rps": 293727.37,
+          "p99_ms": 1.88
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "tuning-package-current",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 128,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "port": 19084,
+        "cache": "dynamic cache not involved; browser cache not simulated; OS page cache not dropped; one curl prewarm; current file cache enabled, initial disabled",
+        "profile": "current"
+      },
+      "runs": [
+        {
+          "file": "results/tuning-package-current-1.txt",
+          "sha256": "1a8ac50dd46f7bf42f91fa540fe18fba787db08b6dc330726a12bdf425838d6d",
+          "rps": 438454.46,
+          "p99_ms": 2.33
+        },
+        {
+          "file": "results/tuning-package-current-2.txt",
+          "sha256": "c160a59836cd92079fd1c995370072f024b9a6eb7b6b669b2475f2c76021feed",
+          "rps": 434669.77,
+          "p99_ms": 2.03
+        },
+        {
+          "file": "results/tuning-package-current-3.txt",
+          "sha256": "9d48ea875d38713ef844f0187cf528859a5120160d243f53642658c67c5ca2ba",
+          "rps": 421765.44,
+          "p99_ms": 2.29
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "tuning-docker-initial",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 128,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "port": 19085,
+        "cache": "dynamic cache not involved; browser cache not simulated; OS page cache not dropped; one curl prewarm; current file cache enabled, initial disabled",
+        "profile": "initial"
+      },
+      "runs": [
+        {
+          "file": "results/tuning-docker-initial-1.txt",
+          "sha256": "279122404d18e6bcbc02151d463c2919770b9d235baa4b6b7fefd3931f30c5c5",
+          "rps": 84293.59,
+          "p99_ms": 6.36
+        },
+        {
+          "file": "results/tuning-docker-initial-2.txt",
+          "sha256": "651518fcf1394fb2ce6feb132322331666f519368c78119c12154976bbaf6404",
+          "rps": 83042.71,
+          "p99_ms": 5.88
+        },
+        {
+          "file": "results/tuning-docker-initial-3.txt",
+          "sha256": "f2abfd17db1ff9fd27578513d6b20f5d3ce05902e9ee01d056e1e50817a4d3b8",
+          "rps": 82508.06,
+          "p99_ms": 6.0
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "tuning-docker-current",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "http": "1.1",
+        "threads": 2,
+        "connections": 128,
+        "duration_s": 5,
+        "repeats": 3,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "port": 19085,
+        "cache": "dynamic cache not involved; browser cache not simulated; OS page cache not dropped; one curl prewarm; current file cache enabled, initial disabled",
+        "profile": "current"
+      },
+      "runs": [
+        {
+          "file": "results/tuning-docker-current-1.txt",
+          "sha256": "9b80cbcc4d99442e43a74e1bd58859f7527a59f7f2d6c1110af9dd79d4d86fdc",
+          "rps": 93240.17,
+          "p99_ms": 5.25
+        },
+        {
+          "file": "results/tuning-docker-current-2.txt",
+          "sha256": "f1d6329c3ef34c2b3f799a7a6df4365fbdc961ac6b7204fa51cc184bf14d244a",
+          "rps": 95215.25,
+          "p99_ms": 5.74
+        },
+        {
+          "file": "results/tuning-docker-current-3.txt",
+          "sha256": "5bbcb4e7804544c570953c09c8403f79532f07730b88f62a0a638d0ad00cea27",
+          "rps": 97943.17,
+          "p99_ms": 5.44
+        }
+      ],
+      "statistics": "median of 3 independent run RPS and run-p99; not pooled request p99"
+    },
+    {
+      "id": "current/ab-package-before",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "BYPASS baseline port",
+        "source_epoch": "current theme 24921 bytes"
+      },
+      "runs": [
+        {
+          "file": "results/package-before-1.txt",
+          "sha256": "7add579a1edb2826b2fe1d5dfd22cba37fb658b22fdfed01cd87b148dd9af799",
+          "rps": 299.17,
+          "p95_ms": 43.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/package-before-2.txt",
+          "sha256": "0411a5297bb84f4c27a3399eedaa68c81b7cb934cf3c1bc8afd294b000b32f98",
+          "rps": 301.78,
+          "p95_ms": 42.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/package-before-3.txt",
+          "sha256": "da095d232f5adba9a17e78e7cd12f4470b410f9d4d22248aa6d9311aafb97e7a",
+          "rps": 302.09,
+          "p95_ms": 42.0,
+          "body_bytes": 24921
+        }
+      ]
+    },
+    {
+      "id": "current/ab-package-after",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "enabled on public port; primed once per series; MISS/EXPIRED during series not excluded",
+        "source_epoch": "current theme 24921 bytes"
+      },
+      "runs": [
+        {
+          "file": "results/package-after-1.txt",
+          "sha256": "d12db4f2bcf2c50013e284b73c2b35d0e1d1196d209ae78bdf19d189c22ac306",
+          "rps": 18023.06,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/package-after-2.txt",
+          "sha256": "eb868f7a1123b9784e6b05bf55cacd4b1675a9f6f0582be3eb7687690a40b915",
+          "rps": 18093.3,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/package-after-3.txt",
+          "sha256": "bb467e0bdf9d849949b8cb01d51ce40672b9d778d7c00cab13d7597ab1596dc6",
+          "rps": 18030.84,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        }
+      ]
+    },
+    {
+      "id": "current/ab-docker-before",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "BYPASS baseline port",
+        "source_epoch": "current theme 24921 bytes"
+      },
+      "runs": [
+        {
+          "file": "results/docker-before-1.txt",
+          "sha256": "d63d9b46c1672c194d9ef82f9e5874c4532adf12d3a8e1c3d9ab977c5bb85b1a",
+          "rps": 263.48,
+          "p95_ms": 58.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/docker-before-2.txt",
+          "sha256": "4eb402d48ee8aa276d2be27bb4fc9b9c8631897ef6f233d426b95c82146468bb",
+          "rps": 269.78,
+          "p95_ms": 48.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/docker-before-3.txt",
+          "sha256": "aa5bbf0a5f206e4cbcb3bc45af61af39ad061823e6e110052d76b820c074df3c",
+          "rps": 277.02,
+          "p95_ms": 46.0,
+          "body_bytes": 24921
+        }
+      ]
+    },
+    {
+      "id": "current/ab-docker-after",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "enabled on public port; primed once per series; MISS/EXPIRED during series not excluded",
+        "source_epoch": "current theme 24921 bytes"
+      },
+      "runs": [
+        {
+          "file": "results/docker-after-1.txt",
+          "sha256": "340a6929aae300f1aa41584dfeba3c058f830d212f90267e072ff1e87de80b3d",
+          "rps": 14889.62,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/docker-after-2.txt",
+          "sha256": "49f1085354b83bb7142e975719458cfa91622916943d403cd5a0e5a9b45bd2ca",
+          "rps": 15165.28,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        },
+        {
+          "file": "results/docker-after-3.txt",
+          "sha256": "f32ca01dc3b859e8c6b3baa503d30f38ff524b0fa279fbac6d9905df3106ee14",
+          "rps": 14460.47,
+          "p95_ms": 1.0,
+          "body_bytes": 24921
+        }
+      ]
+    },
+    {
+      "id": "initial/ab-package-before",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "BYPASS baseline port",
+        "source_epoch": "historical initial theme 24259 bytes, old limits/image"
+      },
+      "runs": [
+        {
+          "file": "results/initial/package-before-1.txt",
+          "sha256": "31ec1bc4facbf697f41dc82d4e71ee1251175d5f1436af5f00c21b4b603a85a4",
+          "rps": 301.15,
+          "p95_ms": 43.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/package-before-2.txt",
+          "sha256": "f815ec4058a313b1f34ccb6978db05cb1453ddf69fb98b251ccad0271cfc1442",
+          "rps": 277.93,
+          "p95_ms": 47.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/package-before-3.txt",
+          "sha256": "11af7fcaa5d843c8699ea409878f011acd32ae8892aec142a33714c7ac7d00b4",
+          "rps": 263.66,
+          "p95_ms": 50.0,
+          "body_bytes": 24259
+        }
+      ]
+    },
+    {
+      "id": "initial/ab-package-after",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "enabled on public port; primed once per series; MISS/EXPIRED during series not excluded",
+        "source_epoch": "historical initial theme 24259 bytes, old limits/image"
+      },
+      "runs": [
+        {
+          "file": "results/initial/package-after-1.txt",
+          "sha256": "8a692dcd52c410656218d81c741a71c366225853b94cb4e012e2dcec776a89fb",
+          "rps": 17768.86,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/package-after-2.txt",
+          "sha256": "f965248bc68913b9d502debefd8bb760eefe91be438459ff2e8ce8d9df3e6e15",
+          "rps": 17835.7,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/package-after-3.txt",
+          "sha256": "49d1c6007ef48993cfd9c0f45818387acaa58b71cd3c5aae04e273206dfecc33",
+          "rps": 17295.88,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        }
+      ]
+    },
+    {
+      "id": "initial/ab-docker-before",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "BYPASS baseline port",
+        "source_epoch": "historical initial theme 24259 bytes, old limits/image"
+      },
+      "runs": [
+        {
+          "file": "results/initial/docker-before-1.txt",
+          "sha256": "8f7cb7ea08abc87dc9539740172d9f30555763585de296c3aa4ceb462ceb9096",
+          "rps": 235.53,
+          "p95_ms": 55.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/docker-before-2.txt",
+          "sha256": "0b592d4febcca78dd3d9ae2e52ee4cbcbd3aa2991d6b8e43eaf85732c7a8f226",
+          "rps": 272.34,
+          "p95_ms": 47.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/docker-before-3.txt",
+          "sha256": "c23797730cefda518baea71a83be3205c9df3f5f8d308fef99f563114584b98f",
+          "rps": 282.37,
+          "p95_ms": 45.0,
+          "body_bytes": 24259
+        }
+      ]
+    },
+    {
+      "id": "initial/ab-docker-after",
+      "parameters": {
+        "tool": "ApacheBench 2.3",
+        "http": "1.0",
+        "duration_s": 10,
+        "request_cap": 1000000,
+        "connections": 10,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "keepalive_flag": true,
+        "actual_keepalive_requests": 0,
+        "path": "/performance/",
+        "cache": "enabled on public port; primed once per series; MISS/EXPIRED during series not excluded",
+        "source_epoch": "historical initial theme 24259 bytes, old limits/image"
+      },
+      "runs": [
+        {
+          "file": "results/initial/docker-after-1.txt",
+          "sha256": "533f703440f08f3ad5674beebee3cc66afc6d88f242cef694a5757c1b2b0c011",
+          "rps": 13881.38,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/docker-after-2.txt",
+          "sha256": "65f2e1653c2cacc6b384015b3d8f0d88313f4290d8862d4490a54659ee0bc45e",
+          "rps": 14208.37,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        },
+        {
+          "file": "results/initial/docker-after-3.txt",
+          "sha256": "cddfad2b3651ad6aa6af5de1991786c7f6e833d9a37af7849a73f58596764ea2",
+          "rps": 14019.43,
+          "p95_ms": 1.0,
+          "body_bytes": 24259
+        }
+      ]
+    },
+    {
+      "id": "body-size-package-/performance/",
+      "file": "results/extended-package.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "HTML cache primed; static direct, no dynamic cache"
+      },
+      "value": {
+        "path": "/performance/",
+        "identity": 24921,
+        "sha256": "43783b053ed001f739b062349c09bf61ebe9332f0d7662f2a9370095f0beb77c",
+        "gzip": 6667,
+        "br": 6169,
+        "zstd": 7190
+      }
+    },
+    {
+      "id": "body-size-package-/assets/style.v2.css",
+      "file": "results/extended-package.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "static direct, no dynamic cache; validators absent"
+      },
+      "value": {
+        "path": "/assets/style.v2.css",
+        "identity": 1417,
+        "sha256": "8474ee8466c56be1f17083dac6512e2539a25404d4a28657e8e9773fa6c83358",
+        "gzip": 635,
+        "br": 561,
+        "zstd": 671
+      }
+    },
+    {
+      "id": "body-size-package-/wp-includes/css/dashicons.min.css",
+      "file": "results/extended-package.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "static direct, no dynamic cache; validators absent"
+      },
+      "value": {
+        "path": "/wp-includes/css/dashicons.min.css",
+        "identity": 59004,
+        "sha256": "26a7e7b9d4bb9948771c126085b99fba6546af4399e6263e8a69a3e33f6271cb",
+        "gzip": 35745,
+        "br": 35101,
+        "zstd": 35585
+      }
+    },
+    {
+      "id": "images-package",
+      "file": "results/extended-package.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_width": 1,
+        "accept_encoding": "identity",
+        "widths": [
+          320,
+          640,
+          960,
+          1280
+        ],
+        "source": [
+          1600,
+          1000
+        ],
+        "cache": "image_filter per request, browser cache not simulated, no dynamic image cache"
+      },
+      "value": [
+        {
+          "path": "/images/320/scene.v1.jpg",
+          "size": [
+            320,
+            200
+          ],
+          "bytes": 13460
+        },
+        {
+          "path": "/images/640/scene.v1.jpg",
+          "size": [
+            640,
+            400
+          ],
+          "bytes": 35636
+        },
+        {
+          "path": "/images/960/scene.v1.jpg",
+          "size": [
+            960,
+            600
+          ],
+          "bytes": 60533
+        },
+        {
+          "path": "/images/1280/scene.v1.jpg",
+          "size": [
+            1280,
+            800
+          ],
+          "bytes": 85550
+        }
+      ]
+    },
+    {
+      "id": "resources-package",
+      "file": "results/resources-package.json",
+      "script": "check-resources.py",
+      "parameters": {
+        "repeats": 1,
+        "connections": 1200,
+        "requests_per_connection": 2,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "cache": "no dynamic cache; keepalive socket reuse verified"
+      }
+    },
+    {
+      "id": "body-size-docker-/performance/",
+      "file": "results/extended-docker.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "HTML cache primed; static direct, no dynamic cache"
+      },
+      "value": {
+        "path": "/performance/",
+        "identity": 24921,
+        "sha256": "1f12c43e969084b444aff423795b04dae1c142dc2d52e3f8595dc25c9f0f344e",
+        "gzip": 6667,
+        "br": 6169,
+        "zstd": 7191
+      }
+    },
+    {
+      "id": "body-size-docker-/assets/style.v2.css",
+      "file": "results/extended-docker.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "static direct, no dynamic cache; validators absent"
+      },
+      "value": {
+        "path": "/assets/style.v2.css",
+        "identity": 1417,
+        "sha256": "8474ee8466c56be1f17083dac6512e2539a25404d4a28657e8e9773fa6c83358",
+        "gzip": 635,
+        "br": 561,
+        "zstd": 671
+      }
+    },
+    {
+      "id": "body-size-docker-/wp-includes/css/dashicons.min.css",
+      "file": "results/extended-docker.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_encoding": 1,
+        "http": "1.1",
+        "accept_encoding": [
+          "identity",
+          "gzip",
+          "br",
+          "zstd"
+        ],
+        "cache": "static direct, no dynamic cache; validators absent"
+      },
+      "value": {
+        "path": "/wp-includes/css/dashicons.min.css",
+        "identity": 59004,
+        "sha256": "26a7e7b9d4bb9948771c126085b99fba6546af4399e6263e8a69a3e33f6271cb",
+        "gzip": 35745,
+        "br": 35101,
+        "zstd": 35585
+      }
+    },
+    {
+      "id": "images-docker",
+      "file": "results/extended-docker.json",
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats": 1,
+        "requests_per_width": 1,
+        "accept_encoding": "identity",
+        "widths": [
+          320,
+          640,
+          960,
+          1280
+        ],
+        "source": [
+          1600,
+          1000
+        ],
+        "cache": "image_filter per request, browser cache not simulated, no dynamic image cache"
+      },
+      "value": [
+        {
+          "path": "/images/320/scene.v1.jpg",
+          "size": [
+            320,
+            200
+          ],
+          "bytes": 13460
+        },
+        {
+          "path": "/images/640/scene.v1.jpg",
+          "size": [
+            640,
+            400
+          ],
+          "bytes": 35636
+        },
+        {
+          "path": "/images/960/scene.v1.jpg",
+          "size": [
+            960,
+            600
+          ],
+          "bytes": 60533
+        },
+        {
+          "path": "/images/1280/scene.v1.jpg",
+          "size": [
+            1280,
+            800
+          ],
+          "bytes": 85550
+        }
+      ]
+    },
+    {
+      "id": "resources-docker",
+      "file": "results/resources-docker.json",
+      "script": "check-resources.py",
+      "parameters": {
+        "repeats": 1,
+        "connections": 1200,
+        "requests_per_connection": 2,
+        "path": "/assets/style.v2.css",
+        "accept_encoding": "identity",
+        "cache": "no dynamic cache; keepalive socket reuse verified"
+      }
+    },
+    {
+      "id": "browser",
+      "file": "results/browser.json",
+      "script": "browser-check.py",
+      "parameters": {
+        "repeats_per_viewport_dpr_variant": 1,
+        "contexts": 10,
+        "cache": "fresh browser context; HTML server cache enabled; JPEG image_filter, no dynamic image cache",
+        "accept_encoding": "browser default gzip, deflate; JPEG not compressed",
+        "cases": [
+          [
+            352,
+            1
+          ],
+          [
+            352,
+            2
+          ],
+          [
+            512,
+            2
+          ],
+          [
+            992,
+            1
+          ],
+          [
+            992,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cache-correctness",
+      "files": [
+        "results/check-package.txt",
+        "results/check-docker.txt"
+      ],
+      "script": "check.py --expiry",
+      "parameters": {
+        "repeats_per_variant": 1,
+        "expiry_wait_s": 62,
+        "cache": "cold/expired -> HIT -> EXPIRED -> HIT; cookie/auth/query/POST bypass",
+        "accept_encoding": "identity and explicit gzip roundtrip"
+      }
+    },
+    {
+      "id": "private-cache",
+      "files": [
+        "results/extended-package.json",
+        "results/extended-docker.json"
+      ],
+      "script": "check-extended.py",
+      "parameters": {
+        "repeats_per_variant": 1,
+        "private_requests": 2,
+        "cache": "public primed HIT, real login BYPASS, public HIT unchanged",
+        "accept_encoding": "identity"
+      }
+    },
+    {
+      "id": "lifecycle",
+      "file": "results/lifecycle.txt",
+      "script": "lifecycle.sh",
+      "parameters": {
+        "repeats_per_variant": 1,
+        "cache": "package disk cache retained, Docker cache recreated; HTML compared, no latency measurement",
+        "accept_encoding": "absent, identity response",
+        "scope": "DB-backed page contents preserved; prior running ports checked"
+      }
+    },
+    {
+      "id": "p99-observed-original-package-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/package-identity-1.wrk.txt",
+          "p99_ms": 1.04,
+          "rps": 153141.5
+        },
+        {
+          "file": "results/p99-review/observed-original/package-identity-2.wrk.txt",
+          "p99_ms": 436.67,
+          "rps": 139179.89
+        },
+        {
+          "file": "results/p99-review/observed-original/package-identity-3.wrk.txt",
+          "p99_ms": 1.09,
+          "rps": 134772.66
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-package-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "gzip",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/package-gzip-1.wrk.txt",
+          "p99_ms": 438.3,
+          "rps": 17228.89
+        },
+        {
+          "file": "results/p99-review/observed-original/package-gzip-2.wrk.txt",
+          "p99_ms": 1.9,
+          "rps": 21639.47
+        },
+        {
+          "file": "results/p99-review/observed-original/package-gzip-3.wrk.txt",
+          "p99_ms": 2.63,
+          "rps": 20301.22
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-package-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "br",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/package-br-1.wrk.txt",
+          "p99_ms": 3.62,
+          "rps": 9447.95
+        },
+        {
+          "file": "results/p99-review/observed-original/package-br-2.wrk.txt",
+          "p99_ms": 441.24,
+          "rps": 9868.38
+        },
+        {
+          "file": "results/p99-review/observed-original/package-br-3.wrk.txt",
+          "p99_ms": 442.46,
+          "rps": 10579.73
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-package-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "zstd",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/package-zstd-1.wrk.txt",
+          "p99_ms": 435.59,
+          "rps": 47055.06
+        },
+        {
+          "file": "results/p99-review/observed-original/package-zstd-2.wrk.txt",
+          "p99_ms": 1.17,
+          "rps": 55720.09
+        },
+        {
+          "file": "results/p99-review/observed-original/package-zstd-3.wrk.txt",
+          "p99_ms": 437.95,
+          "rps": 53993.87
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-docker-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/docker-identity-1.wrk.txt",
+          "p99_ms": 1.39,
+          "rps": 37831.64
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-identity-2.wrk.txt",
+          "p99_ms": 1.34,
+          "rps": 40194.68
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-identity-3.wrk.txt",
+          "p99_ms": 1.28,
+          "rps": 39505.15
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-docker-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "gzip",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/docker-gzip-1.wrk.txt",
+          "p99_ms": 441.0,
+          "rps": 11796.41
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-gzip-2.wrk.txt",
+          "p99_ms": 3.16,
+          "rps": 13858.39
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-gzip-3.wrk.txt",
+          "p99_ms": 2.79,
+          "rps": 13319.15
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-docker-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "br",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/docker-br-1.wrk.txt",
+          "p99_ms": 4.26,
+          "rps": 8602.38
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-br-2.wrk.txt",
+          "p99_ms": 442.84,
+          "rps": 8412.87
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-br-3.wrk.txt",
+          "p99_ms": 441.26,
+          "rps": 7985.42
+        }
+      ]
+    },
+    {
+      "id": "p99-observed-original-docker-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "zstd",
+        "cache": "file deletion and one preflight; actual cache transitions in each run",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/observed-original/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/observed-original/docker-zstd-1.wrk.txt",
+          "p99_ms": 440.42,
+          "rps": 23436.81
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-zstd-2.wrk.txt",
+          "p99_ms": 1.84,
+          "rps": 25629.59
+        },
+        {
+          "file": "results/p99-review/observed-original/docker-zstd-3.wrk.txt",
+          "p99_ms": 430.3,
+          "rps": 24555.28
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-package-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/package-identity-1.wrk.txt",
+          "p99_ms": 1.15,
+          "rps": 102019.1
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-identity-2.wrk.txt",
+          "p99_ms": 1.29,
+          "rps": 144446.68
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-identity-3.wrk.txt",
+          "p99_ms": 1.11,
+          "rps": 150864.41
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-package-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "gzip",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/package-gzip-1.wrk.txt",
+          "p99_ms": 2.08,
+          "rps": 18935.56
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-gzip-2.wrk.txt",
+          "p99_ms": 2.48,
+          "rps": 19229.51
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-gzip-3.wrk.txt",
+          "p99_ms": 2.51,
+          "rps": 18561.46
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-package-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "br",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/package-br-1.wrk.txt",
+          "p99_ms": 4.14,
+          "rps": 10956.37
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-br-2.wrk.txt",
+          "p99_ms": 3.76,
+          "rps": 11566.22
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-br-3.wrk.txt",
+          "p99_ms": 4.4,
+          "rps": 10542.33
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-package-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "zstd",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/package-zstd-1.wrk.txt",
+          "p99_ms": 1.19,
+          "rps": 50979.3
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-zstd-2.wrk.txt",
+          "p99_ms": 0.97,
+          "rps": 60579.8
+        },
+        {
+          "file": "results/p99-review/stable-cache/package-zstd-3.wrk.txt",
+          "p99_ms": 1.13,
+          "rps": 58345.19
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-docker-identity",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "identity",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/docker-identity-1.wrk.txt",
+          "p99_ms": 1.33,
+          "rps": 38845.28
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-identity-2.wrk.txt",
+          "p99_ms": 1.5,
+          "rps": 37093.01
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-identity-3.wrk.txt",
+          "p99_ms": 1.51,
+          "rps": 37708.82
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-docker-gzip",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "gzip",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/docker-gzip-1.wrk.txt",
+          "p99_ms": 2.87,
+          "rps": 13368.5
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-gzip-2.wrk.txt",
+          "p99_ms": 3.16,
+          "rps": 13557.01
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-gzip-3.wrk.txt",
+          "p99_ms": 3.32,
+          "rps": 13432.52
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-docker-br",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "br",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/docker-br-1.wrk.txt",
+          "p99_ms": 5.07,
+          "rps": 8218.51
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-br-2.wrk.txt",
+          "p99_ms": 4.53,
+          "rps": 8854.09
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-br-3.wrk.txt",
+          "p99_ms": 5.05,
+          "rps": 7858.81
+        }
+      ]
+    },
+    {
+      "id": "p99-stable-cache-docker-zstd",
+      "parameters": {
+        "tool": "wrk 4.1.0",
+        "threads": 2,
+        "connections": 16,
+        "duration_s": 5,
+        "repeats": 3,
+        "accept_encoding": "zstd",
+        "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+        "telemetry_interval_s": 0.05
+      },
+      "manifest": "results/p99-review/stable-cache/manifest.json",
+      "runs": [
+        {
+          "file": "results/p99-review/stable-cache/docker-zstd-1.wrk.txt",
+          "p99_ms": 1.9,
+          "rps": 25280.21
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-zstd-2.wrk.txt",
+          "p99_ms": 1.87,
+          "rps": 25581.34
+        },
+        {
+          "file": "results/p99-review/stable-cache/docker-zstd-3.wrk.txt",
+          "p99_ms": 2.21,
+          "rps": 25111.66
+        }
+      ]
+    },
+    {
+      "id": "negotiation-review",
+      "file": "results/negotiation-review.json",
+      "script": "check-negotiation.py",
+      "parameters": {
+        "repeats_per_case_variant": 1,
+        "cases_per_variant": 13,
+        "path": "/assets/style.v2.css",
+        "http": "1.1",
+        "cache": "static direct, no browser cache or dynamic cache",
+        "accept_encoding": "exact header matrix recorded per request"
+      }
+    },
+    {
+      "id": "cold-start-review",
+      "file": "results/cold-start-review.json",
+      "parameters": {
+        "repeats_per_variant": 1,
+        "requests_per_variant": 2,
+        "cache": "stop/clear/start package; recreate Docker frontend only, then MISS -> HIT",
+        "accept_encoding": "identity",
+        "path": "/performance/"
+      }
+    }
+  ],
+  "script_sha256": {
+    "bench.sh": "114b51d6edc0dc811ff928dc6fceddf68f0b343a19f7be1c16d022d3316e78ec",
+    "bench-cache.sh": "629ab696f41a2c6f9203b8a94087a1cfa62465e034591e4faa6df9edbe077425",
+    "bench-compression.sh": "313a75b3ead311a66101fe394dc18883eebd0610013c8a5521459e6f39145dfd",
+    "bench-tuning.sh": "65e0ebf032a771ea0fb85fb84745c75521242ff9a4c85e8d7d30783e73b3f97c",
+    "check-extended.py": "5ebe3818f4e42605dda4cf01c8b7f8a73c25050ac26eace8053e537d45db4401",
+    "check.py": "fbb8e5f47f49c14989beffc7e28f598cde7cfa867ecdf788bb36bc3909bde349",
+    "browser-check.py": "0bfa2721c65fc5f924a9f60282ecfc5dae511cdc48cf15d375f1d59014a7e432",
+    "check-resources.py": "f00f9f22c503e17b043c4d3823f819dd5d9de819d728d67eb4f62766bb84cb47",
+    "lifecycle.sh": "77acb6f12020306cb1b0d0d568b36077ca851bbc77bb12acdf792a964e21ebfa",
+    "render.py": "ec74233a1dc1e937761ae248edb581140eb5cc7a396a97d765dc7b4013596284",
+    "summarize.py": "400f6ef562acf2f9ffc9f75590de773c3e6038be2a1f0ca9d5b24cf23289d75c",
+    "summarize-extended.py": "c7de2a14500c920659e8c0250d47c50c85ede43ea4a246c485e62308a84ffe93",
+    "diagnose-p99.py": "f6109faeb41ef86f5c3376601ebe733be6f75431eb87456bfc368648f884097d",
+    "warm-cache.py": "dfd1d0e18494596debe43e22730322b5e61d03af7116738085048da2da4fdf0d",
+    "report-p99.py": "a5da80d8f7b7f80b25951d72afd0778475ad14da4106de32143830755d1cf491",
+    "check-negotiation.py": "372a0545752cba820cb706eafb606de805bbacb20f29b34dcb93d527631d69d7"
+  },
+  "historical_source_snapshot": "results/provenance/before-p99-review/manifest.json"
+}

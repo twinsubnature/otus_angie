@@ -1,0 +1,6 @@
+FROM php:8.3-fpm-bookworm@sha256:ad13a726ec26a35fef5a1a0e0002ebf37dae4f2a9c51f9744ebc046581e1f7c3
+RUN docker-php-ext-install mysqli opcache
+COPY runtime/wordpress/ /var/www/html/
+COPY docker/php-fpm.conf /usr/local/etc/php-fpm.d/zz-hw05.conf
+COPY bootstrap.php /opt/hw05/bootstrap.php
+RUN chown -R www-data:www-data /var/www/html

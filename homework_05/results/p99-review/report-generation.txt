@@ -1,0 +1,25 @@
+{
+  "historical_spikes": 12,
+  "repeated_spikes": 11,
+  "stable_spikes": 0,
+  "repeated_spike_names": [
+    "package-gzip-1",
+    "package-zstd-1",
+    "package-br-2",
+    "package-identity-2",
+    "package-br-3",
+    "package-zstd-3",
+    "docker-gzip-1",
+    "docker-zstd-1",
+    "docker-br-2",
+    "docker-br-3",
+    "docker-zstd-3"
+  ],
+  "maximum_clock_step_ms": 0.01141,
+  "max_cpu_steal_pct_50ms_sample": 5.2631578947368425,
+  "max_sample_gap_ms": 53.656447,
+  "stable_p99_min_ms": 0.97,
+  "stable_p99_max_ms": 5.07,
+  "original_series": "observed-original",
+  "stable_series": "stable-cache"
+}

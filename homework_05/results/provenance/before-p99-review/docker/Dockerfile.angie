@@ -1,0 +1,5 @@
+FROM docker.angie.software/angie:1.12.6-ubuntu@sha256:3373404762ea9724c027e95c0969aa795f85ba929397dcd902f33b831a3ffe9f
+COPY docker/angie.conf /etc/angie/angie.conf
+COPY runtime/wordpress/ /var/www/html/
+RUN mkdir -p /var/cache/otus-hw05 && chown -R angie:angie /var/cache/otus-hw05
+CMD ["angie", "-g", "daemon off;"]

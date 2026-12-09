@@ -1,0 +1,5783 @@
+{
+  "started_utc": "2026-12-08T13:14:55.670052+00:00",
+  "parameters": {
+    "threads": 2,
+    "connections": 16,
+    "duration_s": 5,
+    "repeats": 3,
+    "modes": [
+      "identity",
+      "gzip",
+      "br",
+      "zstd"
+    ],
+    "variants": [
+      "package",
+      "docker"
+    ],
+    "cache": "no deletion; disk file age<40s and 20 consecutive HIT, origin unchanged",
+    "settle_ms": 0,
+    "stable_warmup": true,
+    "telemetry_interval_s": 0.05,
+    "legacy_warm_probes": null,
+    "stable_verification_probes": 20
+  },
+  "wrk_version": "4.1.0-4build3",
+  "runs": [
+    {
+      "name": "package-identity-1",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:14:56.209796+00:00",
+      "end_utc": "2026-12-08T13:15:01.313077+00:00",
+      "elapsed_monotonic_s": 5.103284325999994,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "MISS",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 17.40158299980976
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.4130580002529314
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.896796000233735
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.791421000030823
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5756629998359131
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6703479994030204
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5826149990753038
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5635600009554764
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.7105520016921218
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.48161999984586146
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5238869998720475
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4810090013052104
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5404879993875511
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5071270006737905
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5338259998097783
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5211510015215026
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4831219994230196
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5520689992408734
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4726820006908383
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5203809996601194
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5130879999342142
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5363590007618768
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 0.5035305023193359,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.5319395709993842,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 0.7331540000450332
+      },
+      "process_groups": {
+        "wrk": [
+          240530
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.15,
+      "wrk_rps": 102019.1,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 87.34021439516795,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 105.97783460971824,
+        "angie": 230.65793587491046,
+        "dockerd": 0.39510430887616055
+      },
+      "clock_step_max_abs_ms": 0.003707,
+      "sample_gap_max_ms": 52.598023
+    },
+    {
+      "name": "package-gzip-1",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:02.218022+00:00",
+      "end_utc": "2026-12-08T13:15:07.320869+00:00",
+      "elapsed_monotonic_s": 5.1028475889997935,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.8542380001017591
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.47898400043777656
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.40721200093685184
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.37314900146157015
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3736199996637879
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3895999998348998
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3643319996626815
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.0247810005239444
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.38474900065921247
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6921779986441834
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.36324100074125454
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3472700009297114
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.42826999924727716
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.35227999978815205
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4316060003475286
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.42378199941595085
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.7591430003230926
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.357830000211834
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.39143300091382116
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.38135499926283956
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3482330012047896
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 6.514808893203735,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.01041865300067002,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 1.0121289997186977
+      },
+      "process_groups": {
+        "wrk": [
+          240632
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.08,
+      "wrk_rps": 18935.56,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 89.10345071774259,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 15.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 21.80800598035394,
+        "angie": 328.7669009427463,
+        "dockerd": 0.19654481178567126
+      },
+      "clock_step_max_abs_ms": 0.01141,
+      "sample_gap_max_ms": 51.513081
+    },
+    {
+      "name": "package-br-1",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:07.664678+00:00",
+      "end_utc": "2026-12-08T13:15:12.668134+00:00",
+      "elapsed_monotonic_s": 5.003453063000052,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.3126129997544922
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.7231340005091624
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.018351000311668
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6658790007350035
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6758180006727343
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4900249987258576
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4941830011375714
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5299379990901798
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4931599996780278
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4792750005435664
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4824399984499905
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4707400003098883
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4700680001405999
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4693470000347588
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.46381599895539694
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.47219200132531114
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.46758300049987156
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.47259300117730163
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.45958800001244526
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4593980011122767
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4702990008809138
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 11.959817886352539,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.01253843499944196,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 1.5885220000200206
+      },
+      "process_groups": {
+        "wrk": [
+          240736
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 4.14,
+      "wrk_rps": 10956.37,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.68423124844459,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 14.285714285714286,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 12.143239980252034,
+        "angie": 337.450783368289,
+        "dockerd": 0.0
+      },
+      "clock_step_max_abs_ms": 0.001412,
+      "sample_gap_max_ms": 52.931548
+    },
+    {
+      "name": "package-zstd-1",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:12.950824+00:00",
+      "end_utc": "2026-12-08T13:15:18.052832+00:00",
+      "elapsed_monotonic_s": 5.102005996999651,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6276789990806719
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4032750002807006
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6226490004337393
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.43043400000897236
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.36677700154541526
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2266080009576399
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.25464899954386055
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.23550399964733515
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2731039985519601
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2661219987203367
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22438400083046872
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4651889994420344
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2661419985088287
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22970500140218064
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22943300064071082
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2166009999200469
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.23624599998584017
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.21820300025865436
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.47687099868198857
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4221190010866849
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3973339989897795
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 17.250229120254517,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.007595290999233839,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 0.9016240001074038
+      },
+      "process_groups": {
+        "wrk": [
+          240802
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.19,
+      "wrk_rps": 50979.3,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 86.4348712690818,
+      "cpu_steal_max_pct": 4.545454545454546,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 44.183787688222935,
+        "angie": 294.97307323045095,
+        "dockerd": 0.19786972660854335
+      },
+      "clock_step_max_abs_ms": 0.001522,
+      "sample_gap_max_ms": 51.358534999999996
+    },
+    {
+      "name": "package-zstd-2",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:18.603151+00:00",
+      "end_utc": "2026-12-08T13:15:23.607704+00:00",
+      "elapsed_monotonic_s": 5.004549846998998,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6406819993571844
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6259649999265093
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3776869998546317
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3677489985420834
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.251675000981777
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2447119986754842
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22231999901123345
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.23128700013330672
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22350300059770234
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5470600008266047
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22355199871526565
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2135739996447228
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2236620002804557
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.218273000427871
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.23777800015523098
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2193140007875627
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22802099920227192
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.21190200095588807
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.22945399905438535
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.21826299962413032
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2338619997317437
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 22.90347409248352,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.006684429001325043,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 0.8789819985395297
+      },
+      "process_groups": {
+        "wrk": [
+          240885
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 0.97,
+      "wrk_rps": 60579.8,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 92.25634870770436,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 39.66330091663676,
+        "angie": 323.74573651455523,
+        "dockerd": 0.3997073914625499
+      },
+      "clock_step_max_abs_ms": 0.001643,
+      "sample_gap_max_ms": 51.116758999999995
+    },
+    {
+      "name": "package-br-2",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:24.222304+00:00",
+      "end_utc": "2026-12-08T13:15:29.324856+00:00",
+      "elapsed_monotonic_s": 5.102546244001132,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.316740999754984
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.760995000746334
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5493330008903285
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.2969239996891702
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5274140003166394
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5293470003380207
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4949140002281638
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5619469993689563
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6984390001889551
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4747160000988515
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5339239996828837
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4992119993403321
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.48390300071332604
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.46688200018252246
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4774410008394625
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.46511899927281775
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.493591000122251
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.46840499999234453
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5164240010344656
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4775609995704144
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.524188000781578
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 28.516798973083496,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.013153491001503426,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 1.439877998564043
+      },
+      "process_groups": {
+        "wrk": [
+          240964
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 3.76,
+      "wrk_rps": 11566.22,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.66608566871724,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.09356826273231,
+        "angie": 357.9216052822228,
+        "dockerd": 0.19838361002226063
+      },
+      "clock_step_max_abs_ms": 0.001563,
+      "sample_gap_max_ms": 51.273207
+    },
+    {
+      "name": "package-gzip-2",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:29.626457+00:00",
+      "end_utc": "2026-12-08T13:15:34.730148+00:00",
+      "elapsed_monotonic_s": 5.10368705899964,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.0836209985427558
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.0645950005709892
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.0566309993009781
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4232810006215004
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.4066499986947747
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.587274000281468
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6192830005602445
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.40150099994207267
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5056539994257037
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.38273700010904577
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3803509989666054
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3770259991142666
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3726070008269744
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3808629990089685
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3609259983932134
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3727980001713149
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3630699993664166
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.35482500061334576
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.6729519991495181
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.5583210004260764
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.3502969993860461
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 33.92221236228943,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.011698104999595671,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 0.7858410008338979
+      },
+      "process_groups": {
+        "wrk": [
+          241065
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.48,
+      "wrk_rps": 19229.51,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 89.77061213640161,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 18.65346968429399,
+        "angie": 335.40950114032455,
+        "dockerd": 0.3941124500297301
+      },
+      "clock_step_max_abs_ms": 0.001813,
+      "sample_gap_max_ms": 52.275248000000005
+    },
+    {
+      "name": "package-identity-2",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:35.075683+00:00",
+      "end_utc": "2026-12-08T13:15:40.177881+00:00",
+      "elapsed_monotonic_s": 5.102196387999356,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2811800004565157
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.23500399947806727
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2080649992421968
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.25091299903579056
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.21645000015269034
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.20206300177960657
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.18539200027589686
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.18280800031789113
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.19722400065802503
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2110700006596744
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.19812599930446595
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.20436699924175628
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.19395799972699024
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2163700009987224
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.1940990005095955
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.1952010006789351
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.1965629999176599
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.1952599996002391
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.2014720012084581
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.1814440001908224
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.20346500059531536
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735695.6936214,
+        "cache_age_s": 39.37746596336365,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.004875471000559628,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "7817f7a70920dbb49ffd1543",
+        "elapsed_ms": 0.5615270001726458
+      },
+      "process_groups": {
+        "wrk": [
+          241146
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.29,
+      "wrk_rps": 144446.68,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 87.9360674413306,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 15.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 109.50749185375484,
+        "angie": 230.9053744299237,
+        "dockerd": 0.39671209574791094
+      },
+      "clock_step_max_abs_ms": 0.001634,
+      "sample_gap_max_ms": 53.032515000000004
+    },
+    {
+      "name": "package-br-3",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:15:57.010551+00:00",
+      "end_utc": "2026-12-08T13:16:02.029812+00:00",
+      "elapsed_monotonic_s": 5.019251265001003,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 0.9332230001746211
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.6849109997565392
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.254712000649306
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.453107999826898
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.091692000249168
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.3404010007652687
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.164344999982859
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 3.466588999799569
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.017495000472991
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.726564000113285
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.4641679992782883
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.9760989998758305
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.1582439985650126
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.552111000113655
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.1584030000667553
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 3.6338270001579076
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.8585500001790933
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.655105999816442
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.182288000767585
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.8411090004519792
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.6548940002394374
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.4652410011185566
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.676080001037917
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.547156000015093
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.0757420006702887
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.8135069985873997
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 3.172766000716365
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 2.3962529994605575
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 1.8546230003266828
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "7817f7a70920dbb49ffd1543",
+            "elapsed_ms": 3.220033999241423
+          },
+          {
+            "status": 200,
+            "cache": "EXPIRED",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 39.23301299982995
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 2.395552000962198
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 1.6423420001956401
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 1.2405300003592856
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.7880950015533017
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6135330004326534
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 1.1748389988497365
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 1.179187000161619
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.9551130006002495
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6730829991283827
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6259849997150013
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5894669993722346
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5628990002151113
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5911410007684026
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6052869994164212
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5617359984171344
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6001780002407031
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5850899997312808
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.592653999774484
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5874649996258086
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5703919996449258
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.5810740003653336
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735756.4877908,
+        "cache_age_s": 0.5063469409942627,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 15.642082084999856,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "51592173cca35354e9306f98",
+        "elapsed_ms": 1.0495580008864636
+      },
+      "process_groups": {
+        "wrk": [
+          241574
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 4.4,
+      "wrk_rps": 10542.33,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 84.32653545336439,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 9.523809523809524,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 13.197166555080745,
+        "angie": 317.4889399240101,
+        "dockerd": 0.4006107548411202
+      },
+      "clock_step_max_abs_ms": 0.001453,
+      "sample_gap_max_ms": 51.250346
+    },
+    {
+      "name": "package-identity-3",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:02.315233+00:00",
+      "end_utc": "2026-12-08T13:16:07.417833+00:00",
+      "elapsed_monotonic_s": 5.102600844000335,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3835680017800769
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.23123699975258205
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2165890000469517
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.32188399927690625
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.1806740001484286
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2343619999010116
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2556809995439835
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.1846409995778231
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.1829880002333084
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.18282699966221116
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.20961600057489704
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.19231499936722685
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.18247799926029984
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.1808340002753539
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.17815899991546758
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2144659993064124
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.19471000086923596
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.18458100021234713
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.18166600057156757
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.17866100097307935
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2072119987133192
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735756.4877908,
+        "cache_age_s": 5.822842359542847,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.004968041999745765,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "51592173cca35354e9306f98",
+        "elapsed_ms": 0.5384240012062946
+      },
+      "process_groups": {
+        "wrk": [
+          241674
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.11,
+      "wrk_rps": 150864.41,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.54781699657187,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 5.2631578947368425,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 111.43197052402846,
+        "angie": 233.78220991499907,
+        "dockerd": 0.19745114658794843
+      },
+      "clock_step_max_abs_ms": 0.001713,
+      "sample_gap_max_ms": 51.283266
+    },
+    {
+      "name": "package-zstd-3",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:08.653105+00:00",
+      "end_utc": "2026-12-08T13:16:13.764807+00:00",
+      "elapsed_monotonic_s": 5.111697266000192,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.48935399900074117
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6150660010462161
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6204950004757848
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2834130009432556
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.25886900039040484
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3890769985446241
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2826210002240259
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2428880015941104
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2566839993960457
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.21863300025870558
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2375980002398137
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2430080003250623
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2641570008563576
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.46565000047849026
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.48081799832289107
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.2443609992042184
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.24539299920434132
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.26434800020069815
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.23809899903426412
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.38989899985608645
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.22171999989950564
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735756.4877908,
+        "cache_age_s": 12.158305883407593,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.0074753389999386854,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "51592173cca35354e9306f98",
+        "elapsed_ms": 0.8859450008458225
+      },
+      "process_groups": {
+        "wrk": [
+          241777
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.13,
+      "wrk_rps": 58345.19,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 91.60341974047029,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 41.4516638075455,
+        "angie": 319.0845220316859,
+        "dockerd": 0.19615131943364258
+      },
+      "clock_step_max_abs_ms": 0.008486,
+      "sample_gap_max_ms": 51.291751
+    },
+    {
+      "name": "package-gzip-3",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:14.371420+00:00",
+      "end_utc": "2026-12-08T13:16:19.473948+00:00",
+      "elapsed_monotonic_s": 5.1025255149997975,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 1.0783809993881732
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.982433999524801
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.9645699992688606
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.4154680009378353
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3948089997720672
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3789790007431293
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.391002000469598
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.6150549997983035
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.4022030007035937
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.4486380003072554
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.44874800005345605
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.428560999353067
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3685200008476386
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3607260005082935
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3514279997034464
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.39676199958194047
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.4071319999638945
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.4007200004707556
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3612569998949766
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.34997600050701294
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "51592173cca35354e9306f98",
+            "elapsed_ms": 0.3946690012526233
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/6/2c/1cd3bddfffb5d5ec4c815743c619e2c6",
+        "cache_file_mtime_epoch": 1796735756.4877908,
+        "cache_age_s": 17.87386441230774,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.010834600001544459,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "51592173cca35354e9306f98",
+        "elapsed_ms": 1.3488509994203923
+      },
+      "process_groups": {
+        "wrk": [
+          241837
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.51,
+      "wrk_rps": 18561.46,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.02112098427888,
+      "cpu_steal_max_pct": 4.545454545454546,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 21.024676482245027,
+        "angie": 324.891089850867,
+        "dockerd": 0.39525196313267313
+      },
+      "clock_step_max_abs_ms": 0.001813,
+      "sample_gap_max_ms": 52.624853
+    },
+    {
+      "name": "docker-identity-1",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:20.426101+00:00",
+      "end_utc": "2026-12-08T13:16:25.528870+00:00",
+      "elapsed_monotonic_s": 5.102761561000079,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "MISS",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 17.984779999096645
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 2.0256290008546785
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7796079989930149
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4197750004095724
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.41313299880130216
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.38368900095520075
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3711750014190329
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.46192199988581706
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3789889997278806
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3697119991556974
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3710849996423349
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.36986299892305396
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4174309997324599
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3323239998280769
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3524409985402599
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.32625199855829123
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.36731799991684966
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3837080002995208
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.408543999583344
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3992469992226688
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3592630000639474
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3788679987337673
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 1.4174485206604004,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.5943786499992711,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 1.0926470004051225
+      },
+      "process_groups": {
+        "wrk": [
+          242005
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.33,
+      "wrk_rps": 38845.28,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 89.40816591389347,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 46.9291711417653,
+        "angie": 146.1503867243693,
+        "dockerd": 35.444116354364375
+      },
+      "clock_step_max_abs_ms": 0.009137,
+      "sample_gap_max_ms": 51.438753
+    },
+    {
+      "name": "docker-gzip-1",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:26.503583+00:00",
+      "end_utc": "2026-12-08T13:16:31.605939+00:00",
+      "elapsed_monotonic_s": 5.102355791999798,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.126010000007227
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.0301719994458836
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6538079996971646
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6827400011388818
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6020209984853864
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5659449998347554
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5697420001524733
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6162079989735503
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6057589998818003
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5743309993704315
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6258450011955574
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6130010006017983
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5688900000677677
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5649320009979419
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5524190000869567
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5686100012098905
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.554943999304669
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5733389989472926
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5884860001970083
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5586110000876943
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5885860009584576
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 7.490740537643433,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.04549793700061855,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 1.4810639986535534
+      },
+      "process_groups": {
+        "wrk": [
+          242128
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.87,
+      "wrk_rps": 13368.5,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 94.57102175729179,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.2631578947368425,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 16.06671804641558,
+        "angie": 274.51708560593556,
+        "dockerd": 25.982666364306006
+      },
+      "clock_step_max_abs_ms": 0.008235,
+      "sample_gap_max_ms": 50.799814
+    },
+    {
+      "name": "docker-br-1",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:32.120717+00:00",
+      "end_utc": "2026-12-08T13:16:37.223954+00:00",
+      "elapsed_monotonic_s": 5.103233092000664,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.059786998666823
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.3891340004192898
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.2515109992818907
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.973778000115999
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.9287949997087708
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.9954280012607342
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.0041629993793322
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.8190730004571378
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.8273069997812854
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7535600016126409
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6986399985180469
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7100820002960972
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7367899997916538
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7306890001927968
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.0925970000243979
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.776153998231166
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.729306000721408
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7679379996261559
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6798259983042954
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7532199997513089
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7621469994774088
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 13.102686166763306,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.05086077700070746,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 1.7327090008620871
+      },
+      "process_groups": {
+        "wrk": [
+          242382
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 5.07,
+      "wrk_rps": 8218.51,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 91.1202589807853,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.680656170502441,
+        "angie": 290.0144349019469,
+        "dockerd": 18.22684243165368
+      },
+      "clock_step_max_abs_ms": 0.001253,
+      "sample_gap_max_ms": 51.308352
+    },
+    {
+      "name": "docker-zstd-1",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:37.624376+00:00",
+      "end_utc": "2026-12-08T13:16:42.726832+00:00",
+      "elapsed_monotonic_s": 5.102456007000001,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6769290012016427
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.2084800000593532
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.48977299957186915
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5374920001486316
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.3707940013555344
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.41798100028245244
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.484783999127103
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4429079999681562
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.45309599954634905
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5699930006812792
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5965809996268945
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4432990008353954
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.48868300109461416
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.47535700105072465
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4835519994230708
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4260559999238467
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4695570005424088
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4914479995932197
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.45091199899616186
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4706090003310237
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4251440004736651
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 18.613550186157227,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.04274132800128427,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 2.5641640004323563
+      },
+      "process_groups": {
+        "wrk": [
+          242481
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.9,
+      "wrk_rps": 25280.21,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.04412926255033,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 4.761904761904762,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 27.32941432198777,
+        "angie": 215.906798662307,
+        "dockerd": 34.86151586719422
+      },
+      "clock_step_max_abs_ms": 0.001002,
+      "sample_gap_max_ms": 51.369124
+    },
+    {
+      "name": "docker-zstd-2",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:43.454589+00:00",
+      "end_utc": "2026-12-08T13:16:48.556743+00:00",
+      "elapsed_monotonic_s": 5.10215449000134,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.764561000323738
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.061590000972501
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.8990900005301228
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7231560011859983
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5378129990276648
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7410180005535949
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.633620000371593
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5483519998961128
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.540126000487362
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5266829994070577
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5708639982913155
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5343960001482628
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5174159996386152
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.48198900003626477
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4823299987037899
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5632190004689619
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4645370008802274
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5352980006136931
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.429532999987714
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.44910900032846257
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5408990000432823
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 24.44213628768921,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.04769889899944246,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 2.111567000611103
+      },
+      "process_groups": {
+        "wrk": [
+          242618
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.87,
+      "wrk_rps": 25581.34,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.33047770942508,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 28.125825846639405,
+        "angie": 217.73772960575909,
+        "dockerd": 35.06774277226387
+      },
+      "clock_step_max_abs_ms": 0.001052,
+      "sample_gap_max_ms": 51.03055
+    },
+    {
+      "name": "docker-br-2",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:49.284456+00:00",
+      "end_utc": "2026-12-08T13:16:54.386650+00:00",
+      "elapsed_monotonic_s": 5.102191859999948,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.2142519990447909
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.4274340010160813
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7684789998165797
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.8274880001408746
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.835291999464971
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.8392390009248629
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7353180008067284
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7582200014439877
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.722273000064888
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6991509999352274
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7100300008460181
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6655279994447483
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6972070004849229
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7212210002762731
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.9723849998408696
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.9179749995382736
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7519980008510174
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.717815999450977
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.7161810008255998
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6831899991084356
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.666930998704629
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 30.267889738082886,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.049867984000229626,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 1.7002490003505955
+      },
+      "process_groups": {
+        "wrk": [
+          242753
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 4.53,
+      "wrk_rps": 8854.09,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.97985114300904,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.475674006583658,
+        "angie": 301.2107462441483,
+        "dockerd": 18.410128935958646
+      },
+      "clock_step_max_abs_ms": 0.001262,
+      "sample_gap_max_ms": 51.618995
+    },
+    {
+      "name": "docker-gzip-2",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:16:54.801813+00:00",
+      "end_utc": "2026-12-08T13:16:59.903793+00:00",
+      "elapsed_monotonic_s": 5.101973946999351,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6797339992772322
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.9953669996320968
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6155360006232513
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6549689987878082
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6520730003103381
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5879950003873091
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6087530000513652
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6041750002623303
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5960709986538859
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6760180003766436
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5469190000439994
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5601550001301803
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.0119090002262965
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6031639986758819
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6283790007728385
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.560263999432209
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5764040015492355
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6744849997630809
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5364400003600167
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.5929849994572578
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.6783310000173515
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735779.0,
+        "cache_age_s": 35.78821396827698,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.045999603000382194,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "ba6776dd523b79dc748e9411",
+        "elapsed_ms": 1.5204270002868725
+      },
+      "process_groups": {
+        "wrk": [
+          242874
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 3.16,
+      "wrk_rps": 13557.01,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 94.97225126095094,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 15.853885721752487,
+        "angie": 277.7229726906939,
+        "dockerd": 26.363277194480908
+      },
+      "clock_step_max_abs_ms": 0.001393,
+      "sample_gap_max_ms": 51.086604
+    },
+    {
+      "name": "docker-identity-2",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:17:20.697993+00:00",
+      "end_utc": "2026-12-08T13:17:25.799647+00:00",
+      "elapsed_monotonic_s": 5.101647524001237,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 0.4431180004758062
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5592279996781144
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.811775000533089
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.759407999998075
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5805869988980703
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.4219339991541347
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.8620470000314526
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.766421000866103
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.784093001333531
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.304858998992131
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.6898289995879168
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.661375999901793
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 2.339376998861553
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.7755079989001388
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.483328000176698
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 2.009419999012607
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.613066999198054
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.936693999596173
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5257270006259205
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5655509996577166
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.6111029999592574
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.6072460002760636
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.243736000105855
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.6990659987641266
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.8072660004690988
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5905060008662986
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.806644000680535
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.864703001047019
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.7469249996793224
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.0723999985202681
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.7977280003833584
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5055699986987747
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.7449709994252771
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.3643980000779266
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5201759997580666
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.8250890007038834
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "ba6776dd523b79dc748e9411",
+            "elapsed_ms": 1.5212679991236655
+          },
+          {
+            "status": 200,
+            "cache": "EXPIRED",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 19.450073999905726
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.5233320009429008
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.9405970013176557
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6489879997388925
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4034949997731019
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4157269995630486
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.34894400050689
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3928059995814692
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.40085999899019953
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.44682499901682604
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.41893399975379
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.40787299985822756
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4413550013850909
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.34713100103545
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3661860009742668
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.35597799978859257
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3510770002321806
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3783669999393169
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3641620005510049
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4334400000516325
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3066059998673154
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3541130008670734
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735840.0,
+        "cache_age_s": 0.6888928413391113,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 20.3387319759986,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "b5fd802be388a71dce42dc5d",
+        "elapsed_ms": 1.2162160001025768
+      },
+      "process_groups": {
+        "wrk": [
+          244391
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.5,
+      "wrk_rps": 37093.01,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 85.82504679702822,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 44.74673121129403,
+        "angie": 137.42134074210125,
+        "dockerd": 36.435638867808954
+      },
+      "clock_step_max_abs_ms": 0.001283,
+      "sample_gap_max_ms": 51.420419
+    },
+    {
+      "name": "docker-br-3",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:17:26.749417+00:00",
+      "end_utc": "2026-12-08T13:17:31.852047+00:00",
+      "elapsed_monotonic_s": 5.1026231849991746,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.0662179993232712
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.4583720003429335
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.3690979994862573
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7135479991120519
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7985039992490783
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.9047809999174206
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.8315449995279778
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.9068639992619865
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7987139997567283
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.9574670002621133
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7001320009294432
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7464469999831636
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7526589997723931
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.8178900006896583
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7809510007064091
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7500240008084802
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7926029993541306
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7782459997542901
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7491120013582986
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.20803000027081
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7338350005738903
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735840.0,
+        "cache_age_s": 6.7311930656433105,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.050517933999799425,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "b5fd802be388a71dce42dc5d",
+        "elapsed_ms": 1.8091000001732027
+      },
+      "process_groups": {
+        "wrk": [
+          244512
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 5.05,
+      "wrk_rps": 7858.81,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 86.46709481795631,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.295440389992914,
+        "angie": 270.1237003905907,
+        "dockerd": 18.6350761436026
+      },
+      "clock_step_max_abs_ms": 0.001283,
+      "sample_gap_max_ms": 50.964829
+    },
+    {
+      "name": "docker-identity-3",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:17:32.242953+00:00",
+      "end_utc": "2026-12-08T13:17:37.245776+00:00",
+      "elapsed_monotonic_s": 5.002818112001478,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4761600011988776
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7505949997721473
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3981750014645513
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4198949991405243
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4173799989075633
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3956000000471249
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4061599993292475
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3536830008670222
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3670679998322157
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3690410012495704
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.36701799945149105
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4135729996050941
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3914720000466332
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.35035699875152204
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3726979994098656
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3767460002563894
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.37950099977024365
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.37692600017180666
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3933970001526177
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.3677690001495648
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.32096199902298395
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735840.0,
+        "cache_age_s": 12.23437762260437,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.03908189399953699,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "b5fd802be388a71dce42dc5d",
+        "elapsed_ms": 1.3609919988084584
+      },
+      "process_groups": {
+        "wrk": [
+          244632
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.51,
+      "wrk_rps": 37708.82,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 85.58649365419441,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 4.761904761904762,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 45.67050428199739,
+        "angie": 135.57772901481005,
+        "dockerd": 36.77310865529997
+      },
+      "clock_step_max_abs_ms": 0.001623,
+      "sample_gap_max_ms": 51.737384
+    },
+    {
+      "name": "docker-zstd-3",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:17:38.173154+00:00",
+      "end_utc": "2026-12-08T13:17:43.275874+00:00",
+      "elapsed_monotonic_s": 5.102717990001111,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6141730009403545
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.8916560000216123
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5683290000888519
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5268920012895251
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6885099992359756
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6068099992262432
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.8172779998858459
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5223850002948893
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5807110010209726
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.46237400056270417
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4238619985699188
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4521850005403394
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.44521199924929533
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.39132299934863113
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.43829899914271664
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4103579994989559
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.40753200119070243
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.37034299930382986
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.37857900133531075
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.4378590001579141
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.41313299880130216
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735840.0,
+        "cache_age_s": 18.162303924560547,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.04247518699958164,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "b5fd802be388a71dce42dc5d",
+        "elapsed_ms": 1.2385669997456716
+      },
+      "process_groups": {
+        "wrk": [
+          244765
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.21,
+      "wrk_rps": 25111.66,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 92.12405791662758,
+      "cpu_steal_max_pct": 5.2631578947368425,
+      "cpu_iowait_max_pct": 4.545454545454546,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 27.311199399481644,
+        "angie": 213.38875679496945,
+        "dockerd": 33.84980266316551
+      },
+      "clock_step_max_abs_ms": 0.001093,
+      "sample_gap_max_ms": 51.462436
+    },
+    {
+      "name": "docker-gzip-3",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:17:43.990454+00:00",
+      "end_utc": "2026-12-08T13:17:49.092741+00:00",
+      "elapsed_monotonic_s": 5.102281895999113,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6966260007175151
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 1.1033070004486945
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.9599919994798256
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6758569998055464
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6961349990888266
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7063239991111914
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7021460005489644
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6309750006039394
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6158270007290412
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6222079991857754
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6378580001182854
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5609259987977566
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5944870008534053
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6469649997598026
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.5634600001940271
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.8504409997840412
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.664506000248366
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.7560049998573959
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6620829990424681
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6190719996084226
+          },
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b5fd802be388a71dce42dc5d",
+            "elapsed_ms": 0.6009489989082795
+          }
+        ],
+        "cache_path": "/var/cache/otus-hw05/8/55/7476741d7f52ba66d3ad8f1eef07b558",
+        "cache_file_mtime_epoch": 1796735840.0,
+        "cache_age_s": 23.97587275505066,
+        "ttl_s": 60,
+        "minimum_ttl_margin_s": 20,
+        "setup_elapsed_s": 0.0455463559992495,
+        "method": "no unlink; natural refresh if needed; file exists, age<40s, 20 stable HIT probes"
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "b5fd802be388a71dce42dc5d",
+        "elapsed_ms": 1.2780500001099426
+      },
+      "process_groups": {
+        "wrk": [
+          244884
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 3.32,
+      "wrk_rps": 13432.52,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 94.56202024669517,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 16.05756256377161,
+        "angie": 275.6346508068782,
+        "dockerd": 25.77846657126227
+      },
+      "clock_step_max_abs_ms": 0.001954,
+      "sample_gap_max_ms": 51.693303
+    }
+  ],
+  "finished_utc": "2026-12-08T13:17:49.550646+00:00",
+  "metadata_note": "Preparation description clarified after review; raw observations, commands, times and counters unchanged."
+}

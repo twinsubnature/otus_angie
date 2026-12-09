@@ -1,0 +1,452 @@
+{
+  "cache": {
+    "package": {
+      "before": {
+        "median_rps": 297.15,
+        "median_p99_ms": 75.46,
+        "runs": [
+          {
+            "file": "cache-package-before-1.txt",
+            "rps": 296.68,
+            "p99_ms": 75.46,
+            "completed": 1513,
+            "seconds": 5.1
+          },
+          {
+            "file": "cache-package-before-2.txt",
+            "rps": 297.15,
+            "p99_ms": 76.94,
+            "completed": 1488,
+            "seconds": 5.01
+          },
+          {
+            "file": "cache-package-before-3.txt",
+            "rps": 298.84,
+            "p99_ms": 70.71,
+            "completed": 1496,
+            "seconds": 5.01
+          }
+        ]
+      },
+      "after": {
+        "median_rps": 150333.12,
+        "median_p99_ms": 1.17,
+        "runs": [
+          {
+            "file": "cache-package-after-1.txt",
+            "rps": 146728.55,
+            "p99_ms": 1.17,
+            "completed": 748336,
+            "seconds": 5.1
+          },
+          {
+            "file": "cache-package-after-2.txt",
+            "rps": 150333.12,
+            "p99_ms": 1.18,
+            "completed": 766629,
+            "seconds": 5.1
+          },
+          {
+            "file": "cache-package-after-3.txt",
+            "rps": 150342.03,
+            "p99_ms": 1.01,
+            "completed": 751785,
+            "seconds": 5.0
+          }
+        ]
+      }
+    },
+    "docker": {
+      "before": {
+        "median_rps": 266.85,
+        "median_p99_ms": 85.56,
+        "runs": [
+          {
+            "file": "cache-docker-before-1.txt",
+            "rps": 266.85,
+            "p99_ms": 86.35,
+            "completed": 1336,
+            "seconds": 5.01
+          },
+          {
+            "file": "cache-docker-before-2.txt",
+            "rps": 266.13,
+            "p99_ms": 85.56,
+            "completed": 1332,
+            "seconds": 5.0
+          },
+          {
+            "file": "cache-docker-before-3.txt",
+            "rps": 277.34,
+            "p99_ms": 78.31,
+            "completed": 1388,
+            "seconds": 5.0
+          }
+        ]
+      },
+      "after": {
+        "median_rps": 37956.09,
+        "median_p99_ms": 1.53,
+        "runs": [
+          {
+            "file": "cache-docker-after-1.txt",
+            "rps": 37956.09,
+            "p99_ms": 1.53,
+            "completed": 189804,
+            "seconds": 5.0
+          },
+          {
+            "file": "cache-docker-after-2.txt",
+            "rps": 38753.26,
+            "p99_ms": 1.37,
+            "completed": 197633,
+            "seconds": 5.1
+          },
+          {
+            "file": "cache-docker-after-3.txt",
+            "rps": 36950.59,
+            "p99_ms": 1.59,
+            "completed": 188432,
+            "seconds": 5.1
+          }
+        ]
+      }
+    }
+  },
+  "compression": {
+    "package": {
+      "identity": {
+        "median_rps": 127284.88,
+        "median_p99_ms": 435.3,
+        "runs": [
+          {
+            "file": "compression-package-identity-1.txt",
+            "rps": 149957.52,
+            "p99_ms": 1.12,
+            "completed": 749923,
+            "seconds": 5.0
+          },
+          {
+            "file": "compression-package-identity-2.txt",
+            "rps": 122311.33,
+            "p99_ms": 435.75,
+            "completed": 623755,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-identity-3.txt",
+            "rps": 127284.88,
+            "p99_ms": 435.3,
+            "completed": 649159,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "gzip": {
+        "median_rps": 19349.8,
+        "median_p99_ms": 436.06,
+        "runs": [
+          {
+            "file": "compression-package-gzip-1.txt",
+            "rps": 17532.19,
+            "p99_ms": 436.06,
+            "completed": 89409,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-gzip-2.txt",
+            "rps": 19780.02,
+            "p99_ms": 2.04,
+            "completed": 100880,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-gzip-3.txt",
+            "rps": 19349.8,
+            "p99_ms": 439.86,
+            "completed": 98685,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "br": {
+        "median_rps": 10883.23,
+        "median_p99_ms": 3.87,
+        "runs": [
+          {
+            "file": "compression-package-br-1.txt",
+            "rps": 10144.68,
+            "p99_ms": 3.86,
+            "completed": 51732,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-br-2.txt",
+            "rps": 10883.23,
+            "p99_ms": 444.31,
+            "completed": 54419,
+            "seconds": 5.0
+          },
+          {
+            "file": "compression-package-br-3.txt",
+            "rps": 11672.51,
+            "p99_ms": 3.87,
+            "completed": 59527,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "zstd": {
+        "median_rps": 58457.46,
+        "median_p99_ms": 0.93,
+        "runs": [
+          {
+            "file": "compression-package-zstd-1.txt",
+            "rps": 55733.8,
+            "p99_ms": 438.43,
+            "completed": 284238,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-zstd-2.txt",
+            "rps": 58457.46,
+            "p99_ms": 0.93,
+            "completed": 298132,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-package-zstd-3.txt",
+            "rps": 60889.84,
+            "p99_ms": 0.91,
+            "completed": 310507,
+            "seconds": 5.1
+          }
+        ]
+      }
+    },
+    "docker": {
+      "identity": {
+        "median_rps": 36803.37,
+        "median_p99_ms": 1.6,
+        "runs": [
+          {
+            "file": "compression-docker-identity-1.txt",
+            "rps": 35455.15,
+            "p99_ms": 438.48,
+            "completed": 180815,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-identity-2.txt",
+            "rps": 37995.2,
+            "p99_ms": 1.53,
+            "completed": 193771,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-identity-3.txt",
+            "rps": 36803.37,
+            "p99_ms": 1.6,
+            "completed": 187675,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "gzip": {
+        "median_rps": 13050.23,
+        "median_p99_ms": 3.12,
+        "runs": [
+          {
+            "file": "compression-docker-gzip-1.txt",
+            "rps": 13562.26,
+            "p99_ms": 2.75,
+            "completed": 69158,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-gzip-2.txt",
+            "rps": 12178.35,
+            "p99_ms": 443.12,
+            "completed": 60894,
+            "seconds": 5.0
+          },
+          {
+            "file": "compression-docker-gzip-3.txt",
+            "rps": 13050.23,
+            "p99_ms": 3.12,
+            "completed": 66553,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "br": {
+        "median_rps": 8058.73,
+        "median_p99_ms": 439.72,
+        "runs": [
+          {
+            "file": "compression-docker-br-1.txt",
+            "rps": 7681.68,
+            "p99_ms": 439.72,
+            "completed": 39175,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-br-2.txt",
+            "rps": 8323.02,
+            "p99_ms": 4.64,
+            "completed": 42447,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-br-3.txt",
+            "rps": 8058.73,
+            "p99_ms": 444.92,
+            "completed": 40302,
+            "seconds": 5.0
+          }
+        ]
+      },
+      "zstd": {
+        "median_rps": 23187.34,
+        "median_p99_ms": 438.91,
+        "runs": [
+          {
+            "file": "compression-docker-zstd-1.txt",
+            "rps": 25053.07,
+            "p99_ms": 2.06,
+            "completed": 127767,
+            "seconds": 5.1
+          },
+          {
+            "file": "compression-docker-zstd-2.txt",
+            "rps": 23187.34,
+            "p99_ms": 439.65,
+            "completed": 115949,
+            "seconds": 5.0
+          },
+          {
+            "file": "compression-docker-zstd-3.txt",
+            "rps": 23139.65,
+            "p99_ms": 438.91,
+            "completed": 118004,
+            "seconds": 5.1
+          }
+        ]
+      }
+    }
+  },
+  "tuning": {
+    "package": {
+      "initial": {
+        "median_rps": 293727.37,
+        "median_p99_ms": 1.79,
+        "runs": [
+          {
+            "file": "tuning-package-initial-1.txt",
+            "rps": 297596.03,
+            "p99_ms": 1.79,
+            "completed": 1488603,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-package-initial-2.txt",
+            "rps": 293612.03,
+            "p99_ms": 1.67,
+            "completed": 1468596,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-package-initial-3.txt",
+            "rps": 293727.37,
+            "p99_ms": 1.88,
+            "completed": 1469501,
+            "seconds": 5.0
+          }
+        ]
+      },
+      "current": {
+        "median_rps": 434669.77,
+        "median_p99_ms": 2.29,
+        "runs": [
+          {
+            "file": "tuning-package-current-1.txt",
+            "rps": 438454.46,
+            "p99_ms": 2.33,
+            "completed": 2192702,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-package-current-2.txt",
+            "rps": 434669.77,
+            "p99_ms": 2.03,
+            "completed": 2173990,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-package-current-3.txt",
+            "rps": 421765.44,
+            "p99_ms": 2.29,
+            "completed": 2109839,
+            "seconds": 5.0
+          }
+        ]
+      }
+    },
+    "docker": {
+      "initial": {
+        "median_rps": 83042.71,
+        "median_p99_ms": 6.0,
+        "runs": [
+          {
+            "file": "tuning-docker-initial-1.txt",
+            "rps": 84293.59,
+            "p99_ms": 6.36,
+            "completed": 421522,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-docker-initial-2.txt",
+            "rps": 83042.71,
+            "p99_ms": 5.88,
+            "completed": 415317,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-docker-initial-3.txt",
+            "rps": 82508.06,
+            "p99_ms": 6.0,
+            "completed": 420776,
+            "seconds": 5.1
+          }
+        ]
+      },
+      "current": {
+        "median_rps": 95215.25,
+        "median_p99_ms": 5.44,
+        "runs": [
+          {
+            "file": "tuning-docker-current-1.txt",
+            "rps": 93240.17,
+            "p99_ms": 5.25,
+            "completed": 475574,
+            "seconds": 5.1
+          },
+          {
+            "file": "tuning-docker-current-2.txt",
+            "rps": 95215.25,
+            "p99_ms": 5.74,
+            "completed": 476125,
+            "seconds": 5.0
+          },
+          {
+            "file": "tuning-docker-current-3.txt",
+            "rps": 97943.17,
+            "p99_ms": 5.44,
+            "completed": 489790,
+            "seconds": 5.0
+          }
+        ]
+      }
+    }
+  }
+}

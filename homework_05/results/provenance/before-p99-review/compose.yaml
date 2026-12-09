@@ -1,0 +1,56 @@
+name: otus-angie-homework-05
+services:
+  db:
+    image: mariadb:11.4@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476
+    env_file: .env
+    environment:
+      MARIADB_DATABASE: ${WP_DB_NAME}
+      MARIADB_USER: ${WP_DB_USER}
+      MARIADB_PASSWORD: ${WP_DB_PASSWORD}
+    volumes:
+      - db:/var/lib/mysql
+    healthcheck:
+      test: [CMD, healthcheck.sh, --connect, --innodb_initialized]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    restart: unless-stopped
+  wordpress:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.wordpress
+    env_file: .env
+    environment:
+      WP_DB_HOST: db
+      WP_URL: http://${LAB_HOST}:8085
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, php, -r, "exit(@fsockopen('127.0.0.1',9000) ? 0 : 1);"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    restart: unless-stopped
+  angie:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.angie
+    ports:
+      - "8085:8085"
+      - "127.0.0.1:18085:18085"
+    ulimits:
+      nofile:
+        soft: 16384
+        hard: 16384
+    healthcheck:
+      test: [CMD, curl, -fsS, --max-time, "2", -o, /dev/null, "http://127.0.0.1:8085/assets/style.v2.css"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    depends_on:
+      wordpress:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  db:

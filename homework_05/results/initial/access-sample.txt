@@ -1,0 +1,7 @@
+2026-12-08T09:57:13+00:00 port=8084 "GET /performance/ HTTP/1.1" status=200 bytes=24279 rt=0.246 cache=EXPIRED urt=0.246
+2026-12-08T09:57:13+00:00 port=18084 "GET /performance/ HTTP/1.1" status=200 bytes=24295 rt=0.017 cache=BYPASS urt=0.017
+2026-12-08T09:57:13+00:00 port=8084 "GET /performance/ HTTP/1.1" status=200 bytes=24272 rt=0.000 cache=HIT urt=-
+angie-1  | 2026-12-08T09:55:39+00:00 port=8085 "GET /performance/ HTTP/1.1" status=200 bytes=24279 rt=0.248 cache=MISS urt=0.248
+angie-1  | 2026-12-08T09:57:13+00:00 port=8085 "GET /performance/ HTTP/1.1" status=200 bytes=24279 rt=0.015 cache=EXPIRED urt=0.015
+angie-1  | 2026-12-08T09:57:13+00:00 port=18085 "GET /performance/ HTTP/1.1" status=200 bytes=24295 rt=0.019 cache=BYPASS urt=0.019
+angie-1  | 2026-12-08T09:57:13+00:00 port=8085 "GET /performance/ HTTP/1.1" status=200 bytes=24272 rt=0.000 cache=HIT urt=-

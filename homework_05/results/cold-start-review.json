@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-08T13:24:03.465155+00:00",
+  "parameters": {
+    "repeats_per_variant": 1,
+    "requests": 2,
+    "cache": "stop/clear/start package; recreate only Docker frontend; DB/PHP not stopped",
+    "compression": "identity"
+  },
+  "responses": [
+    {
+      "variant": "package",
+      "status": 200,
+      "cache": "MISS",
+      "encoding": "identity",
+      "bytes": 24921,
+      "origin": "9da437103315853093b0e660"
+    },
+    {
+      "variant": "package",
+      "status": 200,
+      "cache": "HIT",
+      "encoding": "identity",
+      "bytes": 24921,
+      "origin": "9da437103315853093b0e660"
+    },
+    {
+      "variant": "docker",
+      "status": 200,
+      "cache": "MISS",
+      "encoding": "identity",
+      "bytes": 24921,
+      "origin": "6ad089338eaf72ece014c691"
+    },
+    {
+      "variant": "docker",
+      "status": 200,
+      "cache": "HIT",
+      "encoding": "identity",
+      "bytes": 24921,
+      "origin": "6ad089338eaf72ece014c691"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "path": "/var/log/otus-hw05/access.log",
+  "inode": 3441138,
+  "offset_start": 3121546863,
+  "offset_end": 3150664959,
+  "slice_sha256": "b4212cbc13e9f0dc230e9a413937e59aa39c4809b82ac2f8f874e4fb119b4447",
+  "json_partial_lines": 0,
+  "requests": 259983,
+  "status_counts": {
+    "200": 259983
+  },
+  "cache_counts": {
+    "HIT": 259983
+  },
+  "rt_histogram_ms": {
+    "0": 259983
+  },
+  "rt_p99_ms": 0,
+  "rt_max_ms": 0,
+  "rt_over_100ms": 0,
+  "per_second": {
+    "2026-12-08T13:15:12+00:00": {
+      "requests": 2539,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:13+00:00": {
+      "requests": 51460,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:14+00:00": {
+      "requests": 58727,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:15+00:00": {
+      "requests": 43108,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:16+00:00": {
+      "requests": 52321,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:17+00:00": {
+      "requests": 50939,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:15:18+00:00": {
+      "requests": 889,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    }
+  },
+  "slow_examples": []
+}

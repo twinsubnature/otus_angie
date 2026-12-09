@@ -1,0 +1,161 @@
+{
+  "variant": "package",
+  "compression": [
+    {
+      "path": "/performance/",
+      "identity": 24921,
+      "sha256": "43783b053ed001f739b062349c09bf61ebe9332f0d7662f2a9370095f0beb77c",
+      "gzip": 6667,
+      "br": 6169,
+      "zstd": 7190
+    },
+    {
+      "path": "/assets/style.v2.css",
+      "identity": 1417,
+      "sha256": "8474ee8466c56be1f17083dac6512e2539a25404d4a28657e8e9773fa6c83358",
+      "gzip": 635,
+      "br": 561,
+      "zstd": 671
+    },
+    {
+      "path": "/wp-includes/css/dashicons.min.css",
+      "identity": 59004,
+      "sha256": "26a7e7b9d4bb9948771c126085b99fba6546af4399e6263e8a69a3e33f6271cb",
+      "gzip": 35745,
+      "br": 35101,
+      "zstd": 35585
+    }
+  ],
+  "negotiation": [
+    {
+      "accept_encoding": null,
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "deflate",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "identity",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "gzip;q=0",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "br;q=0",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "zstd;q=0",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "br;q=0, zstd;q=0, gzip",
+      "content_encoding": "gzip"
+    },
+    {
+      "accept_encoding": "zstd;q=0, br",
+      "content_encoding": "br"
+    },
+    {
+      "accept_encoding": "br;q=0, zstd",
+      "content_encoding": "zstd"
+    },
+    {
+      "accept_encoding": "gzip;q=0, br;q=0.5, zstd;q=0",
+      "content_encoding": "br"
+    },
+    {
+      "accept_encoding": "br;q=0.000, zstd;q=0.0, gzip;q=0",
+      "content_encoding": null
+    },
+    {
+      "accept_encoding": "br, gzip, zstd",
+      "content_encoding": "zstd"
+    }
+  ],
+  "images": [
+    {
+      "path": "/images/320/scene.v1.jpg",
+      "size": [
+        320,
+        200
+      ],
+      "bytes": 13460
+    },
+    {
+      "path": "/images/640/scene.v1.jpg",
+      "size": [
+        640,
+        400
+      ],
+      "bytes": 35636
+    },
+    {
+      "path": "/images/960/scene.v1.jpg",
+      "size": [
+        960,
+        600
+      ],
+      "bytes": 60533
+    },
+    {
+      "path": "/images/1280/scene.v1.jpg",
+      "size": [
+        1280,
+        800
+      ],
+      "bytes": 85550
+    }
+  ],
+  "errors": [
+    {
+      "path": "/images/0/scene.v1.jpg",
+      "status": 404
+    },
+    {
+      "path": "/images/999999/scene.v1.jpg",
+      "status": 404
+    },
+    {
+      "path": "/images/abc/scene.v1.jpg",
+      "status": 404
+    },
+    {
+      "path": "/images/320/missing.jpg",
+      "status": 404
+    },
+    {
+      "path": "/image-test/not-image",
+      "status": 415
+    },
+    {
+      "path": "/image-test/too-small-buffer",
+      "status": 415
+    }
+  ],
+  "css_v2_validators": {
+    "cache_control": "public, max-age=31536000, immutable",
+    "etag_304": true,
+    "modified_since_304": true
+  },
+  "source_image": {
+    "size": [
+      1600,
+      1000
+    ],
+    "bytes": 161846
+  },
+  "privacy": {
+    "real_wordpress_login": true,
+    "private_requests_bypass": true,
+    "private_executions": 2,
+    "anonymous_cache_unchanged": true
+  }
+}

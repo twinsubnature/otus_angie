@@ -1,0 +1,7 @@
+cache package before=297.15 RPS, p99=75.460 ms, after=150333.12 RPS, p99=1.170 ms
+cache docker before=266.85 RPS, p99=85.560 ms, after=37956.09 RPS, p99=1.530 ms
+compression package identity=127284.88 RPS, p99=435.300 ms, gzip=19349.80 RPS, p99=436.060 ms, br=10883.23 RPS, p99=3.870 ms, zstd=58457.46 RPS, p99=0.930 ms
+compression docker identity=36803.37 RPS, p99=1.600 ms, gzip=13050.23 RPS, p99=3.120 ms, br=8058.73 RPS, p99=439.720 ms, zstd=23187.34 RPS, p99=438.910 ms
+tuning package initial=293727.37 RPS, p99=1.790 ms, current=434669.77 RPS, p99=2.290 ms
+tuning docker initial=83042.71 RPS, p99=6.000 ms, current=95215.25 RPS, p99=5.440 ms
+All 48 wrk reports passed request/error/duration validation.

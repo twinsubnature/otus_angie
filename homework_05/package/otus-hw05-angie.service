@@ -1,0 +1,16 @@
+[Unit]
+Description=OTUS 05 Angie - Оптимизация производительности веб-сервисов
+After=network.target otus-hw05-php.service
+Requires=otus-hw05-php.service
+[Service]
+Type=forking
+PIDFile=/run/otus-hw05-angie.pid
+ExecStartPre=/usr/sbin/angie -t -c /etc/otus-hw05/angie.conf
+ExecStart=/usr/sbin/angie -c /etc/otus-hw05/angie.conf
+ExecReload=/usr/sbin/angie -t -c /etc/otus-hw05/angie.conf
+ExecReload=/bin/kill -HUP $MAINPID
+ExecStop=/bin/kill -QUIT $MAINPID
+TimeoutStopSec=30
+LimitNOFILE=16384
+[Install]
+WantedBy=multi-user.target

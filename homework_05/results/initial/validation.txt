@@ -1,0 +1,15 @@
+angie: the configuration file /etc/angie/angie.conf syntax is ok
+angie: configuration file /etc/angie/angie.conf test is successful
+angie: the configuration file /etc/otus-hw05/angie.conf syntax is ok
+angie: configuration file /etc/otus-hw05/angie.conf test is successful
+angie: the configuration file /etc/angie/angie.conf syntax is ok
+angie: configuration file /etc/angie/angie.conf test is successful
+Compose config PASS
+active
+active
+active
+active
+NAME                                 IMAGE                                                                                  COMMAND                  SERVICE     CREATED              STATUS                        PORTS
+otus-angie-homework-05-angie-1       otus-angie-homework-05-angie                                                           "angie -g 'daemon of…"   angie       About a minute ago   Up About a minute             80/tcp, 0.0.0.0:8085->8085/tcp, [::]:8085->8085/tcp, 127.0.0.1:18085->18085/tcp
+otus-angie-homework-05-db-1          mariadb:11.4@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476   "docker-entrypoint.s…"   db          About a minute ago   Up About a minute (healthy)   3306/tcp
+otus-angie-homework-05-wordpress-1   otus-angie-homework-05-wordpress                                                       "docker-php-entrypoi…"   wordpress   About a minute ago   Up About a minute (healthy)   9000/tcp

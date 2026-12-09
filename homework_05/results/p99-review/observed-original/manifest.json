@@ -1,0 +1,1781 @@
+{
+  "started_utc": "2026-12-08T13:11:14.288958+00:00",
+  "parameters": {
+    "threads": 2,
+    "connections": 16,
+    "duration_s": 5,
+    "repeats": 3,
+    "modes": [
+      "identity",
+      "gzip",
+      "br",
+      "zstd"
+    ],
+    "variants": [
+      "package",
+      "docker"
+    ],
+    "cache": "file deletion and one preflight; actual cache transitions in each run",
+    "settle_ms": 0,
+    "telemetry_interval_s": 0.05,
+    "legacy_warm_probes": 1,
+    "stable_verification_probes": null
+  },
+  "wrk_version": "4.1.0-4build3",
+  "runs": [
+    {
+      "name": "package-identity-1",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:14.326553+00:00",
+      "end_utc": "2026-12-08T13:11:19.428810+00:00",
+      "elapsed_monotonic_s": 5.1022474609999335,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "MISS",
+            "encoding": null,
+            "origin": "b3cb6548e722af77ce156318",
+            "elapsed_ms": 31.85627399943769
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "b3cb6548e722af77ce156318",
+        "elapsed_ms": 0.5446049999591196
+      },
+      "process_groups": {
+        "wrk": [
+          236189
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.04,
+      "wrk_rps": 153141.5,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.26458660019033,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 10.526315789473685,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 110.85540914107924,
+        "angie": 233.4189760649814,
+        "dockerd": 0.19766037322626995
+      },
+      "clock_step_max_abs_ms": 0.01131,
+      "sample_gap_max_ms": 51.012797
+    },
+    {
+      "name": "package-gzip-1",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:20.706083+00:00",
+      "end_utc": "2026-12-08T13:11:25.810846+00:00",
+      "elapsed_monotonic_s": 5.104761792999852,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "b3cb6548e722af77ce156318",
+            "elapsed_ms": 0.5185570007597562
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "af9730650e7695096cf9b783",
+        "elapsed_ms": 1.3753389994235476
+      },
+      "process_groups": {
+        "wrk": [
+          236292
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 438.3,
+      "wrk_rps": 17228.89,
+      "server_p99_ms": 0,
+      "server_max_ms": 500,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 81.56269081795398,
+      "cpu_steal_max_pct": 4.545454545454546,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 20.426445342411217,
+        "angie": 301.0120233991145,
+        "dockerd": 0.1968717705646936
+      },
+      "clock_step_max_abs_ms": 0.002175,
+      "sample_gap_max_ms": 51.113012
+    },
+    {
+      "name": "package-br-1",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:26.136772+00:00",
+      "end_utc": "2026-12-08T13:11:31.139824+00:00",
+      "elapsed_monotonic_s": 5.0030505810009345,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "af9730650e7695096cf9b783",
+            "elapsed_ms": 1.4828179992036894
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "af9730650e7695096cf9b783",
+        "elapsed_ms": 1.0872579987335484
+      },
+      "process_groups": {
+        "wrk": [
+          236379
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 3.62,
+      "wrk_rps": 9447.95,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 77.9935770161334,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 15.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 13.34956112235863,
+        "angie": 293.156958913372,
+        "dockerd": 0.20274604309417832
+      },
+      "clock_step_max_abs_ms": 0.007274,
+      "sample_gap_max_ms": 51.029427000000005
+    },
+    {
+      "name": "package-zstd-1",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:31.408049+00:00",
+      "end_utc": "2026-12-08T13:11:36.413960+00:00",
+      "elapsed_monotonic_s": 5.005915158000789,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "af9730650e7695096cf9b783",
+            "elapsed_ms": 0.40867500138119794
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "2534409dbd919c033c19ea70",
+        "elapsed_ms": 0.867761998961214
+      },
+      "process_groups": {
+        "wrk": [
+          236457
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 435.59,
+      "wrk_rps": 47055.06,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 79.93011285170255,
+      "cpu_steal_max_pct": 5.2631578947368425,
+      "cpu_iowait_max_pct": 10.526315789473685,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 40.6436331414388,
+        "angie": 272.70429023123853,
+        "dockerd": 0.4047742524004742
+      },
+      "clock_step_max_abs_ms": 0.001653,
+      "sample_gap_max_ms": 51.622011
+    },
+    {
+      "name": "package-zstd-2",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:36.935242+00:00",
+      "end_utc": "2026-12-08T13:11:41.937910+00:00",
+      "elapsed_monotonic_s": 5.002680686000531,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "2534409dbd919c033c19ea70",
+            "elapsed_ms": 0.5527809989871457
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "2534409dbd919c033c19ea70",
+        "elapsed_ms": 0.9294260016758926
+      },
+      "process_groups": {
+        "wrk": [
+          236535
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.17,
+      "wrk_rps": 55720.09,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 90.43989457254763,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 42.842117889771636,
+        "angie": 312.12574387569293,
+        "dockerd": 0.19831116254661021
+      },
+      "clock_step_max_abs_ms": 0.006242,
+      "sample_gap_max_ms": 51.454903
+    },
+    {
+      "name": "package-br-2",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:42.522839+00:00",
+      "end_utc": "2026-12-08T13:11:47.627047+00:00",
+      "elapsed_monotonic_s": 5.104198514000018,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "2534409dbd919c033c19ea70",
+            "elapsed_ms": 1.33608700161858
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "8de564b2ef918efa5704b412",
+        "elapsed_ms": 1.9709579992195358
+      },
+      "process_groups": {
+        "wrk": [
+          236615
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 441.24,
+      "wrk_rps": 9868.38,
+      "server_p99_ms": 0,
+      "server_max_ms": 500,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 80.95170881749829,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 13.282411756589793,
+        "angie": 302.46215248532246,
+        "dockerd": 0.39454436249254454
+      },
+      "clock_step_max_abs_ms": 0.001282,
+      "sample_gap_max_ms": 52.629061
+    },
+    {
+      "name": "package-gzip-2",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:47.901532+00:00",
+      "end_utc": "2026-12-08T13:11:52.926707+00:00",
+      "elapsed_monotonic_s": 5.025169669999741,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "8de564b2ef918efa5704b412",
+            "elapsed_ms": 0.8532659994671121
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "8de564b2ef918efa5704b412",
+        "elapsed_ms": 0.776494000092498
+      },
+      "process_groups": {
+        "wrk": [
+          236717
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.9,
+      "wrk_rps": 21639.47,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.37890179995443,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 9.523809523809524,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 17.23185469495133,
+        "angie": 351.67789197163984,
+        "dockerd": 0.20073202432728413
+      },
+      "clock_step_max_abs_ms": 0.010839,
+      "sample_gap_max_ms": 52.183497
+    },
+    {
+      "name": "package-identity-2",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:53.279133+00:00",
+      "end_utc": "2026-12-08T13:11:58.384705+00:00",
+      "elapsed_monotonic_s": 5.105568521999885,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "8de564b2ef918efa5704b412",
+            "elapsed_ms": 0.3923840013158042
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "839dc0312245692e6f4a9df5",
+        "elapsed_ms": 0.7087090016284492
+      },
+      "process_groups": {
+        "wrk": [
+          236801
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 436.67,
+      "wrk_rps": 139179.89,
+      "server_p99_ms": 0,
+      "server_max_ms": 500,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 81.79249879875205,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 102.8613926825149,
+        "angie": 214.74424090510942,
+        "dockerd": 0.1962052876319661
+      },
+      "clock_step_max_abs_ms": 0.001503,
+      "sample_gap_max_ms": 51.107493
+    },
+    {
+      "name": "package-br-3",
+      "variant": "package",
+      "mode": "br",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:11:59.559984+00:00",
+      "end_utc": "2026-12-08T13:12:04.664878+00:00",
+      "elapsed_monotonic_s": 5.104906320000737,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "839dc0312245692e6f4a9df5",
+            "elapsed_ms": 0.8837309997034026
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "83de194bcfdb649432aa6ffd",
+        "elapsed_ms": 1.1005399992427556
+      },
+      "process_groups": {
+        "wrk": [
+          236906
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 442.46,
+      "wrk_rps": 10579.73,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 83.5073782942204,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.883514025841794,
+        "angie": 318.02195001467464,
+        "dockerd": 0.19805893921097795
+      },
+      "clock_step_max_abs_ms": 0.001674,
+      "sample_gap_max_ms": 51.356811
+    },
+    {
+      "name": "package-identity-3",
+      "variant": "package",
+      "mode": "identity",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:04.942248+00:00",
+      "end_utc": "2026-12-08T13:12:09.945197+00:00",
+      "elapsed_monotonic_s": 5.002952329999971,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "83de194bcfdb649432aa6ffd",
+            "elapsed_ms": 0.825053000880871
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "83de194bcfdb649432aa6ffd",
+        "elapsed_ms": 0.7390340015263064
+      },
+      "process_groups": {
+        "wrk": [
+          236972
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.09,
+      "wrk_rps": 134772.66,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.25693252922039,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 19.047619047619047,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 109.34679275062707,
+        "angie": 232.00012241659374,
+        "dockerd": 0.40496879958027304
+      },
+      "clock_step_max_abs_ms": 0.001773,
+      "sample_gap_max_ms": 52.167769
+    },
+    {
+      "name": "package-zstd-3",
+      "variant": "package",
+      "mode": "zstd",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:11.039474+00:00",
+      "end_utc": "2026-12-08T13:12:16.143775+00:00",
+      "elapsed_monotonic_s": 5.104302134999671,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "83de194bcfdb649432aa6ffd",
+            "elapsed_ms": 0.5010549994040048
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "bd3e4ff0e15b9df140210bd6",
+        "elapsed_ms": 0.8659790000820067
+      },
+      "process_groups": {
+        "wrk": [
+          237079
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 437.95,
+      "wrk_rps": 53993.87,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 86.51452115136325,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 9.090909090909092,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 40.54986973982915,
+        "angie": 299.3642586320297,
+        "dockerd": 0.19840975769664684
+      },
+      "clock_step_max_abs_ms": 0.001433,
+      "sample_gap_max_ms": 53.393322
+    },
+    {
+      "name": "package-gzip-3",
+      "variant": "package",
+      "mode": "gzip",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8084",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8084/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:16.712098+00:00",
+      "end_utc": "2026-12-08T13:12:21.814863+00:00",
+      "elapsed_monotonic_s": 5.102761299000122,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "bd3e4ff0e15b9df140210bd6",
+            "elapsed_ms": 0.5501949999597855
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "bd3e4ff0e15b9df140210bd6",
+        "elapsed_ms": 1.258172000234481
+      },
+      "process_groups": {
+        "wrk": [
+          237142
+        ],
+        "angie": [
+          98368,
+          98369,
+          98370,
+          98371,
+          98372,
+          98374
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.63,
+      "wrk_rps": 20301.22,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 94.17149233720363,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 16.501302270154707,
+        "angie": 354.81438528883524,
+        "dockerd": 0.3906690616344877
+      },
+      "clock_step_max_abs_ms": 0.009328,
+      "sample_gap_max_ms": 51.445887000000006
+    },
+    {
+      "name": "docker-identity-1",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:22.259054+00:00",
+      "end_utc": "2026-12-08T13:12:27.361750+00:00",
+      "elapsed_monotonic_s": 5.102688176000811,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "MISS",
+            "encoding": null,
+            "origin": "15a7f1f1f915ec794e8f7aa7",
+            "elapsed_ms": 21.703432999856886
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "15a7f1f1f915ec794e8f7aa7",
+        "elapsed_ms": 1.04469899997639
+      },
+      "process_groups": {
+        "wrk": [
+          237297
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.39,
+      "wrk_rps": 37831.64,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 87.8611718690666,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 45.586209587491155,
+        "angie": 142.50078775292778,
+        "dockerd": 36.070506763876686
+      },
+      "clock_step_max_abs_ms": 0.001622,
+      "sample_gap_max_ms": 51.521957
+    },
+    {
+      "name": "docker-gzip-1",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:28.335223+00:00",
+      "end_utc": "2026-12-08T13:12:33.439785+00:00",
+      "elapsed_monotonic_s": 5.104558578999786,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "15a7f1f1f915ec794e8f7aa7",
+            "elapsed_ms": 1.6645729992887937
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "f9be207ce56c85be08d03c4c",
+        "elapsed_ms": 1.118404999942868
+      },
+      "process_groups": {
+        "wrk": [
+          237450
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 441.0,
+      "wrk_rps": 11796.41,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 86.19280397964609,
+      "cpu_steal_max_pct": 4.545454545454546,
+      "cpu_iowait_max_pct": 15.789473684210526,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 15.859336423086187,
+        "angie": 240.34653318017388,
+        "dockerd": 25.387624769824793
+      },
+      "clock_step_max_abs_ms": 0.001643,
+      "sample_gap_max_ms": 51.75723
+    },
+    {
+      "name": "docker-br-1",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:33.935647+00:00",
+      "end_utc": "2026-12-08T13:12:39.037749+00:00",
+      "elapsed_monotonic_s": 5.102097044999027,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "f9be207ce56c85be08d03c4c",
+            "elapsed_ms": 1.5076630006660707
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "f9be207ce56c85be08d03c4c",
+        "elapsed_ms": 1.7970480002986733
+      },
+      "process_groups": {
+        "wrk": [
+          237583
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 4.26,
+      "wrk_rps": 8602.38,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 94.09444444444445,
+      "cpu_steal_max_pct": 5.2631578947368425,
+      "cpu_iowait_max_pct": 5.2631578947368425,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 11.289749474287822,
+        "angie": 301.62456393611143,
+        "dockerd": 18.21591041197969
+      },
+      "clock_step_max_abs_ms": 0.001142,
+      "sample_gap_max_ms": 51.068379
+    },
+    {
+      "name": "docker-zstd-1",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 1,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:39.472178+00:00",
+      "end_utc": "2026-12-08T13:12:44.477595+00:00",
+      "elapsed_monotonic_s": 5.00541641700147,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "f9be207ce56c85be08d03c4c",
+            "elapsed_ms": 0.961023000854766
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "043f1e30252a022c6a9e4151",
+        "elapsed_ms": 1.4628199987782864
+      },
+      "process_groups": {
+        "wrk": [
+          237733
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 440.42,
+      "wrk_rps": 23436.81,
+      "server_p99_ms": 0,
+      "server_max_ms": 502,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 87.36533916369008,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 11.11111111111111,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 25.273507758013327,
+        "angie": 202.01705901248934,
+        "dockerd": 33.5687062707508
+      },
+      "clock_step_max_abs_ms": 0.001383,
+      "sample_gap_max_ms": 53.656447
+    },
+    {
+      "name": "docker-zstd-2",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:45.180432+00:00",
+      "end_utc": "2026-12-08T13:12:50.282658+00:00",
+      "elapsed_monotonic_s": 5.102223226998831,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "043f1e30252a022c6a9e4151",
+            "elapsed_ms": 0.9882840004138416
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "043f1e30252a022c6a9e4151",
+        "elapsed_ms": 1.4713460004713852
+      },
+      "process_groups": {
+        "wrk": [
+          237866
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.84,
+      "wrk_rps": 25629.59,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 92.44469886838307,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 27.740260435632116,
+        "angie": 214.80466520574308,
+        "dockerd": 34.2861479234098
+      },
+      "clock_step_max_abs_ms": 0.002264,
+      "sample_gap_max_ms": 51.476493999999995
+    },
+    {
+      "name": "docker-br-2",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:51.046133+00:00",
+      "end_utc": "2026-12-08T13:12:56.151590+00:00",
+      "elapsed_monotonic_s": 5.1054506939999555,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "043f1e30252a022c6a9e4151",
+            "elapsed_ms": 1.7908959998749197
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "41bbd512ae180b0e8287a313",
+        "elapsed_ms": 1.8381330010015517
+      },
+      "process_groups": {
+        "wrk": [
+          238019
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 442.84,
+      "wrk_rps": 8412.87,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 89.22884863674336,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 10.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 10.108826266724064,
+        "angie": 288.1251314701652,
+        "dockerd": 17.844865263573702
+      },
+      "clock_step_max_abs_ms": 0.001934,
+      "sample_gap_max_ms": 51.057069
+    },
+    {
+      "name": "docker-gzip-2",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:12:56.588738+00:00",
+      "end_utc": "2026-12-08T13:13:01.690774+00:00",
+      "elapsed_monotonic_s": 5.102026874999865,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "41bbd512ae180b0e8287a313",
+            "elapsed_ms": 1.045809998686309
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "MISS",
+        "encoding": "gzip",
+        "origin": "7b8e2ac4fa36c2785631cce0",
+        "elapsed_ms": 16.55678200040711
+      },
+      "process_groups": {
+        "wrk": [
+          238136
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 3.16,
+      "wrk_rps": 13858.39,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 96.77755373281688,
+      "cpu_steal_max_pct": 0.0,
+      "cpu_iowait_max_pct": 5.2631578947368425,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 15.883483274416376,
+        "angie": 280.51360766639243,
+        "dockerd": 25.81268206646816
+      },
+      "clock_step_max_abs_ms": 0.001603,
+      "sample_gap_max_ms": 51.504795
+    },
+    {
+      "name": "docker-identity-2",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 2,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:13:02.259317+00:00",
+      "end_utc": "2026-12-08T13:13:07.361693+00:00",
+      "elapsed_monotonic_s": 5.102364417998615,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "MISS",
+            "encoding": null,
+            "origin": "4239a66844e60cbb28f7678e",
+            "elapsed_ms": 15.739213000415475
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "4239a66844e60cbb28f7678e",
+        "elapsed_ms": 1.3701990010304144
+      },
+      "process_groups": {
+        "wrk": [
+          238397
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.34,
+      "wrk_rps": 40194.68,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.92501690364794,
+      "cpu_steal_max_pct": 5.0,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 47.30768786992195,
+        "angie": 142.93013316923955,
+        "dockerd": 36.220508920470344
+      },
+      "clock_step_max_abs_ms": 0.001443,
+      "sample_gap_max_ms": 52.239
+    },
+    {
+      "name": "docker-br-3",
+      "variant": "docker",
+      "mode": "br",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: br",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:13:08.380452+00:00",
+      "end_utc": "2026-12-08T13:13:13.484635+00:00",
+      "elapsed_monotonic_s": 5.104181892998895,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "br",
+            "origin": "4239a66844e60cbb28f7678e",
+            "elapsed_ms": 1.4098129995545605
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "br",
+        "origin": "235c7ee489ab7d1e0fa9c350",
+        "elapsed_ms": 2.0510369995463407
+      },
+      "process_groups": {
+        "wrk": [
+          238552
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 441.26,
+      "wrk_rps": 7985.42,
+      "server_p99_ms": 0,
+      "server_max_ms": 501,
+      "server_rt_over_100ms": 15,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 86.16101237943343,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 10.526315789473685,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 10.903765468716113,
+        "angie": 268.720758303571,
+        "dockerd": 17.835146691638144
+      },
+      "clock_step_max_abs_ms": 0.001775,
+      "sample_gap_max_ms": 51.017465
+    },
+    {
+      "name": "docker-identity-3",
+      "variant": "docker",
+      "mode": "identity",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: identity",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:13:13.915134+00:00",
+      "end_utc": "2026-12-08T13:13:19.017800+00:00",
+      "elapsed_monotonic_s": 5.102663249001125,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": null,
+            "origin": "235c7ee489ab7d1e0fa9c350",
+            "elapsed_ms": 0.7995960004336666
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": null,
+        "origin": "235c7ee489ab7d1e0fa9c350",
+        "elapsed_ms": 1.0360329997638473
+      },
+      "process_groups": {
+        "wrk": [
+          238741
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 1.28,
+      "wrk_rps": 39505.15,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 88.78934837092731,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 5.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 46.356065453314166,
+        "angie": 143.65878519498773,
+        "dockerd": 36.654794080070566
+      },
+      "clock_step_max_abs_ms": 0.009787,
+      "sample_gap_max_ms": 51.968982
+    },
+    {
+      "name": "docker-zstd-3",
+      "variant": "docker",
+      "mode": "zstd",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: zstd",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:13:20.026489+00:00",
+      "end_utc": "2026-12-08T13:13:25.131159+00:00",
+      "elapsed_monotonic_s": 5.104669162999926,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "zstd",
+            "origin": "235c7ee489ab7d1e0fa9c350",
+            "elapsed_ms": 0.9890450000966666
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "zstd",
+        "origin": "e166d602837fc6fed2f97fb2",
+        "elapsed_ms": 1.1382009997760179
+      },
+      "process_groups": {
+        "wrk": [
+          238896
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": false,
+      "wrk_p99_ms": 430.3,
+      "wrk_rps": 24555.28,
+      "server_p99_ms": 0,
+      "server_max_ms": 500,
+      "server_rt_over_100ms": 13,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 91.0139705323916,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 26.53127019471262,
+        "angie": 209.50629723818213,
+        "dockerd": 35.043971077704064
+      },
+      "clock_step_max_abs_ms": 0.009258,
+      "sample_gap_max_ms": 51.385826
+    },
+    {
+      "name": "docker-gzip-3",
+      "variant": "docker",
+      "mode": "gzip",
+      "repeat": 3,
+      "command": [
+        "wrk",
+        "-t2",
+        "-c16",
+        "-d5s",
+        "--latency",
+        "-H",
+        "Host: 192.168.50.20:8085",
+        "-H",
+        "Accept-Encoding: gzip",
+        "http://127.0.0.1:8085/performance/"
+      ],
+      "start_utc": "2026-12-08T13:13:25.858684+00:00",
+      "end_utc": "2026-12-08T13:13:30.960697+00:00",
+      "elapsed_monotonic_s": 5.102004955000666,
+      "preflight": {
+        "probes": [
+          {
+            "status": 200,
+            "cache": "HIT",
+            "encoding": "gzip",
+            "origin": "e166d602837fc6fed2f97fb2",
+            "elapsed_ms": 1.039879000018118
+          }
+        ],
+        "settle_ms": 0
+      },
+      "after": {
+        "status": 200,
+        "cache": "HIT",
+        "encoding": "gzip",
+        "origin": "e166d602837fc6fed2f97fb2",
+        "elapsed_ms": 1.1849670008814428
+      },
+      "process_groups": {
+        "wrk": [
+          239033
+        ],
+        "angie": [
+          98735,
+          98815,
+          98816,
+          98817,
+          98818,
+          98819
+        ],
+        "dockerd": [
+          1338
+        ]
+      },
+      "origin_unchanged": true,
+      "wrk_p99_ms": 2.79,
+      "wrk_rps": 13319.15,
+      "server_p99_ms": 0,
+      "server_max_ms": 0,
+      "server_rt_over_100ms": 0,
+      "error_log_lines": 0,
+      "cpu_busy_mean_pct": 93.93571048834207,
+      "cpu_steal_max_pct": 4.761904761904762,
+      "cpu_iowait_max_pct": 0.0,
+      "process_cpu_mean_pct_one_core": {
+        "wrk": 16.460333925190653,
+        "angie": 268.90169107723494,
+        "dockerd": 26.37190991866316
+      },
+      "clock_step_max_abs_ms": 0.001553,
+      "sample_gap_max_ms": 51.083057000000004
+    }
+  ],
+  "finished_utc": "2026-12-08T13:13:31.409274+00:00",
+  "metadata_note": "Preparation description clarified after review; raw observations, commands, times and counters unchanged."
+}

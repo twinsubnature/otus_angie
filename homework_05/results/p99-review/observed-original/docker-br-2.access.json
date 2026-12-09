@@ -1,0 +1,74 @@
+{
+  "path": "/var/lib/docker/containers/a6d72914a2828a5c2e6fc4eb764797483ec927eb936712209fd0884f02bfda46/a6d72914a2828a5c2e6fc4eb764797483ec927eb936712209fd0884f02bfda46-json.log",
+  "inode": 541933,
+  "offset_start": 101034924,
+  "offset_end": 108926897,
+  "slice_sha256": "df926c69fed3880fe7362a08bf5ff77a128e34759ff58730473bee3e52508707",
+  "json_partial_lines": 0,
+  "requests": 42917,
+  "status_counts": {
+    "200": 42917
+  },
+  "cache_counts": {
+    "HIT": 42916,
+    "MISS": 1
+  },
+  "rt_histogram_ms": {
+    "0": 42901,
+    "15": 1,
+    "500": 9,
+    "501": 6
+  },
+  "rt_p99_ms": 0,
+  "rt_max_ms": 501,
+  "rt_over_100ms": 15,
+  "per_second": {
+    "2026-12-08T13:12:51+00:00": {
+      "requests": 9289,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:12:52+00:00": {
+      "requests": 5662,
+      "max_rt_ms": 501,
+      "rt_over_100ms": 15
+    },
+    "2026-12-08T13:12:53+00:00": {
+      "requests": 9239,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:12:54+00:00": {
+      "requests": 9151,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:12:55+00:00": {
+      "requests": 8625,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:12:56+00:00": {
+      "requests": 951,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    }
+  },
+  "slow_examples": [
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:12:52+00:00 port=8085 \"GET /performance/ HTTP/1.1\" status=200 bytes=6182 rt=0.500 cache=HIT urt=-"
+  ]
+}

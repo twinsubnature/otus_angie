@@ -1,0 +1,74 @@
+{
+  "path": "/var/log/otus-hw05/access.log",
+  "inode": 3441138,
+  "offset_start": 2765625974,
+  "offset_end": 2791984171,
+  "slice_sha256": "03e3068978a18208b0c44c62b419b43f6821877e95d728a8206655de44a4c9a5",
+  "json_partial_lines": 0,
+  "requests": 235341,
+  "status_counts": {
+    "200": 235341
+  },
+  "cache_counts": {
+    "HIT": 235340,
+    "MISS": 1
+  },
+  "rt_histogram_ms": {
+    "0": 235325,
+    "30": 1,
+    "500": 2,
+    "501": 13
+  },
+  "rt_p99_ms": 0,
+  "rt_max_ms": 501,
+  "rt_over_100ms": 15,
+  "per_second": {
+    "2026-12-08T13:11:31+00:00": {
+      "requests": 35462,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:11:32+00:00": {
+      "requests": 45909,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:11:33+00:00": {
+      "requests": 37252,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:11:34+00:00": {
+      "requests": 31525,
+      "max_rt_ms": 501,
+      "rt_over_100ms": 15
+    },
+    "2026-12-08T13:11:35+00:00": {
+      "requests": 53626,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:11:36+00:00": {
+      "requests": 31567,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    }
+  },
+  "slow_examples": [
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.500 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-",
+    "2026-12-08T13:11:34+00:00 port=8084 \"GET /performance/ HTTP/1.1\" status=200 bytes=7203 rt=0.501 cache=HIT urt=-"
+  ]
+}

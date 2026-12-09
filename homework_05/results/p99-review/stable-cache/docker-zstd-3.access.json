@@ -1,0 +1,54 @@
+{
+  "path": "/var/lib/docker/containers/a6d72914a2828a5c2e6fc4eb764797483ec927eb936712209fd0884f02bfda46/a6d72914a2828a5c2e6fc4eb764797483ec927eb936712209fd0884f02bfda46-json.log",
+  "inode": 541933,
+  "offset_start": 442960199,
+  "offset_end": 466512982,
+  "slice_sha256": "421ccc49a8cffa08c1ad6ee89d712e915409709b6e01e19961f25518c2dd501f",
+  "json_partial_lines": 0,
+  "requests": 128081,
+  "status_counts": {
+    "200": 128081
+  },
+  "cache_counts": {
+    "HIT": 128081
+  },
+  "rt_histogram_ms": {
+    "0": 128081
+  },
+  "rt_p99_ms": 0,
+  "rt_max_ms": 0,
+  "rt_over_100ms": 0,
+  "per_second": {
+    "2026-12-08T13:17:38+00:00": {
+      "requests": 20372,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:17:39+00:00": {
+      "requests": 24440,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:17:40+00:00": {
+      "requests": 26472,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:17:41+00:00": {
+      "requests": 24294,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:17:42+00:00": {
+      "requests": 25618,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    },
+    "2026-12-08T13:17:43+00:00": {
+      "requests": 6885,
+      "max_rt_ms": 0,
+      "rt_over_100ms": 0
+    }
+  },
+  "slow_examples": []
+}

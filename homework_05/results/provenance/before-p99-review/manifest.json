@@ -1,0 +1,19 @@
+{
+  "captured_utc": "2026-12-08T13:15:35.515854+00:00",
+  "note": "Source snapshot before warmup changes. Historical per-run CPU/cache headers were not recorded. No credentials.",
+  "files": {
+    "bench.sh": "114b51d6edc0dc811ff928dc6fceddf68f0b343a19f7be1c16d022d3316e78ec",
+    "bench-cache.sh": "4bdeef4485226bb393e2023f8c466a52999835478de3c107d9bd89a9c0c2cacb",
+    "bench-compression.sh": "8575470d0f33775651020f5167cf5f43046aeed8f064e359ba1b30c52d9c6ddd",
+    "bench-tuning.sh": "65e0ebf032a771ea0fb85fb84745c75521242ff9a4c85e8d7d30783e73b3f97c",
+    "render.py": "ec74233a1dc1e937761ae248edb581140eb5cc7a396a97d765dc7b4013596284",
+    "summarize.py": "400f6ef562acf2f9ffc9f75590de773c3e6038be2a1f0ca9d5b24cf23289d75c",
+    "summarize-extended.py": "c7de2a14500c920659e8c0250d47c50c85ede43ea4a246c485e62308a84ffe93",
+    "package/angie.conf": "50b655394862e0b5cf7ee7c29590c72d72fe49787588a756e4617551a1b4bb6a",
+    "docker/angie.conf": "f9756c481e493f1ded4828ccf47d8ec7e2829b68d989f40967b70c8415b60a11",
+    "docker/Dockerfile.angie": "043c246e6fbbc1e5a6cb5cff81f705a286b0568b2a62de1bc96cd6d32e46d725",
+    "compose.yaml": "ad5d7cf5d30cc39786460a772e88eeae118e5cc183549d0c4a40c2863c3c758b",
+    "README.md": "12f343e20a9f7aa0c9631426b519f1bdcaaa940aa1f85e9ce2e05fc40ac5089a",
+    "results/README.md": "ecc1cdfef22ada9960f6b9679ba9048a6c4132d538ec32055b61d82766fe3045"
+  }
+}

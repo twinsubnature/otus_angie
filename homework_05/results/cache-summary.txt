@@ -1,0 +1,104 @@
+{
+  "package": {
+    "before": {
+      "runs": [
+        {
+          "rps": 299.17,
+          "p95_ms": 43,
+          "completed": 2993,
+          "seconds": 10.004
+        },
+        {
+          "rps": 301.78,
+          "p95_ms": 42,
+          "completed": 3018,
+          "seconds": 10.001
+        },
+        {
+          "rps": 302.09,
+          "p95_ms": 42,
+          "completed": 3022,
+          "seconds": 10.004
+        }
+      ],
+      "median_rps": 301.78,
+      "median_p95_ms": 42
+    },
+    "after": {
+      "runs": [
+        {
+          "rps": 18023.06,
+          "p95_ms": 1,
+          "completed": 180232,
+          "seconds": 10.0
+        },
+        {
+          "rps": 18093.3,
+          "p95_ms": 1,
+          "completed": 180934,
+          "seconds": 10.0
+        },
+        {
+          "rps": 18030.84,
+          "p95_ms": 1,
+          "completed": 180309,
+          "seconds": 10.0
+        }
+      ],
+      "median_rps": 18030.84,
+      "median_p95_ms": 1
+    },
+    "rps_ratio": 59.74829345881106
+  },
+  "docker": {
+    "before": {
+      "runs": [
+        {
+          "rps": 263.48,
+          "p95_ms": 58,
+          "completed": 2635,
+          "seconds": 10.001
+        },
+        {
+          "rps": 269.78,
+          "p95_ms": 48,
+          "completed": 2698,
+          "seconds": 10.001
+        },
+        {
+          "rps": 277.02,
+          "p95_ms": 46,
+          "completed": 2771,
+          "seconds": 10.003
+        }
+      ],
+      "median_rps": 269.78,
+      "median_p95_ms": 48
+    },
+    "after": {
+      "runs": [
+        {
+          "rps": 14889.62,
+          "p95_ms": 1,
+          "completed": 148901,
+          "seconds": 10.0
+        },
+        {
+          "rps": 15165.28,
+          "p95_ms": 1,
+          "completed": 151653,
+          "seconds": 10.0
+        },
+        {
+          "rps": 14460.47,
+          "p95_ms": 1,
+          "completed": 144605,
+          "seconds": 10.0
+        }
+      ],
+      "median_rps": 14889.62,
+      "median_p95_ms": 1
+    },
+    "rps_ratio": 55.191711765141974
+  }
+}
