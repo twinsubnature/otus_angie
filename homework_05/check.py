@@ -32,6 +32,9 @@ expect(s, 200, 'baseline status')
 expect(h['x-hw05-cache'], 'BYPASS', 'baseline cache')
 s, first, plain = request()
 expect(s, 200, 'optimized status')
+assert '<title>Оптимизация производительности веб-сервисов</title>'.encode() in plain
+assert b'id="responsive-image"' in plain
+print('PASS optimized body: HW05 title and responsive image')
 assert first['x-hw05-cache'] in ('MISS', 'EXPIRED'), 'Start with cold or expired cache'
 print('PASS cold cache:', first['x-hw05-cache'])
 s, second, _ = request()
@@ -41,9 +44,19 @@ for headers in [{'Cookie': 'probe=1'}, {'Authorization': 'Basic dGVzdDp0ZXN0'}]:
     _, h, _ = request(extra=headers)
     expect(h['x-hw05-cache'], 'BYPASS', f'personal request {list(headers)[0]}')
     assert h['x-hw05-origin'] != first['x-hw05-origin']
-for path, method in [('/performance/?probe=1', 'GET'), ('/performance/', 'POST'), ('/', 'GET'), ('/wp-login.php', 'GET')]:
+for path, method in [('/performance/?probe=1', 'GET'), ('/performance/', 'POST'), ('/wp-login.php', 'GET')]:
     s, h, _ = request(path, method=method)
     expect(h['x-hw05-cache'], 'BYPASS', f'{method} {path}')
+if a.variant == 'package':
+    for path, method in [('/', 'GET'), ('/', 'HEAD'), ('/?probe=1', 'GET')]:
+        status, headers, _ = request(path, method=method)
+        expect(status, 302, f'{method} {path} redirect')
+        expect(headers.get('location'), '/performance/', 'root redirect target')
+        expect(headers.get('cache-control'), 'no-store', 'root redirect cache policy')
+        assert 'x-hw05-cache' not in headers
+else:
+    _, h, _ = request('/')
+    expect(h['x-hw05-cache'], 'BYPASS', 'Docker root remains unchanged')
 _, h, _ = request(method='HEAD')
 expect(h['x-hw05-cache'], 'HIT', 'HEAD uses GET cache')
 for path in ['/performance/', '/assets/style.v1.css']:

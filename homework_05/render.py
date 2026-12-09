@@ -97,6 +97,13 @@ for current, optimized in [(port, True), (baseline, False)]:
             image_filter_buffer 64;
         }}
 '''
+    if optimized and a.mode == 'package':
+        config += '''        location = / {
+            absolute_redirect off;
+            add_header Cache-Control "no-store" always;
+            return 302 /performance/;
+        }
+'''
     config += '''        location /images/ { return 404; }
         location ~ /\\. { deny all; }
         location = /wp-config.php { deny all; }

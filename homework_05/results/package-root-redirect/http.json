@@ -1,0 +1,110 @@
+{
+  "checked_utc": "2026-12-09T13:33:07.426178+00:00",
+  "source": "ubuntu-main",
+  "port": 8080,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 302,
+      "location": "/performance/",
+      "cache_control": "no-store",
+      "bytes": 188,
+      "sha256": "20887ca2ede09e7533b79cf302c80042f99dbceee76bceb91efdd03b71cd87f5"
+    },
+    {
+      "method": "HEAD",
+      "path": "/",
+      "status": 302,
+      "location": "/performance/",
+      "cache_control": "no-store",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "method": "GET",
+      "path": "/?root_probe=1",
+      "status": 302,
+      "location": "/performance/",
+      "cache_control": "no-store",
+      "bytes": 188,
+      "sha256": "20887ca2ede09e7533b79cf302c80042f99dbceee76bceb91efdd03b71cd87f5"
+    },
+    {
+      "method": "GET",
+      "path": "/performance/",
+      "status": 200,
+      "location": null,
+      "cache_control": "no-cache",
+      "bytes": 24921,
+      "sha256": "46ef9faf2a44121cf2e2271a888af9629a1d8846fa4c16d00e520a97a1daae01",
+      "title": "Оптимизация производительности веб-сервисов"
+    },
+    {
+      "method": "GET",
+      "path": "/assets/style.v2.css",
+      "status": 200,
+      "location": null,
+      "cache_control": "public, max-age=31536000, immutable",
+      "bytes": 1417,
+      "sha256": "8474ee8466c56be1f17083dac6512e2539a25404d4a28657e8e9773fa6c83358"
+    },
+    {
+      "method": "GET",
+      "path": "/images/320/scene.v1.jpg",
+      "status": 200,
+      "location": null,
+      "cache_control": "public, max-age=3600",
+      "bytes": 13460,
+      "sha256": "206ad44c35853e0612bc3ae27e1ae9a6853ad3ab89967fc62b9360da9710c0ba",
+      "image_size": [
+        320,
+        200
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/images/640/scene.v1.jpg",
+      "status": 200,
+      "location": null,
+      "cache_control": "public, max-age=3600",
+      "bytes": 35636,
+      "sha256": "389291cd4d25a39b927676be9cbdee8b06134beebe4422f4e9dbe458fe11e6ac",
+      "image_size": [
+        640,
+        400
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/images/960/scene.v1.jpg",
+      "status": 200,
+      "location": null,
+      "cache_control": "public, max-age=3600",
+      "bytes": 60533,
+      "sha256": "98603d8c93815c060f44ccc229d3744a936e99717377a5bc8bb862e736e492b2",
+      "image_size": [
+        960,
+        600
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/images/1280/scene.v1.jpg",
+      "status": 200,
+      "location": null,
+      "cache_control": "public, max-age=3600",
+      "bytes": 85550,
+      "sha256": "61750146c15d352b438f5c3c420df9b3e5e94da3d3372a41e1f0f986de843974",
+      "image_size": [
+        1280,
+        800
+      ]
+    }
+  ],
+  "redirect_follow": {
+    "final_url": "http://192.168.50.20:8080/performance/",
+    "status": 200,
+    "hw05_content_verified": true
+  }
+}
