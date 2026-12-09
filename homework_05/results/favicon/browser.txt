@@ -1,0 +1,11 @@
+PASS package 352 1 http://192.168.50.20:8080/images/320/scene.v1.jpg
+PASS package 352 2 http://192.168.50.20:8080/images/640/scene.v1.jpg
+PASS package 512 2 http://192.168.50.20:8080/images/960/scene.v1.jpg
+PASS package 992 1 http://192.168.50.20:8080/images/640/scene.v1.jpg
+PASS package 992 2 http://192.168.50.20:8080/images/1280/scene.v1.jpg
+PASS docker 352 1 http://192.168.50.20:8081/images/320/scene.v1.jpg
+PASS docker 352 2 http://192.168.50.20:8081/images/640/scene.v1.jpg
+PASS docker 512 2 http://192.168.50.20:8081/images/960/scene.v1.jpg
+PASS docker 992 1 http://192.168.50.20:8081/images/640/scene.v1.jpg
+PASS docker 992 2 http://192.168.50.20:8081/images/1280/scene.v1.jpg
+ALL BROWSER CHECKS PASSED

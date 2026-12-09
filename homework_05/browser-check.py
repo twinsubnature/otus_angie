@@ -16,6 +16,13 @@ with sync_playwright() as p:
             page = context.new_page()
             response = page.goto(f'http://192.168.50.20:{port}/performance/', wait_until='networkidle')
             assert response.status == 200
+            icon = page.locator('link[rel="icon"]')
+            assert icon.count() == 1 and icon.get_attribute('type') == 'image/png'
+            assert icon.get_attribute('sizes') == '80x80'
+            icon_url = page.evaluate("document.querySelector('link[rel=icon]').href")
+            icon_response = context.request.get(icon_url)
+            assert icon_response.status == 200 and icon_response.headers['content-type'] == 'image/png'
+            assert icon_response.body().startswith(b'\x89PNG\r\n\x1a\n')
             page.locator('#responsive-image').evaluate('(img) => img.decode()')
             data = page.locator('#responsive-image').evaluate('''img => ({
                 currentSrc: img.currentSrc, width: img.getBoundingClientRect().width,
@@ -28,7 +35,9 @@ with sync_playwright() as p:
             assert abs(data['width'] / data['height'] - 1.6) < .005, data
             assert data['scrollWidth'] <= viewport, data
             data.update(variant=variant, dpr=dpr, expected_source_width=expected,
-                        acceptEncoding=response.request.all_headers().get('accept-encoding'))
+                        acceptEncoding=response.request.all_headers().get('accept-encoding'),
+                        favicon_url=icon_url, favicon_status=icon_response.status,
+                        favicon_type=icon_response.headers['content-type'])
             results.append(data)
             if (viewport, dpr) in [(352, 1), (992, 1)]:
                 page.screenshot(path=str(a.output_dir / f'browser-{variant}-{viewport}.png'), full_page=True)

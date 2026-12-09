@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Оптимизация производительности веб-сервисов</title>
+  <link rel="icon" type="image/png" sizes="80x80" href="/wp-includes/images/w-logo-blue-white-bg.png">
   <link rel="stylesheet" href="/assets/style.v2.css">
   <?php wp_head(); ?>
 </head>
