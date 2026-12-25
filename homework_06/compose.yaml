@@ -1,0 +1,58 @@
+name: otus-angie-homework-06
+
+services:
+  coredns:
+    image: coredns/coredns:1.13.1@sha256:9b9128672209474da07c91439bf15ed704ae05ad918dd6454e5b6ae14e35fee6
+    command: ["-conf", "/etc/coredns/Corefile"]
+    volumes:
+      - ./coredns:/etc/coredns:ro
+    ports:
+      - "192.168.50.20:1053:53/tcp"
+      - "192.168.50.20:1053:53/udp"
+    networks:
+      lab:
+        ipv4_address: 172.30.60.53
+    restart: unless-stopped
+
+  step-ca:
+    image: smallstep/step-ca:0.30.0@sha256:84884ae72811d72f4116d583dc67ebfc352ecb4ee9b820e90948d3ba185a2469
+    entrypoint: ["step-ca"]
+    command: ["/home/step/config/ca.json", "--password-file=/home/step/secrets/password"]
+    environment:
+      STEPPATH: /home/step
+    volumes:
+      - /var/lib/otus-hw06/ca:/home/step
+    dns:
+      - 172.30.60.53
+    depends_on:
+      - coredns
+    networks:
+      lab:
+        ipv4_address: 172.30.60.10
+    restart: unless-stopped
+
+  angie:
+    image: docker.angie.software/angie:1.12.6-ubuntu@sha256:3373404762ea9724c027e95c0969aa795f85ba929397dcd902f33b831a3ffe9f
+    volumes:
+      - /var/lib/otus-hw06/docker:/etc/otus-hw06:ro
+      - /var/lib/otus-hw06/trust:/etc/otus-hw06-trust:ro
+      - /var/lib/otus-hw06/docker-acme:/var/lib/angie/acme
+    entrypoint: ["angie"]
+    command: ["-c", "/etc/otus-hw06/angie.conf", "-g", "daemon off;"]
+    ports:
+      - "192.168.50.20:8086:80/tcp"
+      - "192.168.50.20:8444:443/tcp"
+      - "192.168.50.20:8444:443/udp"
+    depends_on:
+      - step-ca
+    networks:
+      lab:
+        ipv4_address: 172.30.60.20
+    restart: unless-stopped
+
+networks:
+  lab:
+    ipam:
+      config:
+        - subnet: 172.30.60.0/24
+          gateway: 172.30.60.1

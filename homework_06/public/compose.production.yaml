@@ -1,0 +1,3 @@
+services:
+  angie:
+    command: ["-c", "/etc/otus-hw06-public/production.conf", "-g", "daemon off;"]

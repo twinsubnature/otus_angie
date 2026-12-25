@@ -1,0 +1,276 @@
+{
+  "before": {
+    "observed_at": "2026-12-25T10:25:46.664768+00:00",
+    "root_sha256": "939c856774155e2c4de25013989e49120cc124144ad7e0b7c9c529ec95da0406",
+    "certificates": {
+      "192.168.50.20": {
+        "client": "pkg_ip",
+        "challenge": "http-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "IP Address: 192.168.50.20",
+        "serial": "D7294596FB3D017EB887986AA534DD2C",
+        "not_before_utc": "2026-12-25T10:23:38+00:00",
+        "not_after_utc": "2026-12-25T10:34:38+00:00",
+        "validity_seconds": 660
+      },
+      "http-pkg.angie.test": {
+        "client": "pkg_http",
+        "challenge": "http-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: http-pkg.angie.test",
+        "serial": "9614A94DD777233B252BBE13AF2AC894",
+        "not_before_utc": "2026-12-25T10:23:40+00:00",
+        "not_after_utc": "2026-12-25T10:34:40+00:00",
+        "validity_seconds": 660
+      },
+      "dns-pkg.angie.test": {
+        "client": "pkg_dns",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: dns-pkg.angie.test",
+        "serial": "C94EB8C3808B86BDB1A5CF71DB817064",
+        "not_before_utc": "2026-12-25T10:23:41+00:00",
+        "not_after_utc": "2026-12-25T10:34:41+00:00",
+        "validity_seconds": 660
+      },
+      "one.wildcard.angie.test": {
+        "client": "pkg_wildcard",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: *.wildcard.angie.test",
+        "serial": "C777E8F8F7D69F45906FDF0911D6BD05",
+        "not_before_utc": "2026-12-25T10:23:42+00:00",
+        "not_after_utc": "2026-12-25T10:34:42+00:00",
+        "validity_seconds": 660
+      },
+      "two.wildcard.angie.test": {
+        "client": "pkg_wildcard",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: *.wildcard.angie.test",
+        "serial": "C777E8F8F7D69F45906FDF0911D6BD05",
+        "not_before_utc": "2026-12-25T10:23:42+00:00",
+        "not_after_utc": "2026-12-25T10:34:42+00:00",
+        "validity_seconds": 660
+      },
+      "http-docker.angie.test": {
+        "client": "docker_http",
+        "challenge": "http-01",
+        "tls_port": 8444,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: http-docker.angie.test",
+        "serial": "5C17703A6B835702D54796FE24237E75",
+        "not_before_utc": "2026-12-25T10:23:39+00:00",
+        "not_after_utc": "2026-12-25T10:34:39+00:00",
+        "validity_seconds": 660
+      },
+      "dns-docker.angie.test": {
+        "client": "docker_dns",
+        "challenge": "dns-01",
+        "tls_port": 8444,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: dns-docker.angie.test",
+        "serial": "CD93970551C9D44BACA3D4ADF00DD339",
+        "not_before_utc": "2026-12-25T10:23:41+00:00",
+        "not_after_utc": "2026-12-25T10:34:41+00:00",
+        "validity_seconds": 660
+      }
+    },
+    "services": {
+      "package": {
+        "InvocationID": "479d97421e284809b65c4e6aa10a52a1",
+        "MainPID": "68137",
+        "processes": {
+          "68137": "404787",
+          "68185": "404793",
+          "68186": "404793"
+        }
+      },
+      "containers": {
+        "angie": {
+          "id": "cee18554ffe60d1a1a9061217017049b58b89bef3704bf06a4473e576457a0f0",
+          "started_at": "2026-12-25T10:24:39.134881467Z",
+          "pid": 68290,
+          "processes": {
+            "68290": "404826",
+            "68476": "404862",
+            "68477": "404862"
+          }
+        },
+        "step-ca": {
+          "id": "65797d7bf57e367c40b4fdd6e4087a2204f59ae493d9333480d20b7a4c46d6b0",
+          "started_at": "2026-12-25T10:24:37.236710652Z",
+          "pid": 67962
+        },
+        "coredns": {
+          "id": "a86bd0bbfb12d437a6ccc4a2de92a5593c31712495ebfcae0e4237c6c273cdf9",
+          "started_at": "2026-12-25T10:24:37.030218621Z",
+          "pid": 67826
+        }
+      }
+    }
+  },
+  "after": {
+    "observed_at": "2026-12-25T10:27:44.976638+00:00",
+    "root_sha256": "939c856774155e2c4de25013989e49120cc124144ad7e0b7c9c529ec95da0406",
+    "certificates": {
+      "192.168.50.20": {
+        "client": "pkg_ip",
+        "challenge": "http-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "IP Address: 192.168.50.20",
+        "serial": "4E988D2CB29F347A0EB5A003CACB9E17",
+        "not_before_utc": "2026-12-25T10:26:38+00:00",
+        "not_after_utc": "2026-12-25T10:37:38+00:00",
+        "validity_seconds": 660
+      },
+      "http-pkg.angie.test": {
+        "client": "pkg_http",
+        "challenge": "http-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: http-pkg.angie.test",
+        "serial": "FB7758FE99C0B3744D318092662D5A31",
+        "not_before_utc": "2026-12-25T10:26:40+00:00",
+        "not_after_utc": "2026-12-25T10:37:40+00:00",
+        "validity_seconds": 660
+      },
+      "dns-pkg.angie.test": {
+        "client": "pkg_dns",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: dns-pkg.angie.test",
+        "serial": "F32D63CBFE875CA4FB23868FFDC700DC",
+        "not_before_utc": "2026-12-25T10:26:41+00:00",
+        "not_after_utc": "2026-12-25T10:37:41+00:00",
+        "validity_seconds": 660
+      },
+      "one.wildcard.angie.test": {
+        "client": "pkg_wildcard",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: *.wildcard.angie.test",
+        "serial": "7901B10C452F73AAFEFE31CEA47C5066",
+        "not_before_utc": "2026-12-25T10:26:42+00:00",
+        "not_after_utc": "2026-12-25T10:37:42+00:00",
+        "validity_seconds": 660
+      },
+      "two.wildcard.angie.test": {
+        "client": "pkg_wildcard",
+        "challenge": "dns-01",
+        "tls_port": 443,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: *.wildcard.angie.test",
+        "serial": "7901B10C452F73AAFEFE31CEA47C5066",
+        "not_before_utc": "2026-12-25T10:26:42+00:00",
+        "not_after_utc": "2026-12-25T10:37:42+00:00",
+        "validity_seconds": 660
+      },
+      "http-docker.angie.test": {
+        "client": "docker_http",
+        "challenge": "http-01",
+        "tls_port": 8444,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: http-docker.angie.test",
+        "serial": "EB94E2F578902F858C48886460D3A600",
+        "not_before_utc": "2026-12-25T10:26:39+00:00",
+        "not_after_utc": "2026-12-25T10:37:39+00:00",
+        "validity_seconds": 660
+      },
+      "dns-docker.angie.test": {
+        "client": "docker_dns",
+        "challenge": "dns-01",
+        "tls_port": 8444,
+        "issuer": {
+          "organizationName": "OTUS Angie HW06",
+          "commonName": "OTUS Angie HW06 Intermediate CA"
+        },
+        "san": "DNS: dns-docker.angie.test",
+        "serial": "29EDEEDFB71F4377257FECB96CA0C60E",
+        "not_before_utc": "2026-12-25T10:26:41+00:00",
+        "not_after_utc": "2026-12-25T10:37:41+00:00",
+        "validity_seconds": 660
+      }
+    },
+    "services": {
+      "package": {
+        "InvocationID": "479d97421e284809b65c4e6aa10a52a1",
+        "MainPID": "68137",
+        "processes": {
+          "68137": "404787",
+          "68185": "404793",
+          "68186": "404793"
+        }
+      },
+      "containers": {
+        "angie": {
+          "id": "cee18554ffe60d1a1a9061217017049b58b89bef3704bf06a4473e576457a0f0",
+          "started_at": "2026-12-25T10:24:39.134881467Z",
+          "pid": 68290,
+          "processes": {
+            "68290": "404826",
+            "68476": "404862",
+            "68477": "404862"
+          }
+        },
+        "step-ca": {
+          "id": "65797d7bf57e367c40b4fdd6e4087a2204f59ae493d9333480d20b7a4c46d6b0",
+          "started_at": "2026-12-25T10:24:37.236710652Z",
+          "pid": 67962
+        },
+        "coredns": {
+          "id": "a86bd0bbfb12d437a6ccc4a2de92a5593c31712495ebfcae0e4237c6c273cdf9",
+          "started_at": "2026-12-25T10:24:37.030218621Z",
+          "pid": 67826
+        }
+      }
+    }
+  }
+}

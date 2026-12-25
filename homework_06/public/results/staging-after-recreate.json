@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-12-25T11:50:14.746750+00:00",
+  "environment": "Let's Encrypt Staging",
+  "ip_san_matches_private_input": true,
+  "issuer": {
+    "countryName": "US",
+    "organizationName": "Let's Encrypt",
+    "commonName": "(STAGING) Artificial Amaranth YE1"
+  },
+  "serial": "2CC24C249B9236B955B5B7B3450401AB32E5",
+  "sha256": "864cfdaa2b7e895dd308fac0e59ea0dbc785d2d3bb22f07f6ed3ee395e1c63f4",
+  "not_before": "2026-12-25T10:50:31+00:00",
+  "not_after": "2027-01-01T02:50:30+00:00",
+  "validity_hours": 159.99972222222223,
+  "validity_seconds": 575999,
+  "renewal_scheduled_for": "2026-12-30T02:50:30+00:00",
+  "chain_verified_with_separate_test_root": true,
+  "https_serves_staging": true,
+  "http2": 200,
+  "http3": 200,
+  "challenge": "http-01",
+  "control_endpoint": "OTUS-ACME-OK"
+}

@@ -1,0 +1,7 @@
+{
+  "container_recreated": true,
+  "certificate_serial_unchanged": true,
+  "certificate_fingerprint_unchanged": true,
+  "acme_state_preserved": true,
+  "production_storage_empty": true
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=OTUS Angie homework 06 HTTPS and ACME
+Requires=docker.service
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStartPre=/usr/sbin/angie -t -e stderr -c /var/lib/otus-hw06/package/angie.conf
+ExecStart=/usr/sbin/angie -e stderr -c /var/lib/otus-hw06/package/angie.conf -g 'daemon off;'
+ExecReload=/usr/sbin/angie -t -e stderr -c /var/lib/otus-hw06/package/angie.conf
+ExecReload=/bin/kill -s HUP $MAINPID
+KillSignal=SIGQUIT
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

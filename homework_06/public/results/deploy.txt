@@ -1,0 +1,11 @@
+-----
+ Network otus-angie-hw06-public_default  Creating
+ Network otus-angie-hw06-public_default  Created
+ Container otus-angie-hw06-public-angie-1  Creating
+ Container otus-angie-hw06-public-angie-1  Created
+ Container otus-angie-hw06-public-angie-1  Starting
+ Container otus-angie-hw06-public-angie-1  Started
+ Container otus-angie-hw06-public-angie-1  Waiting
+ Container otus-angie-hw06-public-angie-1  Healthy
+angie: the configuration file /etc/otus-hw06-public/bootstrap.conf syntax is ok
+angie: configuration file /etc/otus-hw06-public/bootstrap.conf test is successful

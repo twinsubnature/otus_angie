@@ -1,0 +1,23 @@
+name: otus-angie-hw06-public
+
+services:
+  angie:
+    image: docker.angie.software/angie:1.12.6-ubuntu@sha256:3373404762ea9724c027e95c0969aa795f85ba929397dcd902f33b831a3ffe9f
+    entrypoint: ["angie"]
+    command: ["-c", "/etc/otus-hw06-public/bootstrap.conf", "-g", "daemon off;"]
+    ports:
+      - "192.168.50.20:18080:80/tcp"
+      - "192.168.50.20:18443:443/tcp"
+      - "192.168.50.20:18443:443/udp"
+    volumes:
+      - ./site:/srv/otus-hw06-public:ro
+      - /var/lib/otus-hw06-public/config:/etc/otus-hw06-public:ro
+      - /var/lib/otus-hw06-public/bootstrap:/etc/otus-hw06-public-tls:ro
+      - /var/lib/otus-hw06-public/acme/staging:/var/lib/angie/acme-staging
+      - /var/lib/otus-hw06-public/acme/production:/var/lib/angie/acme-production
+    healthcheck:
+      test: ["CMD", "curl", "--noproxy", "*", "-fsS", "--max-time", "2", "http://127.0.0.1/.well-known/acme-challenge/otus-check"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped

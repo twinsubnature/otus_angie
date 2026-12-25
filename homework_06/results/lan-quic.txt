@@ -1,0 +1,8 @@
+QUIC http-pkg.angie.test:443
+Protocol version: QUICv1
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Verification: OK
+QUIC http-docker.angie.test:8444
+Protocol version: QUICv1
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Verification: OK

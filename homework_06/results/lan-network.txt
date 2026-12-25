@@ -1,0 +1,10 @@
+UDP ca.angie.test 172.30.60.10
+UDP http-pkg.angie.test 192.168.50.20
+UDP dns-pkg.angie.test 192.168.50.20
+UDP http-docker.angie.test 172.30.60.20
+UDP dns-docker.angie.test 172.30.60.20
+UDP one.wildcard.angie.test 192.168.50.20
+UDP two.wildcard.angie.test 192.168.50.20
+TCP http-docker.angie.test 172.30.60.20
+ДЗ №5 TCP 8080 HTTP 200
+ДЗ №5 TCP 8081 HTTP 200

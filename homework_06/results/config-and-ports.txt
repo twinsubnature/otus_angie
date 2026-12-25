@@ -1,0 +1,18 @@
+Angie version: Angie/1.12.6
+Angie version: Angie/1.12.6
+Smallstep CA/0.30.0 (linux/amd64)
+Release Date: 2026-03-18 23:20 UTC
+angie: the configuration file /var/lib/otus-hw06/package/angie.conf syntax is ok
+angie: configuration file /var/lib/otus-hw06/package/angie.conf test is successful
+angie: the configuration file /etc/otus-hw06/angie.conf syntax is ok
+angie: configuration file /etc/otus-hw06/angie.conf test is successful
+udp UNCONN 0      0      192.168.50.20:8444 0.0.0.0:*
+udp UNCONN 0      0      192.168.50.20:443  0.0.0.0:*
+udp UNCONN 0      0      192.168.50.20:443  0.0.0.0:*
+udp UNCONN 0      0      192.168.50.20:1053 0.0.0.0:*
+udp UNCONN 0      0        172.30.60.1:5353 0.0.0.0:*
+tcp LISTEN 0      4096   192.168.50.20:1053 0.0.0.0:*
+tcp LISTEN 0      4096   192.168.50.20:8444 0.0.0.0:*
+tcp LISTEN 0      511    192.168.50.20:80   0.0.0.0:*
+tcp LISTEN 0      511    192.168.50.20:443  0.0.0.0:*
+tcp LISTEN 0      4096   192.168.50.20:8086 0.0.0.0:*

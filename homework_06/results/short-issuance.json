@@ -1,0 +1,150 @@
+{
+  "step_ca_issuance": [
+    {
+      "client": "pkg_ip",
+      "served_san": "IP Address: 192.168.50.20",
+      "time": "2026-12-25T10:24:40Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "285998314713198358712105264496969571628",
+      "status": "200"
+    },
+    {
+      "client": "pkg_http",
+      "served_san": "DNS: http-pkg.angie.test",
+      "time": "2026-12-25T10:24:41Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "199491479199382913876783885586205952148",
+      "status": "200"
+    },
+    {
+      "client": "docker_http",
+      "served_san": "DNS: http-docker.angie.test",
+      "time": "2026-12-25T10:24:41Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "122410674698341272388424868332744965749",
+      "status": "200"
+    },
+    {
+      "client": "pkg_dns",
+      "served_san": "DNS: dns-pkg.angie.test",
+      "time": "2026-12-25T10:24:42Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "267583573760375327439997237184746844260",
+      "status": "200"
+    },
+    {
+      "client": "docker_dns",
+      "served_san": "DNS: dns-docker.angie.test",
+      "time": "2026-12-25T10:24:42Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "273258069839415620003141819683604124473",
+      "status": "200"
+    },
+    {
+      "client": "pkg_wildcard",
+      "served_san": "DNS: *.wildcard.angie.test",
+      "time": "2026-12-25T10:24:43Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "265138979731678513611520475492043373829",
+      "status": "200"
+    },
+    {
+      "client": "pkg_ip",
+      "served_san": "IP Address: 192.168.50.20",
+      "time": "2026-12-25T10:27:39Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "104471876154794796167332180533642501655",
+      "status": "200"
+    },
+    {
+      "client": "docker_http",
+      "served_san": "DNS: http-docker.angie.test",
+      "time": "2026-12-25T10:27:40Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "313141642217301136805031745972826514944",
+      "status": "200"
+    },
+    {
+      "client": "pkg_http",
+      "served_san": "DNS: http-pkg.angie.test",
+      "time": "2026-12-25T10:27:41Z",
+      "provisioner": "http",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "334255915291762096265806676226103663153",
+      "status": "200"
+    },
+    {
+      "client": "docker_dns",
+      "served_san": "DNS: dns-docker.angie.test",
+      "time": "2026-12-25T10:27:42Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "55733767120693766809659236608924239374",
+      "status": "200"
+    },
+    {
+      "client": "pkg_dns",
+      "served_san": "DNS: dns-pkg.angie.test",
+      "time": "2026-12-25T10:27:42Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "323238080455009211251290020421344624860",
+      "status": "200"
+    },
+    {
+      "client": "pkg_wildcard",
+      "served_san": "DNS: *.wildcard.angie.test",
+      "time": "2026-12-25T10:27:43Z",
+      "provisioner": "dns",
+      "issuer": "OTUS Angie HW06 Intermediate CA",
+      "serial": "160845370745482983383487172722611212390",
+      "status": "200"
+    }
+  ],
+  "dns01_queries": [
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.dns-pkg.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    },
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.dns-docker.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    },
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.wildcard.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    },
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.dns-pkg.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    },
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.dns-docker.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    },
+    {
+      "client": "172.30.60.10",
+      "name": "_acme-challenge.wildcard.angie.test.",
+      "transport": "udp",
+      "status": "NOERROR"
+    }
+  ]
+}

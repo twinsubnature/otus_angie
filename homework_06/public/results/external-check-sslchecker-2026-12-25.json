@@ -1,0 +1,9 @@
+{
+  "service": "SSLchecker.com",
+  "checked_at": "2026-12-25",
+  "target": "WAN IPv4 (redacted), external TCP port 443",
+  "result": "No certificates were found",
+  "cause": "Unknown",
+  "cn_absence_explanation": "Unconfirmed hypothesis only",
+  "diagnostic_context": "Inbound TCP and successful HTTPS requests were observed during the attempt; this does not establish why the analyzer returned this message."
+}

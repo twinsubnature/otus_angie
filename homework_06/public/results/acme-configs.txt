@@ -1,0 +1,10 @@
+staging (192.0.2.10, network=none)
+2026/12/25 10:50:03 [notice] 9#9: using explicit client location for "@acme"
+angie: the configuration file /tmp/angie.conf syntax is ok
+2026/12/25 10:50:03 [notice] 9#9: no certificate, renewal scheduled now, acme_client: "le_staging"
+angie: configuration file /tmp/angie.conf test is successful
+production (192.0.2.10, network=none)
+2026/12/25 10:50:04 [notice] 9#9: using explicit client location for "@acme"
+angie: the configuration file /tmp/angie.conf syntax is ok
+2026/12/25 10:50:04 [notice] 9#9: no certificate, renewal scheduled now, acme_client: "le_production"
+angie: configuration file /tmp/angie.conf test is successful

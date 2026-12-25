@@ -1,0 +1,4 @@
+2026/12/25 11:46:25 [error] 7#7: *8 upstream timed out (110: Connection timed out) while connecting to upstream, acme_client: "le_staging"
+2026/12/25 11:47:51 [error] 218#218: *101 upstream timed out (110: Connection timed out) while connecting to upstream, acme_client: "le_staging"
+2026/12/25 11:48:39 [error] 299#299: *137 upstream timed out (110: Connection timed out) while connecting to upstream, acme_client: "le_staging"
+2026/12/25 11:49:04 [notice] 337#337: certificate renewed, next renewal date: Wed Dec 30 02:50:30 2026, acme_client: "le_staging"

@@ -1,0 +1,11 @@
+$ORIGIN angie.test.
+$TTL 30
+@           IN SOA ns.angie.test. hostmaster.angie.test. 1 60 30 3600 30
+@           IN NS  ns.angie.test.
+ns          IN A   172.30.60.53
+ca          IN A   172.30.60.10
+http-pkg    IN A   192.168.50.20
+dns-pkg     IN A   192.168.50.20
+*.wildcard  IN A   192.168.50.20
+http-docker IN A   172.30.60.20
+dns-docker  IN A   172.30.60.20

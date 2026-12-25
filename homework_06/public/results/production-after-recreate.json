@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-25T11:59:14.614215+00:00",
+  "environment": "Let's Encrypt production",
+  "transport_path": "LAN",
+  "independent_external_network": false,
+  "ip_san_matches_private_input": true,
+  "issuer": {
+    "countryName": "US",
+    "organizationName": "Let's Encrypt",
+    "commonName": "YE2"
+  },
+  "serial": "065730FEEF986296B87F3742FF53B9696E78",
+  "sha256": "2c8885443f38d3f366ea377283a02a7e9b6e169bd7b1aae8ec228069d34bd9d2",
+  "not_before": "2026-12-25T10:58:27+00:00",
+  "not_after": "2027-01-01T02:58:26+00:00",
+  "validity_hours": 159.99972222222223,
+  "validity_seconds": 575999,
+  "renewal_scheduled_for": "2026-12-30T02:58:26+00:00",
+  "renew_before_expiry_seconds": 172800,
+  "observed_scheduler_matches_calculation": true,
+  "chain_verified_with_separate_test_root": false,
+  "chain_verified_with_system_ca": true,
+  "https_serves_requested_environment": true,
+  "http2": 200,
+  "http3": 200,
+  "scheduled_renewal_observed": false,
+  "challenge": "http-01",
+  "control_endpoint": "OTUS-ACME-OK"
+}

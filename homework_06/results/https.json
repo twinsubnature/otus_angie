@@ -1,0 +1,262 @@
+{
+  "observed_at": "2026-12-25T10:30:01.252327+00:00",
+  "root_sha256": "939c856774155e2c4de25013989e49120cc124144ad7e0b7c9c529ec95da0406",
+  "certificates": {
+    "192.168.50.20": {
+      "client": "pkg_ip",
+      "challenge": "http-01",
+      "tls_port": 443,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "IP Address: 192.168.50.20",
+      "serial": "3BAB82C0C0F6D4CE79F956CA329AC76C",
+      "not_before_utc": "2026-12-25T10:28:01+00:00",
+      "not_after_utc": "2026-12-26T10:29:01+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://192.168.50.20/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":443\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ]
+    },
+    "http-pkg.angie.test": {
+      "client": "pkg_http",
+      "challenge": "http-01",
+      "tls_port": 443,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: http-pkg.angie.test",
+      "serial": "D55E2ED26640635B27DA7F3FB3C874D6",
+      "not_before_utc": "2026-12-25T10:28:02+00:00",
+      "not_after_utc": "2026-12-26T10:29:02+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://http-pkg.angie.test/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":443\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ],
+      "resumption": {
+        "tls1_2": "New → Reused",
+        "tls1_3": "New → Reused"
+      },
+      "http3": {
+        "status": 200,
+        "protocol": "HTTP/3",
+        "hsts": "max-age=86400"
+      }
+    },
+    "dns-pkg.angie.test": {
+      "client": "pkg_dns",
+      "challenge": "dns-01",
+      "tls_port": 443,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: dns-pkg.angie.test",
+      "serial": "B006AE225BA6D3A50353F55543830729",
+      "not_before_utc": "2026-12-25T10:28:03+00:00",
+      "not_after_utc": "2026-12-26T10:29:03+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://dns-pkg.angie.test/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":443\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ]
+    },
+    "one.wildcard.angie.test": {
+      "client": "pkg_wildcard",
+      "challenge": "dns-01",
+      "tls_port": 443,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: *.wildcard.angie.test",
+      "serial": "805C4DF0836D315AB95A5E80967B1A51",
+      "not_before_utc": "2026-12-25T10:28:04+00:00",
+      "not_after_utc": "2026-12-26T10:29:04+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://one.wildcard.angie.test/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":443\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ]
+    },
+    "two.wildcard.angie.test": {
+      "client": "pkg_wildcard",
+      "challenge": "dns-01",
+      "tls_port": 443,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: *.wildcard.angie.test",
+      "serial": "805C4DF0836D315AB95A5E80967B1A51",
+      "not_before_utc": "2026-12-25T10:28:04+00:00",
+      "not_after_utc": "2026-12-26T10:29:04+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://two.wildcard.angie.test/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":443\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ]
+    },
+    "http-docker.angie.test": {
+      "client": "docker_http",
+      "challenge": "http-01",
+      "tls_port": 8444,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: http-docker.angie.test",
+      "serial": "1B58AA4148D93978BD54C8035F320117",
+      "not_before_utc": "2026-12-25T10:28:01+00:00",
+      "not_after_utc": "2026-12-26T10:29:01+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://http-docker.angie.test:8444/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":8444\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ],
+      "resumption": {
+        "tls1_2": "New → Reused",
+        "tls1_3": "New → Reused"
+      },
+      "http3": {
+        "status": 200,
+        "protocol": "HTTP/3",
+        "hsts": "max-age=86400"
+      }
+    },
+    "dns-docker.angie.test": {
+      "client": "docker_dns",
+      "challenge": "dns-01",
+      "tls_port": 8444,
+      "issuer": {
+        "organizationName": "OTUS Angie HW06",
+        "commonName": "OTUS Angie HW06 Intermediate CA"
+      },
+      "san": "DNS: dns-docker.angie.test",
+      "serial": "E1AB085EFA1CC01C1FD99D03A5756442",
+      "not_before_utc": "2026-12-25T10:28:02+00:00",
+      "not_after_utc": "2026-12-26T10:29:02+00:00",
+      "validity_seconds": 86460,
+      "http_redirect": {
+        "status": 308,
+        "location": "https://dns-docker.angie.test:8444/lab-check?source=https"
+      },
+      "https": {
+        "status": 200,
+        "protocol": "HTTP/2",
+        "hsts": "max-age=86400",
+        "alt_svc": "h3=\":8444\"; ma=3600"
+      },
+      "tls": [
+        {
+          "protocol": "TLSv1.2",
+          "cipher": "ECDHE-ECDSA-AES256-GCM-SHA384"
+        },
+        {
+          "protocol": "TLSv1.3",
+          "cipher": "TLS_AES_256_GCM_SHA384"
+        }
+      ]
+    }
+  }
+}

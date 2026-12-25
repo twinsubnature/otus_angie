@@ -1,0 +1,20 @@
+GET http://192.168.50.20:18080/ 200 1.1, страница совпала
+GET https://192.168.50.20:18443/ 200 2, страница совпала
+HTTPS без порта в Host объявляет внешний QUIC-порт 443
+GET http://192.168.50.20:18080/.well-known/acme-challenge/otus-check HTTP 200, text/plain, тело OTUS-ACME-OK, без Location
+/api/ HTTP 404 и HTTPS 404
+/status/ HTTP 404 и HTTPS 404
+/stub_status HTTP 404 и HTTPS 404
+/metrics HTTP 404 и HTTPS 404
+/health HTTP 404 и HTTPS 404
+/acme/http/directory HTTP 404 и HTTPS 404
+/root_ca.crt HTTP 404 и HTTPS 404
+/.well-known/acme-challenge/unknown HTTP 404 и HTTPS 404
+subject=CN=OTUS Angie HW06 Public LAN
+issuer=CN=OTUS Angie HW06 Public LAN
+notBefore=Dec 25 10:50:04 2026 GMT
+notAfter=Jan  1 10:50:04 2027 GMT
+X509v3 Subject Alternative Name:
+    IP Address:192.168.50.20
+sha256 Fingerprint=57:A2:D9:1C:41:E7:8D:4D:D8:D2:B9:F8:2D:2D:16:28:D1:6C:8F:1F:9E:47:E6:73:86:5B:A3:72:BE:78:C5:1C
+UDP 192.168.50.20:18443, Protocol version: QUICv1,Verification: OK

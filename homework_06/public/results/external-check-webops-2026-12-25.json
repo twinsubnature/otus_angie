@@ -1,0 +1,21 @@
+{
+  "service": "webops.tools SSL Certificate Checker",
+  "url": "https://webops.tools/ssl/ssl-certificate-checker",
+  "checked_at": "2026-12-25",
+  "performed_by": "ChatGPT assistant via the service web interface",
+  "target": "WAN IPv4 (redacted), external TCP port 443",
+  "result": "VALID",
+  "days_left_at_check": 6,
+  "certificate": {
+    "issuer": "YE2 (Let's Encrypt)",
+    "host_matches_ip_san": true,
+    "chain": "Trusted chain; verified using the service's public CA stores",
+    "tls_version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "serial": "065730FEEF986296B87F3742FF53B9696E78",
+    "not_before_utc": "2026-12-25T10:58:27Z",
+    "not_after_utc": "2027-01-01T02:58:26Z"
+  },
+  "comparison": "Serial and validity dates match the Production certificate recorded for the public Angie stand.",
+  "production_scheduled_renewal_observed": false
+}

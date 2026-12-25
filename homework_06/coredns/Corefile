@@ -1,0 +1,22 @@
+angie.test {
+    errors
+    file /etc/coredns/angie.test.zone
+}
+
+_acme-challenge.dns-pkg.angie.test _acme-challenge.wildcard.angie.test {
+    errors
+    log
+    forward . 172.30.60.1:5353 {
+        prefer_udp
+        max_fails 0
+    }
+}
+
+_acme-challenge.dns-docker.angie.test {
+    errors
+    log
+    forward . 172.30.60.20:5353 {
+        prefer_udp
+        max_fails 0
+    }
+}

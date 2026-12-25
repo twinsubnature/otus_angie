@@ -1,0 +1,9 @@
+{
+  "machine": "ubuntu-main",
+  "transport_path": "LAN",
+  "san_matches_private_input": true,
+  "chain_verified_with_system_ca": true,
+  "serial": "065730FEEF986296B87F3742FF53B9696E78",
+  "sha256": "2c8885443f38d3f366ea377283a02a7e9b6e169bd7b1aae8ec228069d34bd9d2",
+  "http2": 200
+}

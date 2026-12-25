@@ -1,0 +1,9 @@
+{
+  "machine": "ubuntu-main",
+  "san_matches_private_input": true,
+  "chain_verified_with_separate_test_root": true,
+  "serial": "2CC24C249B9236B955B5B7B3450401AB32E5",
+  "sha256": "864cfdaa2b7e895dd308fac0e59ea0dbc785d2d3bb22f07f6ed3ee395e1c63f4",
+  "http2": 200,
+  "quic": "QUICv1 verified"
+}
